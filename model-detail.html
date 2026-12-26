@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="modeldetail.meta_title">3D Model — Sofia</title>
+    <meta name="description" data-i18n-meta="modeldetail.meta_desc" content="Interactive 3D model page with specifications, license details, Sketchfab link, and downloads." />
+    <link rel="canonical" href="model-detail.html" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph & Social Card Previews -->
+    <meta property="og:title" content="3D Model — Sofia" />
+    <meta property="og:description" content="Interactive 3D model page with specifications, license details, Sketchfab link, and downloads." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="model-detail.html" />
+    <meta property="og:image" content="/assets/models/lantern.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#080d12" />
+
+    <!-- Google Fonts: Lora for reading text (serif), Plus Jakarta Sans for titles (non-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Anti-Flash Early Language Setter -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('sofia_portfolio_lang');
+          var lang = (saved === 'pt' || saved === 'en') ? saved : ((navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('pt') ? 'pt' : 'en');
+          document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en';
+          document.documentElement.setAttribute('data-lang', lang);
+        } catch(e) {}
+      })();
+    </script>
+
+    <!-- Shared Tailwind CSS Stylesheet -->
+    <link rel="stylesheet" href="/shared/style.css" />
+  </head>
+  <body class="bg-[#080d12] text-slate-200 antialiased selection:bg-teal-500/30 selection:text-teal-200 min-h-screen flex flex-col justify-between relative">
+
+    <!-- Unified Header Mount -->
+    <header id="site-header" class="sticky top-0 z-30 w-full bg-[#080d12]/90 backdrop-blur-md border-b border-teal-950/70 transition-colors"></header>
+
+    <!-- Unified Slide-out Drawer Mount -->
+    <div id="site-drawer"></div>
+
+    <!-- Main Content Container: Dedicated 3D Model Page -->
+    <main class="flex-1 w-full max-w-5xl mx-auto py-12 md:py-20 px-4 sm:px-6 lg:px-8">
+
+      <!-- Back Navigation -->
+      <div class="mb-8">
+        <a
+          href="models.html"
+          class="inline-flex items-center gap-2 text-sm font-title font-medium text-teal-400 hover:text-teal-300 transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 rounded-md"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          <span data-i18n="modeldetail.back_link">Back to Models</span>
+        </a>
+      </div>
+
+      <!-- Not Found Fallback -->
+      <section id="model-not-found" class="hidden rounded-2xl bg-[#0c1520] border border-teal-900/35 p-10 text-center">
+        <h1 class="font-title text-2xl font-bold text-white mb-3" data-i18n="modeldetail.not_found_title">
+          Model not found
+        </h1>
+        <p class="font-serif text-slate-300 text-base max-w-md mx-auto mb-6" data-i18n="modeldetail.not_found_desc">
+          The requested 3D model could not be loaded. Return to Models to browse all assets.
+        </p>
+        <a
+          href="models.html"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-[#061014] text-sm font-title font-semibold transition-colors whitespace-nowrap"
+          data-i18n="modeldetail.back_link"
+        >
+          Back to Models
+        </a>
+      </section>
+
+      <!-- Full Model Article -->
+      <article id="model-content" class="space-y-12 md:space-y-16">
+        <!-- Title & Intro Header -->
+        <header class="space-y-4">
+          <p id="model-breadcrumb" class="text-xs font-sans text-teal-400 tabular-nums">
+            Digital work · 3D / Assets / Models / 01
+          </p>
+          <h1 id="model-title" class="font-title text-4xl sm:text-5xl font-bold tracking-tight text-white [text-wrap:balance]">
+            Loading model...
+          </h1>
+          <p id="model-lead" class="font-serif text-slate-300 text-lg sm:text-xl leading-relaxed max-w-3xl"></p>
+        </header>
+
+        <!-- Interactive 3D Viewport (Sketchfab embed OR Three.js viewer) -->
+        <figure class="space-y-3">
+          <div class="relative w-full aspect-[4/3] sm:aspect-[16/10] rounded-2xl overflow-hidden bg-[#060b11] border border-teal-900/35">
+            <!-- Three.js Canvas Mount Container -->
+            <div id="three-canvas-container" class="absolute inset-0 w-full h-full cursor-grab active:cursor-grabbing"></div>
+
+            <!-- Sketchfab Interactive 3D Embed Container -->
+            <div id="sketchfab-viewer-container" class="hidden absolute inset-0 w-full h-full bg-[#060b11] z-20">
+              <iframe
+                id="sketchfab-viewer-iframe"
+                title="Interactive 3D Model Viewer"
+                class="w-full h-full border-0"
+                allow="autoplay; fullscreen; xr-spatial-tracking"
+                allowfullscreen
+                mozallowfullscreen="true"
+                webkitallowfullscreen="true"
+                xr-spatial-tracking="true"
+                execution-while-out-of-viewport="true"
+                execution-while-not-rendered="true"
+                web-share="true"
+              ></iframe>
+            </div>
+
+            <!-- Three.js Controls Toolbar (Hidden when Sketchfab iframe is active) -->
+            <div id="viewer-bottom-toolbar" class="absolute inset-x-0 bottom-0 z-10 p-4 flex flex-col sm:flex-row items-center justify-between gap-2.5 pointer-events-none bg-gradient-to-t from-[#05090e]/80 to-transparent">
+              <p class="text-xs font-sans text-slate-300" data-i18n="models.viewer_hint">
+                Left-click + drag to rotate · Scroll to zoom
+              </p>
+
+              <div class="pointer-events-auto flex items-center gap-1.5">
+                <button
+                  type="button"
+                  id="viewer-wireframe-btn"
+                  class="px-2.5 py-1.5 rounded-lg bg-[#0c1520]/90 hover:bg-[#132437] text-slate-200 hover:text-teal-300 border border-teal-900/40 text-xs font-sans transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+                >
+                  <span data-i18n="models.btn_wireframe">Wireframe</span>
+                </button>
+                <button
+                  type="button"
+                  id="viewer-reset-btn"
+                  class="px-2.5 py-1.5 rounded-lg bg-[#0c1520]/90 hover:bg-[#132437] text-slate-200 hover:text-teal-300 border border-teal-900/40 text-xs font-sans transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+                >
+                  <span data-i18n="models.btn_reset_cam">Reset View</span>
+                </button>
+                <button
+                  type="button"
+                  id="viewer-autorotate-btn"
+                  class="px-2.5 py-1.5 rounded-lg bg-[#0c1520]/90 hover:bg-[#132437] text-slate-200 hover:text-teal-300 border border-teal-900/40 text-xs font-sans transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+                >
+                  <span data-i18n="models.btn_auto_rotate">Auto-Rotate</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <figcaption id="model-caption" class="text-xs font-sans text-slate-400"></figcaption>
+        </figure>
+
+        <!-- Key Facts Row (Hairline-separated, unboxed) -->
+        <dl class="grid grid-cols-2 sm:grid-cols-4 gap-6 py-6 border-y border-teal-950/80 text-sm font-sans">
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="modeldetail.meta_category">Category</dt>
+            <dd id="fact-category" class="text-white font-medium">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="models.specs_geometry">Geometry</dt>
+            <dd id="fact-polycount" class="text-white font-medium tabular-nums">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="models.specs_formats">Export Formats</dt>
+            <dd id="fact-formats" class="text-white font-medium">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="models.specs_license">License</dt>
+            <dd id="fact-license" class="text-teal-300 font-medium">—</dd>
+          </div>
+        </dl>
+
+        <!-- Details & Actions -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+          <div class="lg:col-span-7 space-y-6">
+            <section class="space-y-3">
+              <h2 class="font-title text-2xl font-semibold tracking-tight text-white" data-i18n="modeldetail.heading_overview">
+                About this model
+              </h2>
+              <p id="model-description" class="font-serif text-slate-300 text-base sm:text-lg leading-relaxed max-w-[65ch]"></p>
+            </section>
+
+            <section class="pt-6 border-t border-teal-950/70 space-y-2">
+              <h3 id="license-heading" class="font-title text-base font-semibold text-white">Creative Commons Zero — 1.0 Universal</h3>
+              <p id="license-desc" class="font-serif text-sm text-slate-300 leading-relaxed max-w-[65ch]"></p>
+            </section>
+          </div>
+
+          <aside class="lg:col-span-5">
+            <div class="rounded-2xl bg-[#0c1520] border border-teal-900/35 p-6 sm:p-7 space-y-5">
+              <h2 class="font-title text-lg font-semibold tracking-tight text-white" data-i18n="models.specs_title">
+                Specifications
+              </h2>
+              <dl class="divide-y divide-teal-950/70 text-sm font-sans">
+                <div class="py-3 flex items-baseline justify-between gap-4">
+                  <dt class="text-xs text-slate-400 shrink-0" data-i18n="models.specs_geometry">Geometry</dt>
+                  <dd id="spec-polycount" class="text-slate-100 font-mono text-xs tabular-nums text-right">—</dd>
+                </div>
+                <div class="py-3 flex items-baseline justify-between gap-4">
+                  <dt class="text-xs text-slate-400 shrink-0" data-i18n="models.specs_formats">Export Formats</dt>
+                  <dd id="spec-formats" class="text-slate-100 text-xs text-right">—</dd>
+                </div>
+                <div class="py-3 flex flex-col gap-1">
+                  <dt class="text-xs text-slate-400" data-i18n="models.specs_textures">PBR Textures</dt>
+                  <dd id="spec-textures" class="text-slate-100 leading-relaxed">—</dd>
+                </div>
+                <div class="py-3 flex items-baseline justify-between gap-4">
+                  <dt class="text-xs text-slate-400 shrink-0" data-i18n="models.specs_license">License</dt>
+                  <dd id="spec-license" class="text-teal-300 text-xs font-medium text-right">—</dd>
+                </div>
+              </dl>
+
+              <div class="pt-2 space-y-2.5">
+                <a
+                  id="model-download-btn"
+                  href="#"
+                  class="hidden w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-teal-400 hover:bg-teal-300 text-[#061014] font-title font-semibold text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+                >
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                  </svg>
+                  <span id="model-download-label" data-i18n="models.btn_download">Download Asset (.zip)</span>
+                </a>
+
+                <a
+                  id="model-sketchfab-btn"
+                  href="https://sketchfab.com/sofias3dcontent/models"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#08121c] hover:bg-[#102030] text-teal-300 hover:text-white border border-teal-800/50 font-title text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+                >
+                  <span data-i18n="models.btn_sketchfab">View on Sketchfab</span>
+                  <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Previous / Next Model Navigation -->
+        <nav aria-label="Model pagination" class="pt-10 border-t border-teal-950/80 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <a
+            id="model-prev-link"
+            href="models.html"
+            class="group rounded-2xl bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 p-5 transition-colors flex items-center gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+          >
+            <img id="model-prev-thumb" src="" alt="" referrerpolicy="no-referrer" class="w-16 h-12 rounded-lg object-cover bg-[#070c12] shrink-0" />
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-sans text-slate-400 mb-0.5" data-i18n="modeldetail.prev_label">Previous model</p>
+              <p id="model-prev-title" class="font-title text-sm font-semibold text-white group-hover:text-teal-300 transition-colors truncate">—</p>
+            </div>
+          </a>
+
+          <a
+            id="model-next-link"
+            href="models.html"
+            class="group rounded-2xl bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 p-5 transition-colors flex items-center justify-end gap-4 text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+          >
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-sans text-slate-400 mb-0.5" data-i18n="modeldetail.next_label">Next model</p>
+              <p id="model-next-title" class="font-title text-sm font-semibold text-white group-hover:text-teal-300 transition-colors truncate">—</p>
+            </div>
+            <img id="model-next-thumb" src="" alt="" referrerpolicy="no-referrer" class="w-16 h-12 rounded-lg object-cover bg-[#070c12] shrink-0" />
+          </a>
+        </nav>
+
+        <!-- Other Models Quick Links -->
+        <section class="pt-4">
+          <div class="flex items-baseline justify-between gap-4 mb-5">
+            <h2 class="font-title text-lg font-semibold tracking-tight text-white" data-i18n="modeldetail.heading_more">
+              Other models
+            </h2>
+            <a href="models.html" class="text-xs font-title font-medium text-teal-400 hover:text-teal-300 transition-colors whitespace-nowrap" data-i18n="modeldetail.back_link">
+              Back to Models
+            </a>
+          </div>
+          <div id="model-other-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4"></div>
+        </section>
+      </article>
+    </main>
+
+    <!-- Unified Footer Mount -->
+    <footer id="site-footer" class="w-full bg-[#05080c] border-t border-teal-950/80 py-12 md:py-16 px-4 sm:px-6 lg:px-8 text-slate-400 mt-auto"></footer>
+
+    <!-- Unified i18n, Images & Layout Scripts -->
+    <script type="module" src="/shared/i18n.js"></script>
+    <script type="module" src="/shared/images.js"></script>
+    <script type="module" src="/shared/layout.js"></script>
+
+    <!-- 3D Model Detail Controller -->
+    <script type="module">
+      import { initModelViewer, getMeshThumbnailUrl } from '/src/models-viewer.ts';
+
+      (function () {
+        const contentEl = document.getElementById('model-content');
+        const notFoundEl = document.getElementById('model-not-found');
+        const breadcrumbEl = document.getElementById('model-breadcrumb');
+        const titleEl = document.getElementById('model-title');
+        const leadEl = document.getElementById('model-lead');
+        const captionEl = document.getElementById('model-caption');
+        const descEl = document.getElementById('model-description');
+        const licenseHeadingEl = document.getElementById('license-heading');
+        const licenseDescEl = document.getElementById('license-desc');
+        const factCategory = document.getElementById('fact-category');
+        const factPolycount = document.getElementById('fact-polycount');
+        const factFormats = document.getElementById('fact-formats');
+        const factLicense = document.getElementById('fact-license');
+        const specPolycount = document.getElementById('spec-polycount');
+        const specFormats = document.getElementById('spec-formats');
+        const specTextures = document.getElementById('spec-textures');
+        const specLicense = document.getElementById('spec-license');
+        const downloadBtn = document.getElementById('model-download-btn');
+        const downloadLabel = document.getElementById('model-download-label');
+        const sketchfabBtn = document.getElementById('model-sketchfab-btn');
+        const canvasContainer = document.getElementById('three-canvas-container');
+        const sketchfabContainer = document.getElementById('sketchfab-viewer-container');
+        const sketchfabIframe = document.getElementById('sketchfab-viewer-iframe');
+        const viewerBottomToolbar = document.getElementById('viewer-bottom-toolbar');
+        const wireframeBtn = document.getElementById('viewer-wireframe-btn');
+        const resetBtn = document.getElementById('viewer-reset-btn');
+        const autorotateBtn = document.getElementById('viewer-autorotate-btn');
+        const prevLink = document.getElementById('model-prev-link');
+        const prevThumb = document.getElementById('model-prev-thumb');
+        const prevTitle = document.getElementById('model-prev-title');
+        const nextLink = document.getElementById('model-next-link');
+        const nextThumb = document.getElementById('model-next-thumb');
+        const nextTitle = document.getElementById('model-next-title');
+        const otherGrid = document.getElementById('model-other-grid');
+
+        let models = [];
+        let currentIndex = -1;
+        let viewerInstance = null;
+
+        function getLang() {
+          if (window.i18n && typeof window.i18n.getLanguage === 'function') {
+            return window.i18n.getLanguage();
+          }
+          try {
+            const saved = localStorage.getItem('sofia_portfolio_lang');
+            if (saved === 'pt' || saved === 'en') return saved;
+          } catch (_) {}
+          return (document.documentElement.lang || '').toLowerCase().startsWith('pt') ? 'pt' : 'en';
+        }
+
+        function t(key, fallback) {
+          if (window.i18n && typeof window.i18n.t === 'function') {
+            const val = window.i18n.t(key);
+            if (val && val !== key) return val;
+          }
+          return fallback;
+        }
+
+        function localized(field) {
+          if (!field) return '';
+          if (typeof field === 'object') {
+            const lang = getLang();
+            return field[lang] !== undefined ? field[lang] : (field.en || '');
+          }
+          return String(field);
+        }
+
+        function getCategoryLabel(model) {
+          if (model.category_label) return localized(model.category_label);
+          const isPt = getLang() === 'pt';
+          if (model.category === 'props') return isPt ? 'Adereço' : 'Prop';
+          if (model.category === 'hard-surface') return isPt ? 'Superfície Rígida' : 'Hard Surface';
+          return isPt ? 'Ambiente' : 'Environment';
+        }
+
+        function ensureViewer() {
+          if (!viewerInstance && canvasContainer) {
+            viewerInstance = initModelViewer(canvasContainer);
+          }
+          return viewerInstance;
+        }
+
+        function renderModel() {
+          if (!models.length || currentIndex < 0) {
+            if (contentEl) contentEl.classList.add('hidden');
+            if (notFoundEl) notFoundEl.classList.remove('hidden');
+            return;
+          }
+
+          if (contentEl) contentEl.classList.remove('hidden');
+          if (notFoundEl) notFoundEl.classList.add('hidden');
+
+          const model = models[currentIndex];
+          const isPt = getLang() === 'pt';
+          const idxLabel = String(currentIndex + 1).padStart(2, '0');
+          const title = localized(model.title);
+          const category = getCategoryLabel(model);
+          const desc = localized(model.description);
+          const alt = localized(model.alt) || title;
+          const polycount = model.polycount || (isPt ? 'Otimizado em tempo real' : 'Real-time optimized');
+          const formats = Array.isArray(model.formats) ? model.formats.join(', ') : 'BLEND, GLB, FBX, OBJ';
+          const textures = model.textures ? localized(model.textures) : '2K / 4K Metallic Roughness';
+          const isCC0 = !model.license || String(model.license).toUpperCase().includes('CC0');
+          const licenseShort = isCC0 ? (isPt ? 'CC0 (Domínio Público)' : 'CC0 (Public Domain)') : (isPt ? 'Mostra (Visualização)' : 'Showcase (View Only)');
+          const sectionPrefix = t('models.section_tag', 'Digital work · 3D / Assets / Models');
+
+          document.title = `${title} — Sofia`;
+          if (breadcrumbEl) breadcrumbEl.textContent = `${sectionPrefix} / ${idxLabel}`;
+          if (titleEl) titleEl.textContent = title;
+          if (leadEl) leadEl.textContent = desc;
+          if (captionEl) captionEl.textContent = alt;
+          if (descEl) descEl.textContent = desc;
+
+          if (factCategory) factCategory.textContent = category;
+          if (factPolycount) factPolycount.textContent = polycount;
+          if (factFormats) factFormats.textContent = formats;
+          if (factLicense) factLicense.textContent = licenseShort;
+
+          if (specPolycount) specPolycount.textContent = polycount;
+          if (specFormats) specFormats.textContent = formats;
+          if (specTextures) specTextures.textContent = textures;
+          if (specLicense) specLicense.textContent = licenseShort;
+
+          if (licenseHeadingEl && licenseDescEl) {
+            if (isCC0) {
+              licenseHeadingEl.textContent = 'Creative Commons Zero — 1.0 Universal';
+              licenseDescEl.textContent = isPt
+                ? 'Dedicado ao Domínio Público. Gratuito para projetos comerciais e pessoais — videojogos, VFX, animação, arquitetura e uso educativo sem restrições.'
+                : 'Dedicated to the Public Domain. Free for commercial and personal projects — video games, VFX, animation, architecture, and educational use without restriction.';
+            } else {
+              licenseHeadingEl.textContent = isPt ? 'Mostra 3D Interativa' : 'Interactive 3D Showcase';
+              licenseDescEl.textContent = isPt
+                ? 'Modelo de portfólio alojado no Sketchfab para inspeção interativa em tempo real no visualizador 3D.'
+                : 'Portfolio showcase model hosted on Sketchfab for real-time interactive inspection inside the 3D viewer.';
+            }
+          }
+
+          const isDownloadable = model.downloadable !== false && Boolean(model.download_url || model.downloadUrl);
+          const downloadUrl = model.download_url || model.downloadUrl || '';
+          if (downloadBtn) {
+            if (isDownloadable && downloadUrl) {
+              downloadBtn.classList.remove('hidden');
+              downloadBtn.href = downloadUrl;
+              if (downloadUrl.startsWith('http://') || downloadUrl.startsWith('https://')) {
+                downloadBtn.removeAttribute('download');
+                downloadBtn.setAttribute('target', '_blank');
+                downloadBtn.setAttribute('rel', 'noopener noreferrer');
+              } else {
+                downloadBtn.setAttribute('download', model.download_file || `${model.id}-pack.zip`);
+                downloadBtn.removeAttribute('target');
+                downloadBtn.removeAttribute('rel');
+              }
+              if (downloadLabel) {
+                downloadLabel.textContent = model.download_label
+                  ? localized(model.download_label)
+                  : (isPt ? 'Descarregar Recurso (.zip)' : 'Download Asset (.zip)');
+              }
+            } else {
+              downloadBtn.classList.add('hidden');
+              downloadBtn.removeAttribute('href');
+            }
+          }
+
+          if (sketchfabBtn) {
+            sketchfabBtn.href = model.sketchfab_url || model.sketchfabUrl || 'https://sketchfab.com/sofias3dcontent/models';
+          }
+
+          // Mount Sketchfab iframe or Three.js procedural viewer
+          const rawEmbedUrl = model.sketchfab_embed_url || model.sketchfabEmbedUrl || '';
+          let embedUrl = rawEmbedUrl;
+          if (rawEmbedUrl) {
+            try {
+              const u = new URL(rawEmbedUrl);
+              u.searchParams.set('autostart', '1');
+              u.searchParams.set('preload', '1');
+              embedUrl = u.toString();
+            } catch (_) {}
+          }
+
+          if (embedUrl && sketchfabContainer && sketchfabIframe) {
+            if (canvasContainer) canvasContainer.classList.add('hidden');
+            if (viewerBottomToolbar) viewerBottomToolbar.classList.add('hidden');
+            sketchfabContainer.classList.remove('hidden');
+            if (sketchfabIframe.getAttribute('src') !== embedUrl) {
+              sketchfabIframe.setAttribute('src', embedUrl);
+            }
+          } else {
+            if (sketchfabContainer) sketchfabContainer.classList.add('hidden');
+            if (sketchfabIframe && sketchfabIframe.getAttribute('src')) {
+              sketchfabIframe.setAttribute('src', 'about:blank');
+            }
+            if (canvasContainer) canvasContainer.classList.remove('hidden');
+            if (viewerBottomToolbar) viewerBottomToolbar.classList.remove('hidden');
+            const viewer = ensureViewer();
+            if (viewer) {
+              const meshType = model.mesh_type || model.meshType || model.category || 'lantern';
+              viewer.loadModel(meshType, model.id);
+              setTimeout(() => viewer.resize(), 50);
+            }
+          }
+
+          // Prev / Next links
+          const prevIdx = (currentIndex - 1 + models.length) % models.length;
+          const nextIdx = (currentIndex + 1) % models.length;
+          const prevModel = models[prevIdx];
+          const nextModel = models[nextIdx];
+
+          if (prevLink && prevThumb && prevTitle && prevModel) {
+            prevLink.href = `model-detail.html?id=${encodeURIComponent(prevModel.id)}`;
+            prevThumb.src = getMeshThumbnailUrl(prevModel.mesh_type || prevModel.category || 'lantern', prevModel.url);
+            prevThumb.alt = localized(prevModel.alt) || localized(prevModel.title);
+            prevTitle.textContent = localized(prevModel.title);
+          }
+
+          if (nextLink && nextThumb && nextTitle && nextModel) {
+            nextLink.href = `model-detail.html?id=${encodeURIComponent(nextModel.id)}`;
+            nextThumb.src = getMeshThumbnailUrl(nextModel.mesh_type || nextModel.category || 'lantern', nextModel.url);
+            nextThumb.alt = localized(nextModel.alt) || localized(nextModel.title);
+            nextTitle.textContent = localized(nextModel.title);
+          }
+
+          // Other models grid
+          if (otherGrid) {
+            otherGrid.innerHTML = '';
+            models.forEach((item, idx) => {
+              if (idx === currentIndex) return;
+              const a = document.createElement('a');
+              a.href = `model-detail.html?id=${encodeURIComponent(item.id)}`;
+              a.className = 'group block space-y-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 rounded-xl';
+              a.innerHTML = `
+                <div class="aspect-[4/3] w-full rounded-xl overflow-hidden bg-[#0c1520] border border-teal-900/35 group-hover:border-teal-600/70 transition-colors">
+                  <img
+                    src="${getMeshThumbnailUrl(item.mesh_type || item.category || 'lantern', item.url)}"
+                    alt="${localized(item.alt) || localized(item.title)}"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03] brightness-90 group-hover:brightness-105"
+                  />
+                </div>
+                <p class="font-title text-xs font-medium text-slate-300 group-hover:text-teal-300 transition-colors truncate">
+                  ${String(idx + 1).padStart(2, '0')} · ${localized(item.title)}
+                </p>
+              `;
+              otherGrid.appendChild(a);
+            });
+          }
+        }
+
+        if (wireframeBtn) {
+          wireframeBtn.addEventListener('click', () => {
+            const viewer = viewerInstance;
+            if (!viewer) return;
+            const active = viewer.toggleWireframe();
+            wireframeBtn.classList.toggle('text-teal-300', active);
+            wireframeBtn.classList.toggle('border-teal-500/70', active);
+          });
+        }
+
+        if (resetBtn) {
+          resetBtn.addEventListener('click', () => {
+            if (viewerInstance) viewerInstance.resetView();
+          });
+        }
+
+        if (autorotateBtn) {
+          autorotateBtn.addEventListener('click', () => {
+            if (!viewerInstance) return;
+            const active = viewerInstance.toggleAutoRotate();
+            autorotateBtn.classList.toggle('text-teal-300', active);
+            autorotateBtn.classList.toggle('border-teal-500/70', active);
+          });
+        }
+
+        window.addEventListener('resize', () => {
+          if (viewerInstance) viewerInstance.resize();
+        });
+        window.addEventListener('languagechange', renderModel);
+
+        async function init() {
+          const params = new URLSearchParams(window.location.search);
+          const requestedId = (params.get('id') || '').trim();
+
+          try {
+            const res = await fetch('/images.json?t=' + Date.now(), { cache: 'no-cache' });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const data = await res.json();
+            models = Array.isArray(data.models) ? data.models : [];
+          } catch (err) {
+            console.warn('[model-detail] Could not load models:', err);
+            models = [];
+          }
+
+          if (models.length) {
+            const matchIdx = requestedId ? models.findIndex((m) => m.id === requestedId) : 0;
+            currentIndex = matchIdx >= 0 ? matchIdx : -1;
+          }
+
+          renderModel();
+        }
+
+        init();
+      })();
+    </script>
+  </body>
+</html>

@@ -4,13 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title data-i18n="editedimages.meta_title">Product design — Sofia</title>
-    <meta name="description" data-i18n-meta="editedimages.meta_desc" content="Browse product design projects through an interactive image menu of project placeholders by Sofia." />
+    <meta name="description" data-i18n-meta="editedimages.meta_desc" content="Browse product design project placeholders and open each project page for full details." />
     <link rel="canonical" href="edited-images.html" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     <!-- Open Graph & Social Card Previews -->
     <meta property="og:title" data-i18n-meta="editedimages.og_title" content="Product design — Sofia" />
-    <meta property="og:description" data-i18n-meta="editedimages.og_desc" content="Browse product design projects through an interactive image menu of project placeholders by Sofia." />
+    <meta property="og:description" data-i18n-meta="editedimages.og_desc" content="Browse product design project placeholders and open each project page for full details." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="edited-images.html" />
     <meta property="og:image" content="/assets/product-design/project-01.jpg" />
@@ -19,7 +19,7 @@
     <meta property="og:image:alt" content="Product design — Sofia" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" data-i18n-meta="editedimages.og_title" content="Product design — Sofia" />
-    <meta name="twitter:description" data-i18n-meta="editedimages.og_desc" content="Browse product design projects through an interactive image menu of project placeholders by Sofia." />
+    <meta name="twitter:description" data-i18n-meta="editedimages.og_desc" content="Browse product design project placeholders and open each project page for full details." />
     <meta name="twitter:image" content="/assets/product-design/project-01.jpg" />
     <meta name="theme-color" content="#080d12" />
 
@@ -62,132 +62,23 @@
           Product design
         </h1>
         <p class="font-serif text-slate-300 text-base sm:text-lg leading-relaxed" data-i18n="editedimages.subtitle">
-          Select any image below to switch between product design project placeholders.
+          Select any project below to open its dedicated page.
         </p>
       </header>
 
-      <!-- Active Project Showcase -->
-      <section
-        id="project-showcase"
-        aria-live="polite"
-        class="mb-14 rounded-2xl bg-[#0c1520] border border-teal-900/35 p-5 sm:p-8"
-      >
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-stretch">
-          <!-- Preview Image (opens full lightbox) -->
-          <div class="lg:col-span-7">
-            <button
-              type="button"
-              id="showcase-image-btn"
-              class="group relative w-full h-full min-h-[240px] aspect-[4/3] lg:aspect-auto rounded-xl overflow-hidden bg-[#070c12] block text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
-              aria-label="Expand project image"
-            >
-              <img
-                id="showcase-image"
-                src="/assets/product-design/project-01.jpg"
-                alt="Minimalist anodized aluminum desk lamp product design placeholder"
-                referrerpolicy="no-referrer"
-                class="w-full h-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.02]"
-              />
-              <div
-                id="showcase-image-fallback"
-                class="hidden absolute inset-0 bg-gradient-to-br from-[#0e1b29] via-[#0c1520] to-[#081018] flex flex-col items-center justify-center gap-2 text-slate-400 p-6 text-center"
-              >
-                <svg class="w-8 h-8 text-teal-400/70" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                </svg>
-                <span id="showcase-fallback-title" class="font-title text-sm text-slate-300">Project 01</span>
-              </div>
-              <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#05090e]/75 via-[#05090e]/25 to-transparent pointer-events-none"></div>
-              <span class="absolute bottom-3.5 right-3.5 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#080d12]/85 text-xs font-title font-medium text-slate-100 backdrop-blur-sm transition-colors group-hover:text-teal-300">
-                <svg class="w-3.5 h-3.5 text-teal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
-                </svg>
-                <span class="whitespace-nowrap shrink-0" data-i18n="editedimages.btn_expand">Expand image</span>
-              </span>
-            </button>
-          </div>
-
-          <!-- Project Details & Prev/Next Navigation -->
-          <div class="lg:col-span-5 flex flex-col justify-between gap-8">
-            <div>
-              <p class="text-xs font-sans text-teal-400 tabular-nums mb-3" id="showcase-kicker">
-                01 of 06 · Lighting · Placeholder
-              </p>
-              <h2
-                id="showcase-title"
-                class="font-title text-2xl sm:text-3xl font-bold tracking-tight text-white mb-4 [text-wrap:balance]"
-              >
-                Project 01 — Desk Lamp
-              </h2>
-              <p
-                id="showcase-description"
-                class="font-serif text-slate-300 text-base leading-relaxed max-w-[65ch]"
-              >
-                Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.
-              </p>
-
-              <!-- Hairline-separated details -->
-              <dl class="mt-7 pt-5 border-t border-teal-950/80 space-y-3 text-sm font-sans">
-                <div class="flex items-baseline justify-between gap-4">
-                  <dt class="text-slate-400" data-i18n="editedimages.meta_discipline">Discipline</dt>
-                  <dd id="showcase-discipline" class="text-slate-100 font-medium text-right">Lighting</dd>
-                </div>
-                <div class="flex items-baseline justify-between gap-4 pt-3 border-t border-teal-950/60">
-                  <dt class="text-slate-400" data-i18n="editedimages.meta_status">Slot</dt>
-                  <dd class="text-slate-100 text-right" data-i18n="editedimages.meta_status_val">Placeholder — Ready to replace</dd>
-                </div>
-                <div class="flex items-baseline justify-between gap-4 pt-3 border-t border-teal-950/60">
-                  <dt class="text-slate-400" data-i18n="editedimages.meta_view">Preview</dt>
-                  <dd class="text-slate-100 text-right" data-i18n="editedimages.meta_view_val">Click image to zoom &amp; pan</dd>
-                </div>
-              </dl>
-            </div>
-
-            <!-- Previous / Next Controls -->
-            <div class="flex items-center justify-between gap-3 pt-4 border-t border-teal-950/80">
-              <button
-                type="button"
-                id="showcase-prev-btn"
-                class="inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[42px] rounded-xl text-sm font-title font-medium text-slate-200 bg-[#080d12] hover:bg-[#121e2b] border border-teal-900/50 transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
-              >
-                <svg class="w-4 h-4 text-teal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-                </svg>
-                <span data-i18n="editedimages.btn_prev">Previous</span>
-              </button>
-
-              <span id="showcase-counter" class="text-xs font-mono tabular-nums text-slate-400 whitespace-nowrap shrink-0">
-                01 / 06
-              </span>
-
-              <button
-                type="button"
-                id="showcase-next-btn"
-                class="inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[42px] rounded-xl text-sm font-title font-medium text-[#061014] bg-teal-400 hover:bg-teal-300 transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-300"
-              >
-                <span data-i18n="editedimages.btn_next">Next</span>
-                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-                </svg>
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Image Menu: Project Navigation Grid -->
+      <!-- Projects Image Menu Grid (Each card redirects to its dedicated project page) -->
       <section aria-labelledby="projects-menu-heading">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 mb-6 border-b border-teal-950/70">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 mb-7 border-b border-teal-950/70">
           <div class="flex items-baseline gap-3">
             <h2 id="projects-menu-heading" class="font-title text-xl font-semibold tracking-tight text-white" data-i18n="editedimages.menu_heading">
               Projects
             </h2>
             <span id="projects-menu-count" class="text-xs font-sans text-slate-400 tabular-nums">
-              6 placeholders
+              6 projects
             </span>
           </div>
           <p class="text-xs font-sans text-slate-400" data-i18n="editedimages.menu_hint">
-            Click an image or use arrow keys to navigate
+            Click any project to open its full page
           </p>
         </div>
 
@@ -201,12 +92,10 @@
           </p>
         </div>
 
-        <!-- 3-Column Image Menu Grid -->
+        <!-- 3-Column Image Links Grid -->
         <div
           id="product-image-menu"
-          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"
-          role="group"
-          aria-label="Product design project menu"
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
         >
           <!-- Populated dynamically from /images.json -->
         </div>
@@ -216,35 +105,19 @@
     <!-- Unified Footer Mount -->
     <footer id="site-footer" class="w-full bg-[#05080c] border-t border-teal-950/80 py-12 md:py-16 px-4 sm:px-6 lg:px-8 text-slate-400 mt-auto"></footer>
 
-    <!-- Unified i18n, Images, Lightbox & Layout Scripts -->
+    <!-- Unified i18n, Images & Layout Scripts -->
     <script type="module" src="/shared/i18n.js"></script>
     <script type="module" src="/shared/images.js"></script>
-    <script type="module" src="/shared/lightbox.js"></script>
     <script type="module" src="/shared/layout.js"></script>
 
-    <!-- Product Design Project Image Menu Controller -->
+    <!-- Product Design Project Directory Controller -->
     <script type="module">
-      import { openLightbox } from '/shared/lightbox.js';
-
       (function () {
         const menuGrid = document.getElementById('product-image-menu');
         const emptyState = document.getElementById('projects-empty-state');
-        const showcaseSection = document.getElementById('project-showcase');
-        const showcaseImg = document.getElementById('showcase-image');
-        const showcaseFallback = document.getElementById('showcase-image-fallback');
-        const showcaseFallbackTitle = document.getElementById('showcase-fallback-title');
-        const showcaseImgBtn = document.getElementById('showcase-image-btn');
-        const showcaseKicker = document.getElementById('showcase-kicker');
-        const showcaseTitle = document.getElementById('showcase-title');
-        const showcaseDescription = document.getElementById('showcase-description');
-        const showcaseDiscipline = document.getElementById('showcase-discipline');
-        const showcaseCounter = document.getElementById('showcase-counter');
-        const prevBtn = document.getElementById('showcase-prev-btn');
-        const nextBtn = document.getElementById('showcase-next-btn');
         const menuCount = document.getElementById('projects-menu-count');
 
         let projects = [];
-        let activeIndex = 0;
 
         function getLang() {
           if (window.i18n && typeof window.i18n.getLanguage === 'function') {
@@ -274,68 +147,12 @@
           return String(field);
         }
 
-        function formatNum(num) {
-          return String(num).padStart(2, '0');
-        }
-
-        function readHashIndex() {
-          const hash = (window.location.hash || '').replace(/^#/, '').trim();
-          if (!hash || !projects.length) return -1;
-          return projects.findIndex((item) => item.id === hash);
-        }
-
-        function updateHash(project) {
-          if (!project || !project.id) return;
-          try {
-            if (window.location.hash !== '#' + project.id) {
-              history.replaceState(null, '', '#' + project.id);
-            }
-          } catch (_) {}
-        }
-
-        function renderShowcase() {
-          if (!projects.length) {
-            if (showcaseSection) showcaseSection.classList.add('hidden');
-            return;
-          }
-          if (showcaseSection) showcaseSection.classList.remove('hidden');
-
-          const project = projects[activeIndex] || projects[0];
-          const title = localized(project.title);
-          const category = localized(project.category);
-          const description = localized(project.description);
-          const alt = localized(project.alt) || title;
-          const idxLabel = project.index || formatNum(activeIndex + 1);
-          const totalLabel = formatNum(projects.length);
-          const ofWord = t('editedimages.of_label', 'of');
-          const placeholderWord = t('editedimages.placeholder_label', 'Placeholder');
-
-          if (showcaseImg && showcaseFallback) {
-            showcaseImg.classList.remove('hidden');
-            showcaseFallback.classList.add('hidden');
-            showcaseImg.onerror = () => {
-              showcaseImg.classList.add('hidden');
-              showcaseFallback.classList.remove('hidden');
-            };
-            showcaseImg.src = project.url;
-            showcaseImg.alt = alt;
-          }
-          if (showcaseFallbackTitle) showcaseFallbackTitle.textContent = title;
-          if (showcaseImgBtn) showcaseImgBtn.setAttribute('aria-label', `${t('editedimages.btn_expand', 'Expand image')}: ${title}`);
-          if (showcaseKicker) showcaseKicker.textContent = `${idxLabel} ${ofWord} ${totalLabel} · ${category} · ${placeholderWord}`;
-          if (showcaseTitle) showcaseTitle.textContent = title;
-          if (showcaseDescription) showcaseDescription.textContent = description;
-          if (showcaseDiscipline) showcaseDiscipline.textContent = category;
-          if (showcaseCounter) showcaseCounter.textContent = `${idxLabel} / ${totalLabel}`;
-        }
-
-        function renderMenu() {
+        function renderProjects() {
           if (!menuGrid) return;
           menuGrid.innerHTML = '';
 
           if (menuCount) {
-            const countLabel = t('editedimages.menu_count', 'placeholders');
-            menuCount.textContent = `${projects.length} ${countLabel}`;
+            menuCount.textContent = `${projects.length} ${t('editedimages.menu_count', 'projects')}`;
           }
 
           if (!projects.length) {
@@ -348,37 +165,29 @@
           menuGrid.classList.remove('hidden');
 
           const placeholderWord = t('editedimages.placeholder_label', 'Placeholder');
+          const openWord = t('editedimages.view_project', 'Open project');
 
           projects.forEach((project, idx) => {
-            const isActive = idx === activeIndex;
+            const id = project.id || `project-${String(idx + 1).padStart(2, '0')}`;
+            const idxLabel = project.index || String(idx + 1).padStart(2, '0');
             const title = localized(project.title);
             const category = localized(project.category);
+            const description = localized(project.description);
             const alt = localized(project.alt) || title;
-            const idxLabel = project.index || formatNum(idx + 1);
 
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.dataset.projectIndex = String(idx);
-            btn.dataset.projectId = project.id || `project-${idxLabel}`;
-            btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-            btn.className = [
-              'group relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-[#0c1520] text-left cursor-pointer transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400',
-              isActive
-                ? 'ring-2 ring-teal-400 ring-offset-2 ring-offset-[#080d12]'
-                : 'border border-teal-900/40 hover:border-teal-600/70'
-            ].join(' ');
+            const link = document.createElement('a');
+            link.href = `product-project.html?id=${encodeURIComponent(id)}`;
+            link.className = 'group flex flex-col rounded-2xl overflow-hidden bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400';
+
+            const media = document.createElement('div');
+            media.className = 'relative aspect-[4/3] w-full overflow-hidden bg-[#070c12]';
 
             const img = document.createElement('img');
             img.src = project.thumb || project.url;
             img.alt = alt;
             img.loading = idx < 3 ? 'eager' : 'lazy';
             img.setAttribute('referrerpolicy', 'no-referrer');
-            img.className = [
-              'w-full h-full object-cover object-center transition-all duration-300 ease-out',
-              isActive
-                ? 'brightness-100 scale-[1.02]'
-                : 'brightness-75 group-hover:brightness-95 group-hover:scale-[1.03]'
-            ].join(' ');
+            img.className = 'w-full h-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.03] filter brightness-95 group-hover:brightness-105';
 
             const fallback = document.createElement('div');
             fallback.className = 'hidden absolute inset-0 bg-gradient-to-br from-[#0f1c2a] to-[#081018] flex items-center justify-center text-teal-400/60';
@@ -393,101 +202,50 @@
             };
 
             const scrim = document.createElement('div');
-            scrim.className = 'absolute inset-0 bg-gradient-to-t from-[#05090e]/92 via-[#05090e]/30 to-transparent pointer-events-none';
+            scrim.className = 'absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#05090e]/70 to-transparent pointer-events-none';
 
-            const caption = document.createElement('div');
-            caption.className = 'absolute inset-x-0 bottom-0 p-4 flex flex-col gap-0.5';
+            media.appendChild(img);
+            media.appendChild(fallback);
+            media.appendChild(scrim);
 
-            const meta = document.createElement('span');
-            meta.className = `text-xs font-sans tabular-nums ${isActive ? 'text-teal-300' : 'text-slate-300/90'}`;
+            const body = document.createElement('div');
+            body.className = 'flex-1 flex flex-col justify-between p-5 gap-4';
+
+            const textWrap = document.createElement('div');
+            textWrap.className = 'space-y-2';
+
+            const meta = document.createElement('p');
+            meta.className = 'text-xs font-sans text-slate-400 tabular-nums';
             meta.textContent = `${idxLabel} · ${category} · ${placeholderWord}`;
 
-            const heading = document.createElement('span');
-            heading.className = 'font-title text-sm sm:text-base font-semibold text-white tracking-tight truncate';
+            const heading = document.createElement('h3');
+            heading.className = 'font-title text-lg font-semibold text-white tracking-tight group-hover:text-teal-300 transition-colors';
             heading.textContent = title;
 
-            caption.appendChild(meta);
-            caption.appendChild(heading);
+            const desc = document.createElement('p');
+            desc.className = 'font-serif text-sm text-slate-300/90 leading-relaxed line-clamp-2';
+            desc.textContent = description;
 
-            btn.appendChild(img);
-            btn.appendChild(fallback);
-            btn.appendChild(scrim);
-            btn.appendChild(caption);
+            textWrap.appendChild(meta);
+            textWrap.appendChild(heading);
+            textWrap.appendChild(desc);
 
-            btn.addEventListener('click', () => {
-              selectProject(idx, { scrollIntoView: true, updateUrlHash: true });
-            });
+            const action = document.createElement('span');
+            action.className = 'inline-flex items-center gap-1.5 text-xs font-title font-medium text-teal-400 group-hover:text-teal-300 transition-colors whitespace-nowrap';
+            action.innerHTML = `
+              <span>${openWord}</span>
+              <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            `;
 
-            menuGrid.appendChild(btn);
-          });
-        }
+            body.appendChild(textWrap);
+            body.appendChild(action);
 
-        function selectProject(index, options = {}) {
-          if (!projects.length) return;
-          activeIndex = (index + projects.length) % projects.length;
-          renderShowcase();
-          renderMenu();
-          if (options.updateUrlHash) {
-            updateHash(projects[activeIndex]);
-          }
-          if (options.scrollIntoView && showcaseSection) {
-            const rect = showcaseSection.getBoundingClientRect();
-            if (rect.top < 72 || rect.top > window.innerHeight * 0.6) {
-              showcaseSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
-          }
-        }
+            link.appendChild(media);
+            link.appendChild(body);
 
-        function isLightboxOpen() {
-          const lb = document.querySelector('[role="dialog"][aria-modal="true"]');
-          return Boolean(lb && !lb.classList.contains('hidden') && lb.getAttribute('aria-hidden') !== 'true');
-        }
-
-        function bindEvents() {
-          if (prevBtn) {
-            prevBtn.addEventListener('click', () => selectProject(activeIndex - 1, { updateUrlHash: true }));
-          }
-          if (nextBtn) {
-            nextBtn.addEventListener('click', () => selectProject(activeIndex + 1, { updateUrlHash: true }));
-          }
-          if (showcaseImgBtn) {
-            showcaseImgBtn.addEventListener('click', () => {
-              if (!projects.length) return;
-              const items = projects.map((p) => ({
-                url: p.url,
-                thumb: p.thumb || p.url,
-                alt: {
-                  en: localized(p.title),
-                  pt: localized(p.title)
-                }
-              }));
-              openLightbox(items, activeIndex, showcaseImgBtn);
-            });
-          }
-
-          window.addEventListener('keydown', (e) => {
-            if (!projects.length || isLightboxOpen()) return;
-            const tag = (e.target && e.target.tagName || '').toLowerCase();
-            if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
-            if (e.key === 'ArrowRight') {
-              e.preventDefault();
-              selectProject(activeIndex + 1, { updateUrlHash: true });
-            } else if (e.key === 'ArrowLeft') {
-              e.preventDefault();
-              selectProject(activeIndex - 1, { updateUrlHash: true });
-            }
-          });
-
-          window.addEventListener('hashchange', () => {
-            const idx = readHashIndex();
-            if (idx >= 0 && idx !== activeIndex) {
-              selectProject(idx, { scrollIntoView: true, updateUrlHash: false });
-            }
-          });
-
-          window.addEventListener('languagechange', () => {
-            renderShowcase();
-            renderMenu();
+            menuGrid.appendChild(link);
           });
         }
 
@@ -501,15 +259,10 @@
             console.warn('[product-design] Could not load product-design-projects:', err);
             projects = [];
           }
-
-          const hashIdx = readHashIndex();
-          activeIndex = hashIdx >= 0 ? hashIdx : 0;
-
-          bindEvents();
-          renderShowcase();
-          renderMenu();
+          renderProjects();
         }
 
+        window.addEventListener('languagechange', renderProjects);
         init();
       })();
     </script>

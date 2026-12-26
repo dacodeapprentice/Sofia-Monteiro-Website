@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="websitedetail.meta_title">Website Project — Sofia</title>
+    <meta name="description" data-i18n-meta="websitedetail.meta_desc" content="Detailed overview, highlights, and direct link for a live website created by Sofia." />
+    <link rel="canonical" href="website-detail.html" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph & Social Card Previews -->
+    <meta property="og:title" content="Website Project — Sofia" />
+    <meta property="og:description" content="Detailed overview, highlights, and direct link for a live website created by Sofia." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="website-detail.html" />
+    <meta property="og:image" content="https://iili.io/naGx4yb.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#080d12" />
+
+    <!-- Google Fonts: Lora for reading text (serif), Plus Jakarta Sans for titles (non-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Anti-Flash Early Language Setter -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('sofia_portfolio_lang');
+          var lang = (saved === 'pt' || saved === 'en') ? saved : ((navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('pt') ? 'pt' : 'en');
+          document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en';
+          document.documentElement.setAttribute('data-lang', lang);
+        } catch(e) {}
+      })();
+    </script>
+
+    <!-- Shared Tailwind CSS Stylesheet -->
+    <link rel="stylesheet" href="/shared/style.css" />
+  </head>
+  <body class="bg-[#080d12] text-slate-200 antialiased selection:bg-teal-500/30 selection:text-teal-200 min-h-screen flex flex-col justify-between relative">
+
+    <!-- Unified Header Mount -->
+    <header id="site-header" class="sticky top-0 z-30 w-full bg-[#080d12]/90 backdrop-blur-md border-b border-teal-950/70 transition-colors"></header>
+
+    <!-- Unified Slide-out Drawer Mount -->
+    <div id="site-drawer"></div>
+
+    <!-- Main Content Container: Dedicated Website Detail Page -->
+    <main class="flex-1 w-full max-w-5xl mx-auto py-12 md:py-20 px-4 sm:px-6 lg:px-8">
+
+      <!-- Back Navigation -->
+      <div class="mb-8">
+        <a
+          href="website.html"
+          class="inline-flex items-center gap-2 text-sm font-title font-medium text-teal-400 hover:text-teal-300 transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 rounded-md"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          <span data-i18n="websitedetail.back_link">Back to Websites</span>
+        </a>
+      </div>
+
+      <!-- Not Found Fallback -->
+      <section id="site-not-found" class="hidden rounded-2xl bg-[#0c1520] border border-teal-900/35 p-10 text-center">
+        <h1 class="font-title text-2xl font-bold text-white mb-3" data-i18n="websitedetail.not_found_title">
+          Website not found
+        </h1>
+        <p class="font-serif text-slate-300 text-base max-w-md mx-auto mb-6" data-i18n="websitedetail.not_found_desc">
+          The requested website could not be loaded. Return to Websites to browse all projects.
+        </p>
+        <a
+          href="website.html"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-[#061014] text-sm font-title font-semibold transition-colors whitespace-nowrap"
+          data-i18n="websitedetail.back_link"
+        >
+          Back to Websites
+        </a>
+      </section>
+
+      <!-- Full Website Article -->
+      <article id="site-content" class="space-y-12 md:space-y-16">
+        <!-- Title & Intro Header -->
+        <header class="space-y-4">
+          <p id="site-breadcrumb" class="text-xs font-sans text-teal-400 tabular-nums">
+            Online work · Websites / 01
+          </p>
+          <h1 id="site-title" class="font-title text-4xl sm:text-5xl font-bold tracking-tight text-white [text-wrap:balance]">
+            Loading website...
+          </h1>
+          <p id="site-lead" class="font-serif text-slate-300 text-lg sm:text-xl leading-relaxed max-w-3xl"></p>
+          <div class="pt-2">
+            <a
+              id="site-hero-visit"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-[#061014] text-sm font-title font-semibold transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+            >
+              <span data-i18n="websitedetail.btn_visit">Visit Website</span>
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          </div>
+        </header>
+
+        <!-- Hero Screenshot (opens in zoom/pan lightbox) -->
+        <figure class="space-y-3">
+          <button
+            type="button"
+            id="site-hero-btn"
+            class="group relative w-full aspect-[4/3] sm:aspect-[16/10] rounded-2xl overflow-hidden bg-[#0c1520] border border-teal-900/35 block cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+            aria-label="Expand preview"
+          >
+            <img
+              id="site-hero-img"
+              src=""
+              alt=""
+              referrerpolicy="no-referrer"
+              class="w-full h-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+            />
+            <div
+              id="site-hero-fallback"
+              class="hidden absolute inset-0 bg-gradient-to-br from-[#0f1c2a] to-[#081018] flex items-center justify-center text-teal-400/60"
+            >
+              <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+              </svg>
+            </div>
+            <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#05090e]/75 via-[#05090e]/20 to-transparent pointer-events-none"></div>
+            <span class="absolute bottom-4 right-4 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#080d12]/85 text-xs font-title font-medium text-slate-100 backdrop-blur-sm group-hover:text-teal-300 transition-colors">
+              <svg class="w-3.5 h-3.5 text-teal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+              </svg>
+              <span class="whitespace-nowrap shrink-0" data-i18n="websitedetail.btn_expand">Expand preview</span>
+            </span>
+          </button>
+          <figcaption id="site-hero-caption" class="text-xs font-sans text-slate-400"></figcaption>
+        </figure>
+
+        <!-- Key Facts Row (Hairline-separated, unboxed) -->
+        <dl class="grid grid-cols-2 sm:grid-cols-4 gap-6 py-6 border-y border-teal-950/80 text-sm font-sans">
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="websitedetail.meta_year">Year</dt>
+            <dd id="site-year" class="text-white font-medium tabular-nums">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="websitedetail.meta_category">Category</dt>
+            <dd id="site-category" class="text-white font-medium">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="websitedetail.meta_type">Type</dt>
+            <dd id="site-type" class="text-white font-medium">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="websitedetail.meta_role">Role</dt>
+            <dd id="site-role" class="text-teal-300 font-medium">—</dd>
+          </div>
+        </dl>
+
+        <!-- Editorial Sections -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+          <div class="lg:col-span-7 space-y-10">
+            <section class="space-y-3">
+              <h2 class="font-title text-2xl font-semibold tracking-tight text-white" data-i18n="websitedetail.heading_overview">
+                Overview
+              </h2>
+              <p id="site-overview" class="font-serif text-slate-300 text-base sm:text-lg leading-relaxed max-w-[65ch]"></p>
+            </section>
+
+            <section class="space-y-4 pt-8 border-t border-teal-950/70">
+              <h2 class="font-title text-2xl font-semibold tracking-tight text-white" data-i18n="websitedetail.heading_highlights">
+                Highlights
+              </h2>
+              <ul id="site-highlights" class="space-y-3 font-serif text-slate-300 text-base leading-relaxed list-decimal list-inside marker:text-teal-400 marker:font-mono marker:text-sm"></ul>
+            </section>
+          </div>
+
+          <aside class="lg:col-span-5">
+            <div class="rounded-2xl bg-[#0c1520] border border-teal-900/35 p-6 sm:p-7 space-y-5">
+              <h2 class="font-title text-lg font-semibold tracking-tight text-white" data-i18n="websitedetail.heading_details">
+                Project details
+              </h2>
+              <dl class="divide-y divide-teal-950/70 text-sm font-sans">
+                <div class="py-3 flex items-baseline justify-between gap-4">
+                  <dt class="text-xs text-slate-400 shrink-0" data-i18n="websitedetail.meta_category">Category</dt>
+                  <dd id="aside-category" class="text-slate-100 text-right">—</dd>
+                </div>
+                <div class="py-3 flex items-baseline justify-between gap-4">
+                  <dt class="text-xs text-slate-400 shrink-0" data-i18n="websitedetail.meta_type">Type</dt>
+                  <dd id="aside-type" class="text-slate-100 text-right">—</dd>
+                </div>
+                <div class="py-3 flex flex-col gap-1">
+                  <dt class="text-xs text-slate-400" data-i18n="websitedetail.meta_url">Live URL</dt>
+                  <dd>
+                    <a id="aside-url-link" href="#" target="_blank" rel="noopener noreferrer" class="text-teal-300 hover:text-teal-200 underline underline-offset-4 break-all text-xs font-mono">—</a>
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="pt-2">
+                <a
+                  id="site-aside-visit"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-teal-400 hover:bg-teal-300 text-[#061014] font-title font-semibold text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+                >
+                  <span data-i18n="websitedetail.btn_visit">Visit Website</span>
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Previous / Next Website Navigation -->
+        <nav aria-label="Website pagination" class="pt-10 border-t border-teal-950/80 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <a
+            id="site-prev-link"
+            href="website.html"
+            class="group rounded-2xl bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 p-5 transition-colors flex items-center gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+          >
+            <img id="site-prev-thumb" src="" alt="" referrerpolicy="no-referrer" class="w-16 h-12 rounded-lg object-cover bg-[#070c12] shrink-0" />
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-sans text-slate-400 mb-0.5" data-i18n="websitedetail.prev_label">Previous website</p>
+              <p id="site-prev-title" class="font-title text-sm font-semibold text-white group-hover:text-teal-300 transition-colors truncate">—</p>
+            </div>
+          </a>
+
+          <a
+            id="site-next-link"
+            href="website.html"
+            class="group rounded-2xl bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 p-5 transition-colors flex items-center justify-end gap-4 text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+          >
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-sans text-slate-400 mb-0.5" data-i18n="websitedetail.next_label">Next website</p>
+              <p id="site-next-title" class="font-title text-sm font-semibold text-white group-hover:text-teal-300 transition-colors truncate">—</p>
+            </div>
+            <img id="site-next-thumb" src="" alt="" referrerpolicy="no-referrer" class="w-16 h-12 rounded-lg object-cover bg-[#070c12] shrink-0" />
+          </a>
+        </nav>
+
+        <!-- Other Websites Quick Links -->
+        <section class="pt-4">
+          <div class="flex items-baseline justify-between gap-4 mb-5">
+            <h2 class="font-title text-lg font-semibold tracking-tight text-white" data-i18n="websitedetail.heading_more">
+              Other websites
+            </h2>
+            <a href="website.html" class="text-xs font-title font-medium text-teal-400 hover:text-teal-300 transition-colors whitespace-nowrap" data-i18n="websitedetail.back_link">
+              Back to Websites
+            </a>
+          </div>
+          <div id="site-other-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4"></div>
+        </section>
+      </article>
+    </main>
+
+    <!-- Unified Footer Mount -->
+    <footer id="site-footer" class="w-full bg-[#05080c] border-t border-teal-950/80 py-12 md:py-16 px-4 sm:px-6 lg:px-8 text-slate-400 mt-auto"></footer>
+
+    <!-- Unified i18n, Images, Lightbox & Layout Scripts -->
+    <script type="module" src="/shared/i18n.js"></script>
+    <script type="module" src="/shared/images.js"></script>
+    <script type="module" src="/shared/lightbox.js"></script>
+    <script type="module" src="/shared/layout.js"></script>
+
+    <!-- Website Detail Page Controller -->
+    <script type="module">
+      import { openLightbox } from '/shared/lightbox.js';
+
+      (function () {
+        const contentEl = document.getElementById('site-content');
+        const notFoundEl = document.getElementById('site-not-found');
+        const breadcrumbEl = document.getElementById('site-breadcrumb');
+        const titleEl = document.getElementById('site-title');
+        const leadEl = document.getElementById('site-lead');
+        const heroVisit = document.getElementById('site-hero-visit');
+        const asideVisit = document.getElementById('site-aside-visit');
+        const asideUrlLink = document.getElementById('aside-url-link');
+        const heroBtn = document.getElementById('site-hero-btn');
+        const heroImg = document.getElementById('site-hero-img');
+        const heroFallback = document.getElementById('site-hero-fallback');
+        const heroCaption = document.getElementById('site-hero-caption');
+        const yearEl = document.getElementById('site-year');
+        const categoryEl = document.getElementById('site-category');
+        const typeEl = document.getElementById('site-type');
+        const roleEl = document.getElementById('site-role');
+        const asideCategory = document.getElementById('aside-category');
+        const asideType = document.getElementById('aside-type');
+        const overviewEl = document.getElementById('site-overview');
+        const highlightsEl = document.getElementById('site-highlights');
+        const prevLink = document.getElementById('site-prev-link');
+        const prevThumb = document.getElementById('site-prev-thumb');
+        const prevTitle = document.getElementById('site-prev-title');
+        const nextLink = document.getElementById('site-next-link');
+        const nextThumb = document.getElementById('site-next-thumb');
+        const nextTitle = document.getElementById('site-next-title');
+        const otherGrid = document.getElementById('site-other-grid');
+
+        let projects = [];
+        let currentIndex = -1;
+
+        function getLang() {
+          if (window.i18n && typeof window.i18n.getLanguage === 'function') {
+            return window.i18n.getLanguage();
+          }
+          try {
+            const saved = localStorage.getItem('sofia_portfolio_lang');
+            if (saved === 'pt' || saved === 'en') return saved;
+          } catch (_) {}
+          return (document.documentElement.lang || '').toLowerCase().startsWith('pt') ? 'pt' : 'en';
+        }
+
+        function t(key, fallback) {
+          if (window.i18n && typeof window.i18n.t === 'function') {
+            const val = window.i18n.t(key);
+            if (val && val !== key) return val;
+          }
+          return fallback;
+        }
+
+        function localized(field) {
+          if (!field) return '';
+          if (Array.isArray(field)) return field;
+          if (typeof field === 'object') {
+            const lang = getLang();
+            return field[lang] !== undefined ? field[lang] : (field.en || '');
+          }
+          return String(field);
+        }
+
+        function renderSite() {
+          if (!projects.length || currentIndex < 0) {
+            if (contentEl) contentEl.classList.add('hidden');
+            if (notFoundEl) notFoundEl.classList.remove('hidden');
+            return;
+          }
+
+          if (contentEl) contentEl.classList.remove('hidden');
+          if (notFoundEl) notFoundEl.classList.add('hidden');
+
+          const site = projects[currentIndex];
+          const idxLabel = site.index || String(currentIndex + 1).padStart(2, '0');
+          const title = localized(site.title);
+          const category = localized(site.category);
+          const badge = localized(site.badge) || 'Website';
+          const role = localized(site.role) || 'Design & Development';
+          const desc = localized(site.description);
+          const overview = localized(site.overview) || desc;
+          const highlights = localized(site.highlights);
+          const alt = localized(site.alt) || title;
+          const externalUrl = site.external_url || '#';
+          const sectionPrefix = t('websites.section_tag', 'Online work · Websites');
+
+          document.title = `${title} — Sofia`;
+          if (breadcrumbEl) breadcrumbEl.textContent = `${sectionPrefix} / ${idxLabel}`;
+          if (titleEl) titleEl.textContent = title;
+          if (leadEl) leadEl.textContent = desc;
+          if (heroCaption) heroCaption.textContent = alt;
+          if (yearEl) yearEl.textContent = site.year || '2025';
+          if (categoryEl) categoryEl.textContent = category;
+          if (typeEl) typeEl.textContent = badge;
+          if (roleEl) roleEl.textContent = role;
+          if (asideCategory) asideCategory.textContent = category;
+          if (asideType) asideType.textContent = badge;
+          if (overviewEl) overviewEl.textContent = overview;
+
+          if (heroVisit) heroVisit.href = externalUrl;
+          if (asideVisit) asideVisit.href = externalUrl;
+          if (asideUrlLink) {
+            asideUrlLink.href = externalUrl;
+            asideUrlLink.textContent = externalUrl;
+          }
+
+          if (heroImg && heroFallback) {
+            heroImg.classList.remove('hidden');
+            heroFallback.classList.add('hidden');
+            heroImg.onerror = () => {
+              heroImg.classList.add('hidden');
+              heroFallback.classList.remove('hidden');
+            };
+            heroImg.src = site.url;
+            heroImg.alt = alt;
+          }
+
+          if (heroBtn) {
+            heroBtn.setAttribute('aria-label', `${t('websitedetail.btn_expand', 'Expand preview')}: ${title}`);
+          }
+
+          if (highlightsEl) {
+            highlightsEl.innerHTML = '';
+            const items = Array.isArray(highlights) ? highlights : [];
+            items.forEach((h) => {
+              const li = document.createElement('li');
+              li.textContent = String(h);
+              highlightsEl.appendChild(li);
+            });
+          }
+
+          const prevIdx = (currentIndex - 1 + projects.length) % projects.length;
+          const nextIdx = (currentIndex + 1) % projects.length;
+          const prevSite = projects[prevIdx];
+          const nextSite = projects[nextIdx];
+
+          if (prevLink && prevThumb && prevTitle && prevSite) {
+            prevLink.href = `website-detail.html?id=${encodeURIComponent(prevSite.id)}`;
+            prevThumb.src = prevSite.thumb || prevSite.url;
+            prevThumb.alt = localized(prevSite.alt) || localized(prevSite.title);
+            prevTitle.textContent = localized(prevSite.title);
+          }
+
+          if (nextLink && nextThumb && nextTitle && nextSite) {
+            nextLink.href = `website-detail.html?id=${encodeURIComponent(nextSite.id)}`;
+            nextThumb.src = nextSite.thumb || nextSite.url;
+            nextThumb.alt = localized(nextSite.alt) || localized(nextSite.title);
+            nextTitle.textContent = localized(nextSite.title);
+          }
+
+          if (otherGrid) {
+            otherGrid.innerHTML = '';
+            projects.forEach((item, idx) => {
+              if (idx === currentIndex) return;
+              const a = document.createElement('a');
+              a.href = `website-detail.html?id=${encodeURIComponent(item.id)}`;
+              a.className = 'group block space-y-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 rounded-xl';
+              a.innerHTML = `
+                <div class="aspect-[4/3] w-full rounded-xl overflow-hidden bg-[#0c1520] border border-teal-900/35 group-hover:border-teal-600/70 transition-colors">
+                  <img
+                    src="${item.thumb || item.url}"
+                    alt="${localized(item.alt) || localized(item.title)}"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03] brightness-90 group-hover:brightness-105"
+                  />
+                </div>
+                <p class="font-title text-xs font-medium text-slate-300 group-hover:text-teal-300 transition-colors truncate">
+                  ${item.index || String(idx + 1).padStart(2, '0')} · ${localized(item.title)}
+                </p>
+              `;
+              otherGrid.appendChild(a);
+            });
+          }
+        }
+
+        function bindEvents() {
+          if (heroBtn) {
+            heroBtn.addEventListener('click', () => {
+              if (!projects.length || currentIndex < 0) return;
+              const items = projects.map((s) => ({
+                url: s.url,
+                thumb: s.thumb || s.url,
+                alt: {
+                  en: localized(s.title),
+                  pt: localized(s.title)
+                }
+              }));
+              openLightbox(items, currentIndex, heroBtn);
+            });
+          }
+          window.addEventListener('languagechange', renderSite);
+        }
+
+        async function init() {
+          const params = new URLSearchParams(window.location.search);
+          const requestedId = (params.get('id') || '').trim();
+
+          try {
+            const res = await fetch('/images.json?t=' + Date.now(), { cache: 'no-cache' });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const data = await res.json();
+            projects = Array.isArray(data['websites-projects']) ? data['websites-projects'] : [];
+          } catch (err) {
+            console.warn('[website-detail] Could not load websites-projects:', err);
+            projects = [];
+          }
+
+          if (projects.length) {
+            const matchIdx = requestedId ? projects.findIndex((s) => s.id === requestedId) : 0;
+            currentIndex = matchIdx >= 0 ? matchIdx : -1;
+          }
+
+          bindEvents();
+          renderSite();
+        }
+
+        init();
+      })();
+    </script>
+  </body>
+</html>

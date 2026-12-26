@@ -174,16 +174,51 @@
       "url": "/assets/product-design/project-01.jpg",
       "thumb": "/assets/product-design/project-01.jpg",
       "title": {
-        "en": "Project 01 — Desk Lamp",
-        "pt": "Projeto 01 — Candeeiro de Secretária"
+        "en": "Arco Task Lamp",
+        "pt": "Candeeiro de Secretária Arco"
       },
       "category": {
         "en": "Lighting",
         "pt": "Iluminação"
       },
+      "year": "2026",
+      "role": {
+        "en": "Industrial Design & Concept",
+        "pt": "Design Industrial e Conceito"
+      },
+      "materials": {
+        "en": "Anodized aluminum, opal diffuser, braided fabric cable",
+        "pt": "Alumínio anodizado, difusor opalino, cabo em tecido entrançado"
+      },
+      "dimensions": "420 × 140 × 310 mm",
+      "weight": "1.6 kg",
+      "finish": {
+        "en": "Bead-blasted matte titanium",
+        "pt": "Titânio mate jateado"
+      },
       "description": {
-        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
-        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+        "en": "A quiet architectural desk lamp designed to cast a focused pool of warm light across reading and sketching surfaces without visual glare.",
+        "pt": "Um candeeiro de secretária arquitetónico e discreto, concebido para projetar uma luz quente e focada sobre áreas de leitura e desenho sem encandeamento."
+      },
+      "overview": {
+        "en": "This placeholder case study outlines a minimalist task lamp built around a single extruded square-tube arm and a pivoting cylindrical shade. Every proportion favors visual calm on a busy studio desk, hiding fasteners internally so the silhouette reads as two intersecting planes and a point of light.",
+        "pt": "Este estudo de caso reservado apresenta um candeeiro minimalista construído em torno de um único braço de secção quadrada extrudida e um refletor cilíndrico articulado. Cada proporção privilegia a serenidade visual numa secretária de trabalho, ocultando fixações internas para uma silhueta limpa."
+      },
+      "goals": {
+        "en": [
+          "Eliminate visible hardware and glare while preserving a wide, even reading cone.",
+          "Achieve effortless single-hand head adjustment using a damped friction hinge.",
+          "Design for disassembly so the LED module, diffuser, and cable can be serviced or recycled."
+        ],
+        "pt": [
+          "Eliminar ferragens visíveis e encandeamento mantendo um foco de leitura amplo e uniforme.",
+          "Permitir ajuste suave com uma só mão através de uma dobradiça de fricção amortecida.",
+          "Conceber para desmontagem fácil, permitindo reparar ou reciclar o módulo LED, difusor e cabo."
+        ]
+      },
+      "process": {
+        "en": "Early placeholder notes cover cardboard proportion tests, quick CAD massing studies for base stability, and light-temperature evaluations comparing 2700K and 3000K optics. Replace this section with your real sketches, prototypes, and production notes.",
+        "pt": "As notas iniciais abrangem testes de proporção em cartão, estudos rápidos de massa em CAD para estabilidade da base e avaliações de temperatura de cor entre 2700K e 3000K. Substitua esta secção pelos seus esboços, protótipos e notas reais."
       },
       "alt": {
         "en": "Minimalist anodized aluminum desk lamp product design placeholder",
@@ -198,16 +233,51 @@
       "url": "/assets/product-design/project-02.jpg",
       "thumb": "/assets/product-design/project-02.jpg",
       "title": {
-        "en": "Project 02 — Ceramic Carafe",
-        "pt": "Projeto 02 — Garrafa de Cerâmica"
+        "en": "Kuro Pour-Over Set",
+        "pt": "Conjunto de Café Kuro"
       },
       "category": {
         "en": "Tabletop",
         "pt": "Mesa"
       },
+      "year": "2026",
+      "role": {
+        "en": "Object Design & Prototyping",
+        "pt": "Design de Objeto e Prototipagem"
+      },
+      "materials": {
+        "en": "Wheel-thrown stoneware, satin charcoal mineral glaze",
+        "pt": "Grés moldado à roda, vidrado mineral antracite acetinado"
+      },
+      "dimensions": "165 × 115 × 195 mm",
+      "weight": "680 g",
+      "finish": {
+        "en": "Raw matte exterior, gloss food-safe interior",
+        "pt": "Exterior mate cru, interior vidrado brilhante próprio para alimentos"
+      },
       "description": {
-        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
-        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+        "en": "A two-piece ceramic pour-over carafe and matching tumbler shaped for slow morning rituals, heat retention, and a balanced one-handed pour.",
+        "pt": "Uma garrafa de café em cerâmica de duas peças e copo a combinar, moldados para rituais matinais calmos, retenção de calor e um verter equilibrado."
+      },
+      "overview": {
+        "en": "This placeholder case study explores tactile ceramic geometry where the conical dripper nests seamlessly into the carafe shoulder. Fine throwing ribs along the matte body improve dry grip while the thick stoneware foot protects tabletop surfaces from thermal shock.",
+        "pt": "Este estudo de caso reservado explora uma geometria cerâmica tátil na qual o filtro cónico encaixa perfeitamente no ombro da garrafa. Estrias sutis no corpo mate melhoram a aderência, enquanto a base espessa protege as superfícies da mesa."
+      },
+      "goals": {
+        "en": [
+          "Ensure a clean, drip-free spout contour verified across slow and steady pour angles.",
+          "Nest the dripper, carafe, and tumbler cleanly for compact everyday kitchen storage.",
+          "Balance glaze texture between natural stoneware warmth and stain resistance."
+        ],
+        "pt": [
+          "Garantir um bico limpo e sem pingos validado em diferentes ângulos de serviço.",
+          "Permitir arrumação compacta encaixando filtro, garrafa e copo com precisão.",
+          "Equilibrar a textura mineral mate com resistência a manchas no uso diário."
+        ]
+      },
+      "process": {
+        "en": "Placeholder development log includes spout-curve tests, handle ergonomics for varied grip sizes, and kiln shrinkage measurements for dripper-to-rim tolerances. Adapt this copy later with final firing photos and workshop stories.",
+        "pt": "O registo inclui testes de curvatura do bico, ergonomia da pega e medições de retração em forno para tolerâncias entre filtro e garrafa. Adapte este texto com fotografias e notas reais da oficina."
       },
       "alt": {
         "en": "Matte charcoal ceramic pour-over carafe and tumbler product design placeholder",
@@ -222,16 +292,51 @@
       "url": "/assets/product-design/project-03.jpg",
       "thumb": "/assets/product-design/project-03.jpg",
       "title": {
-        "en": "Project 03 — Audio Dial",
-        "pt": "Projeto 03 — Controlador de Áudio"
+        "en": "Dial 01 Audio Controller",
+        "pt": "Controlador de Áudio Dial 01"
       },
       "category": {
         "en": "Hardware",
         "pt": "Hardware"
       },
+      "year": "2026",
+      "role": {
+        "en": "Industrial Design & Tactile UX",
+        "pt": "Design Industrial e UX Tátil"
+      },
+      "materials": {
+        "en": "CNC-machined aluminum, matte anodized top cap, weighted steel core",
+        "pt": "Alumínio maquinado CNC, tampa anodizada mate, núcleo em aço pesado"
+      },
+      "dimensions": "72 × 72 × 28 mm",
+      "weight": "420 g",
+      "finish": {
+        "en": "Diamond-knurled perimeter, satin obsidian face",
+        "pt": "Recartilhado losangular lateral, face obsidiana acetinada"
+      },
       "description": {
-        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
-        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+        "en": "A dedicated desktop volume and timeline dial giving physical precision and quiet feedback to music listening and video editing workflows.",
+        "pt": "Um botão dedicado de volume e linha de tempo para secretária, oferecendo precisão física e resposta silenciosa em áudio e edição de vídeo."
+      },
+      "overview": {
+        "en": "This placeholder case study imagines replacing tiny on-screen sliders with a single weighted rotary control. A low chamfered skirt keeps the dial planted on the desk, while a crisp engraved index mark communicates relative position even in dim room lighting.",
+        "pt": "Este estudo de caso reservado propõe substituir pequenos cursores no ecrã por um único controlador rotativo com peso calibrado. A saia chanfrada mantém a peça estável na mesa e a marca gravada indica a posição mesmo com pouca luz."
+      },
+      "goals": {
+        "en": [
+          "Deliver zero-slip finger tracking with fine diamond knurling along the outer ring.",
+          "Anchor the base cleanly with internal steel ballast and a micro-suction silicone pad.",
+          "Simplify interaction to rotation, single tap mute, and double tap track skip."
+        ],
+        "pt": [
+          "Oferecer controlo antiderrapante através de recartilhado fino em todo o aro exterior.",
+          "Ancorar a base com lastro interno em aço e base em silicone discreta.",
+          "Simplificar a interação para rotação, clique único para silêncio e duplo para avançar."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes outline knurl-pitch sampling, rotary encoder torque comparisons, and chamfer angle tuning to feel comfortable during long editing sessions. Replace with your final hardware renders or workshop photos.",
+        "pt": "As notas reservadas detalham amostras de recartilhado, comparações de binário do encoder rotativo e ajustes do chanfro para conforto prolongado. Substitua pelas suas fotografias ou renders finais."
       },
       "alt": {
         "en": "Brushed aluminum and matte black rotary audio dial product design placeholder",
@@ -246,16 +351,51 @@
       "url": "/assets/product-design/project-04.jpg",
       "thumb": "/assets/product-design/project-04.jpg",
       "title": {
-        "en": "Project 04 — Glass Vessel & Box",
-        "pt": "Projeto 04 — Frasco e Embalagem"
+        "en": "Vessel No. 04 Packaging",
+        "pt": "Embalagem Frasco N.º 04"
       },
       "category": {
         "en": "Packaging",
         "pt": "Embalagem"
       },
+      "year": "2026",
+      "role": {
+        "en": "Structural Packaging & Print",
+        "pt": "Embalagem Estrutural e Impressão"
+      },
+      "materials": {
+        "en": "Uncoated recycled cotton board, frosted amber glass, natural cork",
+        "pt": "Cartão reciclado de algodão não revestido, vidro âmbar fosco, cortiça natural"
+      },
+      "dimensions": "95 × 95 × 125 mm",
+      "weight": "340 g",
+      "finish": {
+        "en": "Blind-folded rigid box, acid-etched bottle",
+        "pt": "Caixa rígida sem cola visível, frasco fosco"
+      },
       "description": {
-        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
-        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+        "en": "Plastic-free structural packaging pairing a tactile dyed-through rigid paperboard box with a refillable frosted amber glass vessel and cork stopper.",
+        "pt": "Embalagem estrutural sem plástico que combina uma caixa rígida em papel tingido na massa com um frasco recarregável de vidro âmbar fosco e rolha de cortiça."
+      },
+      "overview": {
+        "en": "This placeholder case study focuses on material honesty and unboxing restraint. By removing laminates, magnets, and synthetic foam inserts, the rigid outer sleeve protects the vessel solely through folded paperboard geometry and natural cork compression.",
+        "pt": "Este estudo de caso reservado foca-se na honestidade dos materiais e na contenção no ato de abrir. Sem laminações, ímanes ou espumas sintéticas, a caixa protege o frasco apenas através de geometria dobrada e cortiça natural."
+      },
+      "goals": {
+        "en": [
+          "Construct a mono-material outer carton that flattens effortlessly for recycling.",
+          "Elevate sensory weight through dyed uncoated fibers and raw Portuguese cork.",
+          "Ensure snug drop protection without secondary plastic trays or wraps."
+        ],
+        "pt": [
+          "Construir uma embalagem monomaterial que se achata facilmente para reciclagem.",
+          "Valorizar o toque através de fibras não revestidas e cortiça natural portuguesa.",
+          "Garantir proteção contra impacto sem tabuleiros ou películas plásticas."
+        ]
+      },
+      "process": {
+        "en": "Placeholder milestones cover dieline folding prototypes, drop-test cushioning geometry, and paper-stock opacity checks under daylight and warm interiors. Swap these notes for your final packaging proofs and supplier specs.",
+        "pt": "As etapas incluem protótipos de corte e vinco, testes de amortecimento e avaliação de opacidade dos papéis sob luz natural e quente. Substitua pelas suas provas e especificações finais."
       },
       "alt": {
         "en": "Uncoated slate paper box and frosted amber glass vessel packaging placeholder",
@@ -270,16 +410,51 @@
       "url": "/assets/product-design/project-05.jpg",
       "thumb": "/assets/product-design/project-05.jpg",
       "title": {
-        "en": "Project 05 — Pocket Notebook & Pen",
-        "pt": "Projeto 05 — Caderno e Caneta"
+        "en": "Field Linen Notebook & Pen",
+        "pt": "Caderno em Linho e Caneta"
       },
       "category": {
         "en": "Everyday Objects",
         "pt": "Objetos do Quotidiano"
       },
+      "year": "2026",
+      "role": {
+        "en": "Product & Editorial Direction",
+        "pt": "Design de Produto e Direção Editorial"
+      },
+      "materials": {
+        "en": "Woven bookcloth linen, 100gsm fountain-pen paper, solid brushed brass",
+        "pt": "Linho tecido para encadernação, papel 100g, latão maciço escovado"
+      },
+      "dimensions": "105 × 148 × 14 mm",
+      "weight": "210 g",
+      "finish": {
+        "en": "Raw uncoated brass (patinas naturally), Smyth-sewn lay-flat binding",
+        "pt": "Latão cru (ganha pátina natural), costura que abre totalmente plana"
+      },
       "description": {
-        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
-        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+        "en": "A pocket-sized analog companion set designed to age gracefully with daily carry — pairing a lay-flat linen notebook with a compact knurled brass pen.",
+        "pt": "Um conjunto analógico de bolso pensado para envelhecer com elegância no uso diário — caderno em linho de abertura plana e caneta compacta em latão."
+      },
+      "overview": {
+        "en": "This placeholder case study celebrates quiet analog tools made for uninterrupted thinking away from screens. The exposed cloth spine opens completely flat at any spread, while the solid brass barrel shifts balance slightly forward for relaxed longhand notes.",
+        "pt": "Este estudo de caso reservado celebra ferramentas analógicas criadas para pensar longe dos ecrãs. A lombada em linho abre completamente plana em qualquer página e o corpo em latão equilibra o peso para escrita prolongada."
+      },
+      "goals": {
+        "en": [
+          "Open truly flat from the first to the last signature without cracking the spine.",
+          "Size the pen barrel and grip knurling to clip flush with an A6 cover.",
+          "Select fountain-pen-friendly cream stock with subtle dot-grid rulings."
+        ],
+        "pt": [
+          "Abrir totalmente plano da primeira à última folha sem danificar a lombada.",
+          "Dimensionar a caneta e o recartilhado para acompanhar o formato A6.",
+          "Selecionar papel creme amigo de caneta de aparo com grelha de pontos discreta."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes include ink-bleed testing across five paper mills, binding thread durability trials, and pen weight balance mockups. Adapt this page later with real print production samples.",
+        "pt": "As notas incluem testes de absorção de tinta em vários papéis, ensaios de costura e modelos de equilíbrio da caneta. Adapte mais tarde com amostras reais de produção."
       },
       "alt": {
         "en": "Dark linen pocket notebook and machined brass pen product design placeholder",
@@ -294,16 +469,51 @@
       "url": "/assets/product-design/project-06.jpg",
       "thumb": "/assets/product-design/project-06.jpg",
       "title": {
-        "en": "Project 06 — Portable Lantern",
-        "pt": "Projeto 06 — Lanterna Portátil"
+        "en": "Vela Portable Lantern",
+        "pt": "Lanterna Portátil Vela"
       },
       "category": {
         "en": "Lighting",
         "pt": "Iluminação"
       },
+      "year": "2026",
+      "role": {
+        "en": "Industrial Design & Concept",
+        "pt": "Design Industrial e Conceito"
+      },
+      "materials": {
+        "en": "Acid-etched borosilicate shade, powder-coated steel bail, brass toggle",
+        "pt": "Cúpula em borossilicato fosco, arco em aço lacado, interruptor em latão"
+      },
+      "dimensions": "120 × 120 × 235 mm",
+      "weight": "890 g",
+      "finish": {
+        "en": "Matte graphite steel with warm satin brass accent",
+        "pt": "Aço grafite mate com detalhe em latão acetinado"
+      },
       "description": {
-        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
-        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+        "en": "A cordless bedside and terrace lantern pairing a soft frosted glass diffuser with a tactile miniature brass toggle switch and rechargeable core.",
+        "pt": "Uma lanterna portátil sem fios para cabeceira ou terraço, combinando difusor em vidro fosco suave, interruptor tátil em latão e bateria recarregável."
+      },
+      "overview": {
+        "en": "This placeholder case study reinterprets traditional storm lanterns as an intimate ambient light for modern living spaces. Its arched carry handle stays cool while lending an unmistakable silhouette both on a smoked oak shelf and outdoors after dusk.",
+        "pt": "Este estudo de caso reservado reinterpreta as lanternas clássicas como luz ambiente íntima para espaços contemporâneos. A pega em arco permanece fria e define uma silhueta distinta tanto numa estante como no exterior ao anoitecer."
+      },
+      "goals": {
+        "en": [
+          "Make dimming and switching deeply physical through a crisp brass toggle.",
+          "Diffuse LED output uniformly across the tapered frosted shade without hot spots.",
+          "Include a replaceable USB-C rechargeable battery cartridge for multi-year life."
+        ],
+        "pt": [
+          "Tornar o ato de ligar e regular físico através de um interruptor preciso em latão.",
+          "Difundir a luz LED de forma homogénea pela cúpula fosca sem pontos quentes.",
+          "Integrar cartucho de bateria recarregável USB-C substituível para longa duração."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes cover frosted-glass etching densities, handle-bend radius studies, and battery runtime targets of 18+ hours on low glow. Replace this placeholder text when real project assets are ready.",
+        "pt": "As notas abrangem densidades de acabamento fosco do vidro, estudos de curvatura da pega e autonomia alvo superior a 18 horas em luz baixa. Substitua este texto quando os conteúdos finais estiverem prontos."
       },
       "alt": {
         "en": "Frosted glass and matte graphite portable lantern product design placeholder",
@@ -2429,7 +2639,11 @@
         "en": "Diffuse texture · IK Rigged",
         "pt": "Textura difusa · Rig IK"
       },
-      "formats": ["GLTF / GLB", "USDZ", "Source"],
+      "formats": [
+        "GLTF / GLB",
+        "USDZ",
+        "Source"
+      ],
       "mesh_type": "dragon",
       "sketchfab_url": "https://sketchfab.com/3d-models/dragon-cc0-medium-level-c6ef42a77d04444fbf7fa81e5108e571",
       "sketchfab_embed_url": "https://sketchfab.com/models/c6ef42a77d04444fbf7fa81e5108e571/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2466,7 +2680,11 @@
         "en": "Diffuse texture · IK Rigged",
         "pt": "Textura difusa · Rig IK"
       },
-      "formats": ["GLTF / GLB", "USDZ", "Source"],
+      "formats": [
+        "GLTF / GLB",
+        "USDZ",
+        "Source"
+      ],
       "mesh_type": "character",
       "sketchfab_url": "https://sketchfab.com/3d-models/girl-cc0-medium-level-343ae2fbed4c4c22bab6fdf05677697a",
       "sketchfab_embed_url": "https://sketchfab.com/models/343ae2fbed4c4c22bab6fdf05677697a/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2503,7 +2721,11 @@
         "en": "Base Sculpt Mesh",
         "pt": "Malha Base Esculpida"
       },
-      "formats": ["GLTF / GLB", "USDZ", "Source"],
+      "formats": [
+        "GLTF / GLB",
+        "USDZ",
+        "Source"
+      ],
       "mesh_type": "dragon",
       "sketchfab_url": "https://sketchfab.com/3d-models/basic-dragon-mesh-cc0-d217b98aaed84aae99eb0e5d70bd3bd2",
       "sketchfab_embed_url": "https://sketchfab.com/models/d217b98aaed84aae99eb0e5d70bd3bd2/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2540,7 +2762,11 @@
         "en": "Character Materials & Textures",
         "pt": "Materiais e Texturas de Personagem"
       },
-      "formats": ["GLTF / GLB", "USDZ", "Source"],
+      "formats": [
+        "GLTF / GLB",
+        "USDZ",
+        "Source"
+      ],
       "mesh_type": "sorcerer",
       "sketchfab_url": "https://sketchfab.com/3d-models/human-tech-sorcerer-cc0-6562d7f56d87451589b28386cb6c0093",
       "sketchfab_embed_url": "https://sketchfab.com/models/6562d7f56d87451589b28386cb6c0093/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2577,7 +2803,11 @@
         "en": "Character Armor & Materials",
         "pt": "Armadura e Materiais de Personagem"
       },
-      "formats": ["GLTF / GLB", "USDZ", "Source"],
+      "formats": [
+        "GLTF / GLB",
+        "USDZ",
+        "Source"
+      ],
       "mesh_type": "soldier",
       "sketchfab_url": "https://sketchfab.com/3d-models/human-tech-soldier-cc0-60ea5e7837eb4adbb471e09759345eb2",
       "sketchfab_embed_url": "https://sketchfab.com/models/60ea5e7837eb4adbb471e09759345eb2/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2614,7 +2844,11 @@
         "en": "Stylized Robot Materials",
         "pt": "Materiais Estilizados de Robô"
       },
-      "formats": ["GLTF / GLB", "USDZ", "Source"],
+      "formats": [
+        "GLTF / GLB",
+        "USDZ",
+        "Source"
+      ],
       "mesh_type": "robot",
       "sketchfab_url": "https://sketchfab.com/3d-models/basic-cute-robot-character-cc0-449492af9248414f94cd5350b4197fd3",
       "sketchfab_embed_url": "https://sketchfab.com/models/449492af9248414f94cd5350b4197fd3/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2651,7 +2885,11 @@
         "en": "Base Low-Poly Materials",
         "pt": "Materiais Base Low-Poly"
       },
-      "formats": ["GLTF / GLB", "USDZ", "Source"],
+      "formats": [
+        "GLTF / GLB",
+        "USDZ",
+        "Source"
+      ],
       "mesh_type": "character",
       "sketchfab_url": "https://sketchfab.com/3d-models/basic-cute-chubby-character-cc0-226f85d7674f4c7e857d5879c32e914c",
       "sketchfab_embed_url": "https://sketchfab.com/models/226f85d7674f4c7e857d5879c32e914c/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2688,7 +2926,11 @@
         "en": "Character Materials & Mesh",
         "pt": "Materiais e Malha de Personagem"
       },
-      "formats": ["GLTF / GLB", "USDZ", "Source"],
+      "formats": [
+        "GLTF / GLB",
+        "USDZ",
+        "Source"
+      ],
       "mesh_type": "villager",
       "sketchfab_url": "https://sketchfab.com/3d-models/basic-villager-cc0-f48e2b4ac39942e387a030b0dba60676",
       "sketchfab_embed_url": "https://sketchfab.com/models/f48e2b4ac39942e387a030b0dba60676/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2725,7 +2967,11 @@
         "en": "Stylized Clothing & Skin Materials",
         "pt": "Materiais Estilizados de Roupa e Pele"
       },
-      "formats": ["GLTF / GLB", "USDZ", "Source"],
+      "formats": [
+        "GLTF / GLB",
+        "USDZ",
+        "Source"
+      ],
       "mesh_type": "character",
       "sketchfab_url": "https://sketchfab.com/3d-models/basic-female-cartoon-cc0-8cc83c972db04437ad93283be3373adc",
       "sketchfab_embed_url": "https://sketchfab.com/models/8cc83c972db04437ad93283be3373adc/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2762,7 +3008,11 @@
         "en": "Controller Shell & Button Materials",
         "pt": "Materiais de Estrutura e Botões"
       },
-      "formats": ["GLTF / GLB", "USDZ", "Source"],
+      "formats": [
+        "GLTF / GLB",
+        "USDZ",
+        "Source"
+      ],
       "mesh_type": "gamepad",
       "sketchfab_url": "https://sketchfab.com/3d-models/basic-gaming-pad-cc0-b38b5b7d72d4433c972fa071bbdf6abb",
       "sketchfab_embed_url": "https://sketchfab.com/models/b38b5b7d72d4433c972fa071bbdf6abb/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2799,7 +3049,9 @@
         "en": "Crystal Shaders & Surface Finish",
         "pt": "Shaders Cristalinos e Acabamento"
       },
-      "formats": ["Sketchfab 3D Embed"],
+      "formats": [
+        "Sketchfab 3D Embed"
+      ],
       "mesh_type": "crystal",
       "sketchfab_url": "https://sketchfab.com/3d-models/cristal-bf6979b268ea45088c3d39fe649d77da",
       "sketchfab_embed_url": "https://sketchfab.com/models/bf6979b268ea45088c3d39fe649d77da/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2832,7 +3084,9 @@
         "en": "PBR Character Textures",
         "pt": "Texturas PBR de Personagem"
       },
-      "formats": ["Sketchfab 3D Embed"],
+      "formats": [
+        "Sketchfab 3D Embed"
+      ],
       "mesh_type": "alien",
       "sketchfab_url": "https://sketchfab.com/3d-models/alien-1056a912eab643efbb06cac6c7e8cafc",
       "sketchfab_embed_url": "https://sketchfab.com/models/1056a912eab643efbb06cac6c7e8cafc/embed?autostart=1&preload=1&ui_theme=dark&dnt=1&ui_infos=0",
@@ -2859,7 +3113,11 @@
       "license": "CC0 1.0 Universal",
       "specs": "GLSL / URP · 48 instr",
       "pipeline": "Custom Shader / Real-Time WebGL",
-      "formats": ["SHADER", "GLSL", "UNITYPACKAGE"],
+      "formats": [
+        "SHADER",
+        "GLSL",
+        "UNITYPACKAGE"
+      ],
       "effect_type": "water",
       "sketchfab_url": "https://sketchfab.com/sofias3dcontent/models",
       "download_url": "/assets/models/sofia-3d-sample-package.zip",
@@ -2884,7 +3142,11 @@
       "license": "CC0 1.0 Universal",
       "specs": "GPU Points · 230 motes",
       "pipeline": "Additive Particle System",
-      "formats": ["VFX", "GLSL", "BLEND"],
+      "formats": [
+        "VFX",
+        "GLSL",
+        "BLEND"
+      ],
       "effect_type": "sparks",
       "sketchfab_url": "https://sketchfab.com/sofias3dcontent/models",
       "download_url": "/assets/models/sofia-3d-sample-package.zip",
@@ -2909,7 +3171,11 @@
       "license": "CC0 1.0 Universal",
       "specs": "3D Noise · 64 instr",
       "pipeline": "Procedural Node / GLSL",
-      "formats": ["SBSAR", "BLEND", "GLSL"],
+      "formats": [
+        "SBSAR",
+        "BLEND",
+        "GLSL"
+      ],
       "effect_type": "edgewear",
       "sketchfab_url": "https://sketchfab.com/sofias3dcontent/models",
       "download_url": "/assets/models/sofia-3d-sample-package.zip",
@@ -2934,7 +3200,11 @@
       "license": "CC0 1.0 Universal",
       "specs": "Fresnel PBR · 42 instr",
       "pipeline": "Alpha-Blended Shader",
-      "formats": ["SHADER", "GLSL", "UNITYPACKAGE"],
+      "formats": [
+        "SHADER",
+        "GLSL",
+        "UNITYPACKAGE"
+      ],
       "effect_type": "forcefield",
       "sketchfab_url": "https://sketchfab.com/sofias3dcontent/models",
       "download_url": "/assets/models/sofia-3d-sample-package.zip",
@@ -2959,7 +3229,11 @@
       "license": "CC0 1.0 Universal",
       "specs": "Polar UV · 80 motes",
       "pipeline": "Hybrid Shader + Particles",
-      "formats": ["VFX", "GLSL", "BLEND"],
+      "formats": [
+        "VFX",
+        "GLSL",
+        "BLEND"
+      ],
       "effect_type": "portal",
       "sketchfab_url": "https://sketchfab.com/sofias3dcontent/models",
       "download_url": "/assets/models/sofia-3d-sample-package.zip",
@@ -2984,7 +3258,11 @@
       "license": "CC0 1.0 Universal",
       "specs": "NPR Cel · 36 instr",
       "pipeline": "Stylized NPR Shader",
-      "formats": ["SHADER", "GLSL", "BLEND"],
+      "formats": [
+        "SHADER",
+        "GLSL",
+        "BLEND"
+      ],
       "effect_type": "toon",
       "sketchfab_url": "https://sketchfab.com/sofias3dcontent/models",
       "download_url": "/assets/models/sofia-3d-sample-package.zip",
@@ -3009,7 +3287,11 @@
       "license": "CC0 1.0 Universal",
       "specs": "Vertex VFX · 75 embers",
       "pipeline": "Shader + GPU Embers",
-      "formats": ["VFX", "GLSL", "UNITYPACKAGE"],
+      "formats": [
+        "VFX",
+        "GLSL",
+        "UNITYPACKAGE"
+      ],
       "effect_type": "fire",
       "sketchfab_url": "https://sketchfab.com/sofias3dcontent/models",
       "download_url": "/assets/models/sofia-3d-sample-package.zip",
@@ -3034,11 +3316,317 @@
       "license": "CC0 1.0 Universal",
       "specs": "Triplanar · 52 instr",
       "pipeline": "Procedural Alpha Clip",
-      "formats": ["SHADER", "GLSL", "BLEND"],
+      "formats": [
+        "SHADER",
+        "GLSL",
+        "BLEND"
+      ],
       "effect_type": "dissolve",
       "sketchfab_url": "https://sketchfab.com/sofias3dcontent/models",
       "download_url": "/assets/models/sofia-3d-sample-package.zip",
       "download_file": "dissolve-burn-edge-pack.zip"
+    }
+  ],
+  "websites-projects": [
+    {
+      "id": "paroxetine-taper-guide",
+      "index": "01",
+      "url": "https://iili.io/oqd41fe.png",
+      "thumb": "https://iili.io/oqd41fe.png",
+      "external_url": "https://paroxetine-taper-guide.vercel.app",
+      "alt": {
+        "en": "Paroxetine Taper Guide thumbnail",
+        "pt": "Miniatura do Paroxetine Taper Guide"
+      },
+      "title": {
+        "en": "Paroxetine Taper Guide",
+        "pt": "Paroxetine Taper Guide"
+      },
+      "category": {
+        "en": "Health & Well-being",
+        "pt": "Saúde e Bem-Estar"
+      },
+      "badge": {
+        "en": "Live Tracker",
+        "pt": "Acompanhamento Ativo"
+      },
+      "role": {
+        "en": "Design & Frontend Development",
+        "pt": "Design e Desenvolvimento Frontend"
+      },
+      "description": {
+        "en": "A live tracker and guidance tool to help individuals safely and gradually taper paroxetine. Features dosage reduction schedules, daily symptom monitoring, milestone tracking, and supportive resources to navigate discontinuation with confidence.",
+        "pt": "Ferramenta de acompanhamento e orientação para ajudar na redução gradual e segura de paroxetina. Inclui planos de redução de dosagem, monitorização diária de sintomas, registo de etapas e recursos de apoio para atravessar o processo com segurança."
+      },
+      "overview": {
+        "en": "Built as a calm, structured companion for people navigating a gradual paroxetine taper. It turns complex dosage schedules into clear day-by-day checkpoints, tracks symptoms over time, and keeps helpful guidance easily accessible in the browser.",
+        "pt": "Criado como um apoio calmo e estruturado para quem atravessa uma redução gradual de paroxetina. Transforma planos de dosagem complexos em etapas diárias claras, acompanha sintomas ao longo do tempo e mantém orientações úteis acessíveis no navegador."
+      },
+      "highlights": {
+        "en": [
+          "Structured dosage reduction schedule with milestone checkpoints",
+          "Daily symptom monitoring designed for quick, low-friction check-ins",
+          "Clean, high-legibility layout focused on clarity and calm",
+          "Accessible directly in the browser with no complicated setup"
+        ],
+        "pt": [
+          "Plano estruturado de redução de dosagem com marcos de progresso",
+          "Monitorização diária de sintomas pensada para registos rápidos e simples",
+          "Layout limpo e legível focado em clareza e tranquilidade",
+          "Acessível diretamente no navegador sem configurações complexas"
+        ]
+      },
+      "year": "2025"
+    },
+    {
+      "id": "typing-pro",
+      "index": "02",
+      "url": "https://iili.io/oqd4E0u.png",
+      "thumb": "https://iili.io/oqd4E0u.png",
+      "external_url": "https://typing-practice-steel.vercel.app",
+      "alt": {
+        "en": "Typing Pro speed trainer thumbnail",
+        "pt": "Miniatura do Typing Pro"
+      },
+      "title": {
+        "en": "Typing Pro",
+        "pt": "Typing Pro"
+      },
+      "category": {
+        "en": "Productivity & Skill Building",
+        "pt": "Produtividade e Competências"
+      },
+      "badge": {
+        "en": "Speed Trainer",
+        "pt": "Treino de Velocidade"
+      },
+      "role": {
+        "en": "Design & Frontend Development",
+        "pt": "Design e Desenvolvimento Frontend"
+      },
+      "description": {
+        "en": "An interactive typing trainer designed to help anyone type faster and improve muscle memory with real-time WPM calculation, accuracy tracking, and focused practice drills.",
+        "pt": "Treinador interativo de dactilografia concebido para aumentar a velocidade de escrita e memória muscular, com cálculo de palavras por minuto em tempo real, precisão e exercícios dedicados."
+      },
+      "overview": {
+        "en": "A lightweight, distraction-free typing workspace for building speed and accuracy through consistent practice. Real-time feedback highlights pace and error patterns immediately so sessions stay focused and measurable.",
+        "pt": "Um espaço de treino de dactilografia leve e sem distrações para desenvolver velocidade e precisão através da prática consistente. O feedback em tempo real mostra o ritmo e os erros de imediato para sessões focadas e mensuráveis."
+      },
+      "highlights": {
+        "en": [
+          "Real-time words-per-minute (WPM) and accuracy calculation",
+          "Focused practice drills tailored to build lasting muscle memory",
+          "Minimal, zero-clutter interface keeping attention on the text",
+          "Instant load and responsive keyboard handling in any modern browser"
+        ],
+        "pt": [
+          "Cálculo em tempo real de palavras por minuto (PPM) e precisão",
+          "Exercícios focados para desenvolver memória muscular duradoura",
+          "Interface minimalista que mantém o foco totalmente no texto",
+          "Carregamento instantâneo e resposta rápida ao teclado em qualquer navegador"
+        ]
+      },
+      "year": "2025"
+    },
+    {
+      "id": "easy-doc",
+      "index": "03",
+      "url": "https://iili.io/oqd4ls9.png",
+      "thumb": "https://iili.io/oqd4ls9.png",
+      "external_url": "https://easy-doc-2-0.vercel.app",
+      "alt": {
+        "en": "Easy Doc document generator thumbnail",
+        "pt": "Miniatura do Easy Doc"
+      },
+      "title": {
+        "en": "Easy Doc",
+        "pt": "Easy Doc"
+      },
+      "category": {
+        "en": "Utility & Documentation",
+        "pt": "Ferramenta e Documentação"
+      },
+      "badge": {
+        "en": "Document Generator",
+        "pt": "Gerador de Documentos"
+      },
+      "role": {
+        "en": "Design & Frontend Development",
+        "pt": "Design e Desenvolvimento Frontend"
+      },
+      "description": {
+        "en": "Document generator made easy — create, format, customize, and export clean, structured documents effortlessly without complex software or formatting headaches.",
+        "pt": "Geração de documentos simplificada — crie, formate, personalize e exporte documentos estruturados e limpos sem complicações nem programas pesados."
+      },
+      "overview": {
+        "en": "Designed to eliminate the tedious formatting work of traditional word processors. Easy Doc streamlines authoring, layout customization, and export into one straightforward browser-based workflow.",
+        "pt": "Concebido para eliminar o trabalho repetitivo de formatação dos processadores de texto tradicionais. O Easy Doc reúne escrita, personalização visual e exportação num fluxo simples diretamente no navegador."
+      },
+      "highlights": {
+        "en": [
+          "Create and customize structured documents in minutes",
+          "Consistent typography and layout defaults out of the box",
+          "Effortless export without heavy desktop software",
+          "Built for everyday letters, summaries, and formal drafts"
+        ],
+        "pt": [
+          "Criação e personalização de documentos estruturados em poucos minutos",
+          "Tipografia e estrutura consistentes por predefinição",
+          "Exportação simples sem necessidade de software pesado",
+          "Ideal para cartas, resumos e documentos formais do dia a dia"
+        ]
+      },
+      "year": "2025"
+    },
+    {
+      "id": "high-octane",
+      "index": "04",
+      "url": "https://iili.io/oqd4VJj.png",
+      "thumb": "https://iili.io/oqd4VJj.png",
+      "external_url": "https://high-octane-murex.vercel.app/",
+      "alt": {
+        "en": "High Octane online racing game thumbnail",
+        "pt": "Miniatura do High Octane"
+      },
+      "title": {
+        "en": "High Octane",
+        "pt": "High Octane"
+      },
+      "category": {
+        "en": "Gaming & Interactive",
+        "pt": "Jogos e Interatividade"
+      },
+      "badge": {
+        "en": "Online Racing Game",
+        "pt": "Jogo de Corridas Online"
+      },
+      "role": {
+        "en": "Game Design & Development",
+        "pt": "Design e Desenvolvimento de Jogo"
+      },
+      "description": {
+        "en": "An action-packed online racing video game featuring high-speed competition, challenging tracks, and responsive vehicle handling built for thrilling arcade racing directly in the browser.",
+        "pt": "Um jogo de corridas online repleto de ação, com competição em alta velocidade, pistas desafiantes e condução ágil, concebido para uma experiência arcade vibrante diretamente no navegador."
+      },
+      "overview": {
+        "en": "High Octane brings instant arcade racing directly to the web without downloads or installs. Built around tight controls, brisk track pacing, and immediate replayability for quick sessions or competitive runs.",
+        "pt": "O High Octane traz corridas arcade instantâneas diretamente para a web sem transferências nem instalações. Construído com controlos precisos, ritmo dinâmico e elevada rejogabilidade."
+      },
+      "highlights": {
+        "en": [
+          "Instant browser-based arcade racing with zero downloads",
+          "Responsive vehicle handling tuned for brisk cornering",
+          "Challenging circuits with high-speed pacing",
+          "Designed for quick replays and score chasing"
+        ],
+        "pt": [
+          "Corridas arcade instantâneas no navegador sem transferências",
+          "Condução ágil afinada para curvas rápidas",
+          "Pistas desafiantes com ritmo acelerado",
+          "Pensado para sessões rápidas e superação de recordes"
+        ]
+      },
+      "year": "2025"
+    },
+    {
+      "id": "folio",
+      "index": "05",
+      "url": "https://iili.io/oqd4W5x.png",
+      "thumb": "https://iili.io/oqd4W5x.png",
+      "external_url": "https://wyao-writing-guide.vercel.app",
+      "alt": {
+        "en": "Folio — Essay Writing & Revision Studio thumbnail",
+        "pt": "Miniatura do Folio — Estúdio de Escrita e Revisão de Ensaios"
+      },
+      "title": {
+        "en": "Folio — Essay Writing & Revision Studio",
+        "pt": "Folio — Estúdio de Escrita e Revisão de Ensaios"
+      },
+      "category": {
+        "en": "Writing & Editorial",
+        "pt": "Escrita e Edição"
+      },
+      "badge": {
+        "en": "Writing Studio",
+        "pt": "Estúdio de Escrita"
+      },
+      "role": {
+        "en": "Product Design & Development",
+        "pt": "Design de Produto e Desenvolvimento"
+      },
+      "description": {
+        "en": "An editorial workspace for drafting essays, creating side-by-side revisions from scratch or copies, tracking changes across iterations, and exporting to PDF or DOCX.",
+        "pt": "Um espaço editorial para redigir ensaios, criar revisões lado a lado a partir do zero ou de cópias, acompanhar alterações entre versões e exportar para PDF ou DOCX."
+      },
+      "overview": {
+        "en": "Folio gives writers a structured studio for iterative essay crafting. Compare drafts side by side, branch new revisions safely without losing earlier thoughts, and export polished manuscripts ready for submission.",
+        "pt": "O Folio oferece aos autores um estúdio estruturado para a escrita iterativa de ensaios. Compare rascunhos lado a lado, crie novas revisões sem perder ideias anteriores e exporte textos prontos para entrega."
+      },
+      "highlights": {
+        "en": [
+          "Side-by-side drafting and revision workflow",
+          "Create fresh revisions from scratch or duplicate previous drafts",
+          "Track changes clearly across multiple iterations",
+          "Export finished essays directly to PDF or DOCX"
+        ],
+        "pt": [
+          "Fluxo de escrita e revisão lado a lado",
+          "Criação de novas revisões do zero ou a partir de cópias",
+          "Acompanhamento claro de alterações entre versões",
+          "Exportação direta de ensaios finalizados para PDF ou DOCX"
+        ]
+      },
+      "year": "2026"
+    },
+    {
+      "id": "microprint-qr",
+      "index": "06",
+      "url": "https://iili.io/KqXcjUtJ.png",
+      "thumb": "https://iili.io/KqXcjUtJ.png",
+      "external_url": "https://qrmaker-wine.vercel.app",
+      "alt": {
+        "en": "MicroPrint QR Studio thumbnail",
+        "pt": "Miniatura do MicroPrint QR Studio"
+      },
+      "title": {
+        "en": "MicroPrint QR Studio",
+        "pt": "MicroPrint QR Studio"
+      },
+      "category": {
+        "en": "Utility & Print Tools",
+        "pt": "Ferramenta e Impressão"
+      },
+      "badge": {
+        "en": "QR Generator",
+        "pt": "Gerador de QR"
+      },
+      "role": {
+        "en": "Design & Frontend Development",
+        "pt": "Design e Desenvolvimento Frontend"
+      },
+      "description": {
+        "en": "Precision QR code generator engineered for ultra-small paper print footprints, ink-bleed compensation, and millimeter-accurate vector exports.",
+        "pt": "Gerador de códigos QR de precisão concebido para impressões em papel de formato ultracompacto, compensação de espalhamento de tinta e exportações vetoriais exatas ao milímetro."
+      },
+      "overview": {
+        "en": "Standard QR generators break down when printed at very small physical sizes. MicroPrint QR Studio is engineered around print realities — offering ink-bleed compensation and exact millimeter sizing so tiny codes remain reliably scannable on paper.",
+        "pt": "Os geradores de QR comuns falham quando impressos em dimensões muito pequenas. O MicroPrint QR Studio foi pensado para a realidade da impressão — oferecendo compensação de espalhamento de tinta e dimensão exata em milímetros para códigos legíveis em papel."
+      },
+      "highlights": {
+        "en": [
+          "Engineered specifically for ultra-small paper print footprints",
+          "Ink-bleed compensation to maintain clean module separation",
+          "Millimeter-accurate sizing controls for print layouts",
+          "Crisp vector exports ready for professional printing"
+        ],
+        "pt": [
+          "Conceção específica para impressões em formatos ultracompactos",
+          "Compensação de espalhamento de tinta para módulos mais nítidos",
+          "Controlos de dimensão exatos ao milímetro para paginação",
+          "Exportações vetoriais nítidas prontas para impressão profissional"
+        ]
+      },
+      "year": "2026"
     }
   ]
 }

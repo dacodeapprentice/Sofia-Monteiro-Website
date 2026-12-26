@@ -43,7 +43,7 @@
     <!-- Shared Tailwind CSS Stylesheet -->
     <link rel="stylesheet" href="/shared/style.css" />
   </head>
-  <body class="bg-[#080d12] text-slate-200 antialiased selection:bg-pink-500/30 selection:text-pink-200 min-h-screen flex flex-col justify-between relative">
+  <body class="bg-[#080d12] text-slate-200 antialiased selection:bg-teal-500/30 selection:text-teal-200 min-h-screen flex flex-col justify-between relative">
 
     <!-- Unified Header Mount -->
     <header id="site-header" class="sticky top-0 z-30 w-full bg-[#080d12]/90 backdrop-blur-md border-b border-teal-950/70 transition-colors"></header>
@@ -51,472 +51,153 @@
     <!-- Unified Slide-out Drawer Mount -->
     <div id="site-drawer"></div>
 
-    <!-- Main Content Container: Visual Effects & Shaders List -->
-    <main class="flex-1 w-full max-w-6xl mx-auto py-12 md:py-20 px-4 sm:px-6 lg:px-8">
-      
+    <!-- Main Content Container: Effects & Shaders Image Menu -->
+    <main class="flex-1 w-full max-w-6xl mx-auto py-14 md:py-20 px-4 sm:px-6 lg:px-8">
+
       <!-- Page Header -->
-      <div class="mb-10 sm:mb-12">
-        <div class="flex items-center gap-2 text-xs text-pink-400 font-sans tracking-wide uppercase mb-2.5">
-          <svg class="w-3.5 h-3.5 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-          </svg>
-          <span data-i18n="effects.section_tag">Digital Projects · Visual Effects &amp; Shaders</span>
-        </div>
+      <header class="mb-10 max-w-2xl">
+        <p class="text-xs font-sans text-teal-400 tracking-wide mb-2.5" data-i18n="effects.section_tag">
+          Digital work · 3D / Assets / Effects
+        </p>
+        <h1 class="font-title text-4xl sm:text-5xl font-bold tracking-tight text-white mb-3 [text-wrap:balance]" data-i18n="effects.title">
+          Effects
+        </h1>
+        <p class="font-serif text-slate-300 text-base sm:text-lg leading-relaxed" data-i18n="effects.subtitle">
+          Select any shader or visual effect below to open its dedicated page with a live interactive 3D preview.
+        </p>
+      </header>
 
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div>
-            <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold font-title text-white tracking-tight" data-i18n="effects.title">
-              Visual Effects &amp; Shaders
-            </h1>
-
-            <p class="text-slate-300 font-serif italic text-base sm:text-lg max-w-2xl mt-3.5 leading-relaxed" data-i18n="effects.subtitle">
-              Real-time compute shaders, stylized particle effects, and procedural geometry nodes designed for game engines and interactive web scenes.
-            </p>
+      <!-- Search & Category Filters -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10">
+        <div class="relative flex-1 max-w-sm">
+          <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
           </div>
-        </div>
-
-        <!-- Visible CC0 Public Domain Callout Banner (Hidden while Under Construction) -->
-        <div class="hidden" aria-hidden="true">
-          <div class="mt-6 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-emerald-950/40 via-[#150d1d]/70 to-[#090710] border border-emerald-900/50 shadow-lg flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div class="flex items-start sm:items-center gap-3">
-              <div class="w-9 h-9 rounded-xl bg-emerald-950/80 border border-emerald-700/60 flex items-center justify-center text-emerald-300 shrink-0 font-bold font-mono text-xs">
-                CC0
-              </div>
-              <div>
-                <div class="flex flex-wrap items-center gap-2">
-                  <h3 class="font-title text-sm sm:text-base font-bold text-white tracking-tight" data-i18n="effects.cc0_banner_title">
-                    All Effects &amp; Shaders Available Under CC0 1.0 Universal
-                  </h3>
-                  <span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-mono text-emerald-300 bg-emerald-950/80 border border-emerald-800/40" data-i18n="effects.cc0_badge">
-                    CC0 Public Domain
-                  </span>
-                </div>
-                <p class="font-sans text-xs text-slate-300 mt-1 max-w-2xl leading-relaxed" data-i18n="effects.cc0_banner_desc">
-                  Dedicated to the public domain. Free for commercial and personal projects — video games, VFX, animation, interactive installations, and educational use without restriction.
-                </p>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3 shrink-0 self-start sm:self-auto text-xs font-mono text-pink-400">
-              <span class="w-2 h-2 rounded-full bg-pink-400 animate-pulse"></span>
-              <span id="effects-count-badge">8 <span data-i18n="effects.badge_count">effects &amp; shaders in archive</span></span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Under Construction Notice -->
-      <div class="space-y-8 mb-16">
-        <div class="rounded-2xl bg-[#0c1520] border border-teal-900/30 p-6 sm:p-10 md:p-12 shadow-xl" data-under-construction></div>
-      </div>
-
-      <!-- Section: Effects List View (Hidden while Under Construction; preserved for real content updates) -->
-      <section id="effects-directory" class="hidden mb-16 scroll-mt-24" aria-hidden="true">
-        
-        <!-- Controls Bar: Search & Category Filters -->
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
-          
-          <!-- Search Effect Input -->
-          <div class="relative flex-1 max-w-md">
-            <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-              </svg>
-            </div>
-            <input
-              type="text"
-              id="effect-search-input"
-              class="w-full pl-10 pr-10 py-2.5 rounded-xl bg-[#0e0a14] border border-pink-900/40 focus:border-pink-500 focus:ring-1 focus:ring-pink-500 text-sm text-white placeholder-slate-500 transition-colors focus-visible:outline-none"
-              placeholder="Search shader &amp; VFX names..."
-              data-i18n-attr="placeholder:effects.search_placeholder"
-              aria-label="Search shader and VFX names"
-            />
-            <button
-              type="button"
-              id="effect-search-clear"
-              class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-white transition-colors cursor-pointer"
-              title="Clear search"
-              data-i18n-attr="title:effects.search_clear"
-            >
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-              </svg>
-            </button>
-          </div>
-
-          <!-- Category Filter Tabs -->
-          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Effect filters">
-            <button
-              type="button"
-              role="tab"
-              data-filter="all"
-              aria-selected="true"
-              class="px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-all duration-200 cursor-pointer bg-pink-950/80 text-pink-300 border border-pink-800/60 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400"
-            >
-              <span data-i18n="effects.filter_all">All Effects</span>
-            </button>
-            <button
-              type="button"
-              role="tab"
-              data-filter="shaders"
-              aria-selected="false"
-              class="px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-all duration-200 cursor-pointer bg-[#0e0a14] text-slate-400 hover:text-white hover:bg-[#191124] border border-pink-900/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400"
-            >
-              <span data-i18n="effects.filter_shaders">Shaders</span>
-            </button>
-            <button
-              type="button"
-              role="tab"
-              data-filter="particles"
-              aria-selected="false"
-              class="px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-all duration-200 cursor-pointer bg-[#0e0a14] text-slate-400 hover:text-white hover:bg-[#191124] border border-pink-900/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400"
-            >
-              <span data-i18n="effects.filter_particles">Particles &amp; VFX</span>
-            </button>
-            <button
-              type="button"
-              role="tab"
-              data-filter="procedural"
-              aria-selected="false"
-              class="px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-all duration-200 cursor-pointer bg-[#0e0a14] text-slate-400 hover:text-white hover:bg-[#191124] border border-pink-900/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400"
-            >
-              <span data-i18n="effects.filter_procedural">Procedural</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Visual List Header Bar -->
-        <div class="flex items-center justify-between text-xs font-mono text-slate-400 px-1 mb-3">
-          <div class="flex items-center gap-2">
-            <span class="text-pink-400 font-semibold" id="visual-list-count"></span>
-            <span class="hidden sm:inline">·</span>
-            <span class="hidden sm:inline">Interactive 3D Shader &amp; VFX Archive</span>
-          </div>
-          <div class="flex items-center gap-2 text-emerald-400">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-            <span>All CC0 Public Domain</span>
-          </div>
-        </div>
-
-        <!-- Dynamic Visual Effects List (Interactive Rows with Images) -->
-        <div id="effects-list" class="space-y-3.5" role="list">
-          <!-- Populated dynamically by JavaScript -->
-        </div>
-
-        <!-- Empty State -->
-        <div id="effects-empty-state" class="hidden text-center py-16 px-6 rounded-2xl bg-[#100a18]/70 border border-pink-900/40 max-w-md mx-auto shadow-xl">
-          <svg class="w-10 h-10 text-slate-500 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-          </svg>
-          <p class="font-title text-base font-semibold text-white" data-i18n="effects.empty_filter">No effects match your search or filter.</p>
-          <p class="font-sans text-xs text-slate-400 mt-1.5" data-i18n="3d.empty_desc">No effects match the selected filter. Try selecting another category.</p>
-        </div>
-      </section>
-
-    </main>
-
-    <!-- Interactive 3D Effect & Shader Inspection Window (Modal) -->
-    <div
-      id="effect-viewer-modal"
-      class="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 md:p-6 bg-[#04070a]/85 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-200"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="modal-effect-title"
-    >
-      <div
-        id="modal-window-card"
-        class="relative w-full max-w-5xl rounded-2xl bg-[#0e0914] border border-pink-800/60 shadow-2xl flex flex-col max-h-[92vh] overflow-hidden transform scale-95 transition-transform duration-200 text-slate-200"
-      >
-        <!-- Modal Top Bar -->
-        <div class="px-5 py-3.5 border-b border-pink-950/80 bg-[#09060e] flex items-center justify-between gap-4 shrink-0">
-          
-          <!-- Left: Title & Index Counter -->
-          <div class="flex items-center gap-3">
-            <div class="w-8 h-8 rounded-lg bg-pink-950/80 border border-pink-800/50 flex items-center justify-center text-pink-300">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-              </svg>
-            </div>
-            <div>
-              <span class="font-title text-xs font-bold text-white uppercase tracking-wider" data-i18n="effects.viewer_title">3D Effect &amp; Shader Viewer</span>
-              <span id="modal-item-counter" class="ml-2 px-2 py-0.5 rounded text-[11px] font-mono text-pink-400 bg-pink-950/60 border border-pink-900/40"></span>
-            </div>
-          </div>
-
-          <!-- Center: Previous & Next Switchers -->
-          <div class="flex items-center gap-1.5">
-            <button
-              type="button"
-              id="modal-prev-btn"
-              class="px-2.5 py-1.5 rounded-lg text-xs font-title font-medium text-slate-400 hover:text-white hover:bg-[#1a1024] border border-pink-900/30 transition-colors flex items-center gap-1 cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-pink-400"
-              title="Previous effect (Left arrow)"
-              data-i18n-attr="title:effects.btn_prev"
-            >
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-              </svg>
-              <span class="hidden sm:inline" data-i18n="effects.btn_prev">Previous</span>
-            </button>
-
-            <button
-              type="button"
-              id="modal-next-btn"
-              class="px-2.5 py-1.5 rounded-lg text-xs font-title font-medium text-slate-400 hover:text-white hover:bg-[#1a1024] border border-pink-900/30 transition-colors flex items-center gap-1 cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-pink-400"
-              title="Next effect (Right arrow)"
-              data-i18n-attr="title:effects.btn_next"
-            >
-              <span class="hidden sm:inline" data-i18n="effects.btn_next">Next</span>
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-              </svg>
-            </button>
-          </div>
-
-          <!-- Right: Close Button -->
+          <input
+            type="text"
+            id="effect-search-input"
+            class="w-full pl-10 pr-10 py-2 rounded-xl bg-[#0c1520] border border-teal-900/35 focus:border-teal-500 focus:ring-1 focus:ring-teal-500 text-sm text-white placeholder-slate-500 transition-colors focus-visible:outline-none"
+            placeholder="Search shaders &amp; effects..."
+            data-i18n-attr="placeholder:effects.search_placeholder"
+            aria-label="Search shaders and effects"
+          />
           <button
             type="button"
-            id="modal-close-window-btn"
-            class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-[#1c1126] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400"
-            aria-label="Close 3D effect viewer window"
-            title="Close (Esc)"
-            data-i18n-attr="title:effects.btn_close"
+            id="effect-search-clear"
+            class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-white transition-colors cursor-pointer"
+            title="Clear search"
+            data-i18n-attr="title:effects.search_clear"
           >
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
             </svg>
           </button>
         </div>
 
-        <!-- Modal Split Content (Left: 3D Viewer / Right: Description, CC0 & Actions) -->
-        <div class="flex-1 grid grid-cols-1 lg:grid-cols-12 min-h-0 overflow-y-auto lg:overflow-visible">
-          
-          <!-- LEFT: 3D Viewer Canvas with Rotation and Zoom -->
-          <div class="lg:col-span-7 bg-[#090710] relative flex flex-col justify-between min-h-[360px] sm:min-h-[440px] lg:min-h-[500px] border-b lg:border-b-0 lg:border-r border-pink-950/80">
-            
-            <!-- Three.js Canvas Mount Container -->
-            <div id="three-canvas-container" class="absolute inset-0 w-full h-full cursor-grab active:cursor-grabbing"></div>
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Effect categories">
+          <button
+            type="button"
+            role="tab"
+            data-filter="all"
+            aria-selected="true"
+            class="px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-colors cursor-pointer bg-teal-950/80 text-teal-300 border border-teal-700/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+          >
+            <span data-i18n="effects.filter_all">All Effects</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            data-filter="shaders"
+            aria-selected="false"
+            class="px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-colors cursor-pointer bg-[#0c1520] text-slate-400 hover:text-white border border-teal-900/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+          >
+            <span data-i18n="effects.filter_shaders">Shaders</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            data-filter="particles"
+            aria-selected="false"
+            class="px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-colors cursor-pointer bg-[#0c1520] text-slate-400 hover:text-white border border-teal-900/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+          >
+            <span data-i18n="effects.filter_particles">Particles &amp; VFX</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            data-filter="procedural"
+            aria-selected="false"
+            class="px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-colors cursor-pointer bg-[#0c1520] text-slate-400 hover:text-white border border-teal-900/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+          >
+            <span data-i18n="effects.filter_procedural">Procedural</span>
+          </button>
+        </div>
+      </div>
 
-            <!-- Top Left Viewport Overlay Badges -->
-            <div class="relative z-10 p-3.5 flex items-center justify-between pointer-events-none">
-              <div class="flex items-center gap-2">
-                <span id="modal-category-badge" class="px-2.5 py-1 rounded-md text-[11px] font-mono uppercase tracking-wider bg-[#0b0812]/90 text-pink-300 border border-pink-800/40 backdrop-blur-md"></span>
-                <span id="modal-specs-badge" class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-[#0b0812]/90 text-cyan-300 border border-cyan-800/40 backdrop-blur-md"></span>
-              </div>
-            </div>
-
-            <!-- Bottom Floating Toolbar & Hint -->
-            <div class="relative z-10 p-3.5 flex flex-col sm:flex-row items-center justify-between gap-2.5 pointer-events-none">
-              
-              <!-- Interaction Hint -->
-              <div class="px-3 py-1.5 rounded-lg bg-[#0d0814]/90 border border-pink-950/70 text-[11px] font-sans text-slate-300 backdrop-blur-md shadow flex items-center gap-1.5">
-                <svg class="w-3.5 h-3.5 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
-                </svg>
-                <span data-i18n="effects.viewer_hint">Left-click + drag to rotate · Scroll to zoom</span>
-              </div>
-
-              <!-- Interactive Viewport Controls (Wireframe, Reset, Auto-rotate) -->
-              <div class="pointer-events-auto flex items-center gap-1.5">
-                <button
-                  type="button"
-                  id="viewer-wireframe-btn"
-                  class="px-2.5 py-1.5 rounded-lg bg-[#140d1f]/90 hover:bg-[#221536] text-slate-300 hover:text-pink-300 border border-pink-900/40 text-xs font-mono transition-colors shadow flex items-center gap-1 cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-pink-400"
-                  title="Toggle wireframe mode"
-                >
-                  <svg class="w-3.5 h-3.5 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
-                  </svg>
-                  <span data-i18n="effects.btn_wireframe">Wireframe</span>
-                </button>
-
-                <button
-                  type="button"
-                  id="viewer-reset-btn"
-                  class="px-2.5 py-1.5 rounded-lg bg-[#140d1f]/90 hover:bg-[#221536] text-slate-300 hover:text-pink-300 border border-pink-900/40 text-xs font-mono transition-colors shadow flex items-center gap-1 cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-pink-400"
-                  title="Reset camera view"
-                >
-                  <svg class="w-3.5 h-3.5 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-                  </svg>
-                  <span data-i18n="effects.btn_reset_cam">Reset</span>
-                </button>
-
-                <button
-                  type="button"
-                  id="viewer-autorotate-btn"
-                  class="p-1.5 rounded-lg bg-[#140d1f]/90 hover:bg-[#221536] text-slate-300 hover:text-pink-300 border border-pink-900/40 transition-colors shadow cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-pink-400"
-                  title="Toggle auto-rotation"
-                  aria-label="Toggle auto-rotation"
-                >
-                  <svg class="w-4 h-4 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
-                  </svg>
-                </button>
-              </div>
-            </div>
+      <!-- Effects Image Menu Grid (Each card redirects to effect-detail.html?id=...) -->
+      <section aria-labelledby="effects-menu-heading">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 mb-7 border-b border-teal-950/70">
+          <div class="flex items-baseline gap-3">
+            <h2 id="effects-menu-heading" class="font-title text-xl font-semibold tracking-tight text-white" data-i18n="effects.menu_heading">
+              Effects &amp; Shaders
+            </h2>
+            <span id="effects-menu-count" class="text-xs font-sans text-slate-400 tabular-nums">
+              8 effects
+            </span>
           </div>
-
-          <!-- RIGHT: Description, CC0 Visible Note, Specs & Action Buttons -->
-          <div class="lg:col-span-5 p-6 sm:p-7 flex flex-col justify-between space-y-6 overflow-y-auto bg-[#120b1a]/95">
-            
-            <div class="space-y-5">
-              
-              <!-- Effect Name -->
-              <div>
-                <h2 id="modal-effect-title" class="font-title text-2xl sm:text-3xl font-bold text-white tracking-tight"></h2>
-                <p id="modal-effect-category-sub" class="text-xs font-mono text-pink-400 uppercase tracking-wider mt-1"></p>
-              </div>
-
-              <!-- VISIBLE NOTE OF CC (Creative Commons Zero / CC0) -->
-              <div class="p-4 rounded-xl bg-gradient-to-br from-emerald-950/60 to-[#0a1019] border border-emerald-800/60 shadow space-y-2">
-                <div class="flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <span class="w-6 h-6 rounded-md bg-emerald-900/80 border border-emerald-600/50 flex items-center justify-center font-mono font-bold text-[11px] text-emerald-300">
-                      CC0
-                    </span>
-                    <span class="font-title text-xs font-bold text-emerald-300 tracking-wide uppercase">
-                      Creative Commons Zero
-                    </span>
-                  </div>
-                  <span class="text-[10px] font-mono text-emerald-400/90 bg-emerald-950 px-2 py-0.5 rounded border border-emerald-900">
-                    1.0 Universal
-                  </span>
-                </div>
-                <p class="font-sans text-xs text-slate-300 leading-relaxed">
-                  Dedicated to the Public Domain. Free for commercial and personal projects — video games, VFX, animation, interactive installations, and educational use without restriction.
-                </p>
-              </div>
-
-              <!-- Description -->
-              <div class="space-y-1.5">
-                <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">Description</h4>
-                <p id="modal-effect-desc" class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
-              </div>
-
-              <!-- Specifications Breakdown -->
-              <div class="space-y-2">
-                <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400" data-i18n="effects.specs_title">
-                  Effect Specifications
-                </h4>
-                <div class="rounded-xl bg-[#09060f] border border-pink-950/80 p-3.5 space-y-2 text-xs font-mono">
-                  <div class="flex justify-between items-center text-slate-400">
-                    <span data-i18n="effects.specs_target">Complexity / Target:</span>
-                    <span id="modal-specs-target" class="text-pink-300 font-semibold"></span>
-                  </div>
-                  <div class="flex justify-between items-center text-slate-400">
-                    <span data-i18n="effects.specs_formats">Export Formats:</span>
-                    <span id="modal-specs-formats" class="text-cyan-300 font-semibold">SHADER, GLSL, UNITYPACKAGE</span>
-                  </div>
-                  <div class="flex justify-between items-center text-slate-400">
-                    <span data-i18n="effects.specs_pipeline">Rendering Pipeline:</span>
-                    <span id="modal-specs-pipeline" class="text-slate-300 font-semibold">Custom Shader / Real-Time WebGL</span>
-                  </div>
-                  <div class="flex justify-between items-center text-slate-400">
-                    <span data-i18n="effects.specs_license">License:</span>
-                    <span class="text-emerald-400 font-semibold">CC0 1.0 Universal</span>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-
-            <!-- Action Buttons: Download & Redirection to Sketchfab -->
-            <div class="pt-4 border-t border-pink-950/80 space-y-2.5">
-              
-              <!-- Download Package Button -->
-              <a
-                id="modal-download-btn"
-                href="/assets/models/sofia-3d-sample-package.zip"
-                download="effect-package.zip"
-                class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-pink-500 hover:bg-pink-400 text-slate-950 font-title font-bold text-xs sm:text-sm transition-all shadow-lg hover:shadow-pink-500/25 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400"
-              >
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                </svg>
-                <span data-i18n="effects.btn_download">Download Effect (.zip)</span>
-              </a>
-
-              <!-- Redirection to Sketchfab -->
-              <a
-                id="modal-sketchfab-btn"
-                href="https://sketchfab.com/sofias3dcontent/models"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#130b1a] hover:bg-[#1e1129] text-pink-300 hover:text-white border border-pink-800/40 hover:border-pink-600 font-title text-xs font-semibold transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400"
-                title="Open 3D effect in Sketchfab"
-              >
-                <!-- Sketchfab Icon Cube -->
-                <svg class="w-4 h-4 text-pink-400" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12.003 0L2.124 5.705v11.411L12.003 22.82l9.873-5.704V5.705L12.003 0zm0 2.274l7.925 4.577-7.925 4.577-7.925-4.577 7.925-4.577zm-8.32 6.002l7.747 4.475v8.948L3.683 17.22V8.276zm16.634 0v8.944l-7.747 4.475V12.75l7.747-4.474z"/>
-                </svg>
-                <span data-i18n="effects.btn_sketchfab">View on Sketchfab</span>
-                <svg class="w-3.5 h-3.5 text-pink-400/80" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                </svg>
-              </a>
-
-            </div>
-
-          </div>
-
+          <p class="text-xs font-sans text-slate-400" data-i18n="effects.menu_hint">
+            Click any effect to inspect it in 3D
+          </p>
         </div>
 
-      </div>
-    </div>
+        <!-- Empty State -->
+        <div id="effects-empty-state" class="hidden rounded-2xl bg-[#0c1520] border border-teal-900/30 p-10 text-center">
+          <h3 class="font-title text-lg font-semibold text-white mb-2" data-i18n="effects.empty_filter">
+            No effects match your search or filter.
+          </h3>
+          <p class="font-serif text-sm text-slate-400" data-i18n="3d.empty_desc">
+            No models match the selected filter. Try selecting another category.
+          </p>
+        </div>
+
+        <!-- 3-Column Image Links Grid -->
+        <div
+          id="effects-image-menu"
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <!-- Populated dynamically from /images.json -->
+        </div>
+      </section>
+    </main>
 
     <!-- Unified Footer Mount -->
     <footer id="site-footer" class="w-full bg-[#05080c] border-t border-teal-950/80 py-12 md:py-16 px-4 sm:px-6 lg:px-8 text-slate-400 mt-auto"></footer>
 
-    <!-- Unified i18n & Layout Scripts -->
+    <!-- Unified i18n, Images & Layout Scripts -->
     <script type="module" src="/shared/i18n.js"></script>
+    <script type="module" src="/shared/images.js"></script>
     <script type="module" src="/shared/layout.js"></script>
 
-    <!-- Visual Effects List & Interactive Three.js Effect Viewer Controller -->
+    <!-- Effects Directory Controller -->
     <script type="module">
-      import { initEffectViewer, getEffectThumbnailUrl } from '/src/effects-viewer.ts';
+      import { getEffectThumbnailUrl } from '/src/effects-viewer.ts';
 
       (function () {
-        const effectsList = document.getElementById('effects-list');
+        const menuGrid = document.getElementById('effects-image-menu');
         const emptyState = document.getElementById('effects-empty-state');
-        const countBadge = document.getElementById('effects-count-badge');
-        const visualListCount = document.getElementById('visual-list-count');
+        const menuCount = document.getElementById('effects-menu-count');
         const searchInput = document.getElementById('effect-search-input');
         const searchClear = document.getElementById('effect-search-clear');
         const filterBtns = document.querySelectorAll('[data-filter]');
-
-        // Modal Elements
-        const modal = document.getElementById('effect-viewer-modal');
-        const modalWindow = document.getElementById('modal-window-card');
-        const modalEffectTitle = document.getElementById('modal-effect-title');
-        const modalEffectCategorySub = document.getElementById('modal-effect-category-sub');
-        const modalCategoryBadge = document.getElementById('modal-category-badge');
-        const modalSpecsBadge = document.getElementById('modal-specs-badge');
-        const modalEffectDesc = document.getElementById('modal-effect-desc');
-        const modalSpecsTarget = document.getElementById('modal-specs-target');
-        const modalSpecsFormats = document.getElementById('modal-specs-formats');
-        const modalSpecsPipeline = document.getElementById('modal-specs-pipeline');
-        const modalDownloadBtn = document.getElementById('modal-download-btn');
-        const modalSketchfabBtn = document.getElementById('modal-sketchfab-btn');
-        const modalItemCounter = document.getElementById('modal-item-counter');
-        const modalCloseBtn = document.getElementById('modal-close-window-btn');
-        const modalPrevBtn = document.getElementById('modal-prev-btn');
-        const modalNextBtn = document.getElementById('modal-next-btn');
-
-        // Viewer Buttons
-        const canvasContainer = document.getElementById('three-canvas-container');
-        const wireframeBtn = document.getElementById('viewer-wireframe-btn');
-        const resetBtn = document.getElementById('viewer-reset-btn');
-        const autorotateBtn = document.getElementById('viewer-autorotate-btn');
 
         let allEffects = [];
         let filteredEffects = [];
         let currentFilter = 'all';
         let searchQuery = '';
-        let activeEffectIndex = 0;
-        let viewerInstance = null;
 
-        function getActiveLanguage() {
+        function getLang() {
           if (window.i18n && typeof window.i18n.getLanguage === 'function') {
             return window.i18n.getLanguage();
           }
@@ -524,368 +205,201 @@
             const saved = localStorage.getItem('sofia_portfolio_lang');
             if (saved === 'pt' || saved === 'en') return saved;
           } catch (_) {}
-          const htmlLang = (document.documentElement.lang || '').toLowerCase();
-          return htmlLang.startsWith('pt') ? 'pt' : 'en';
+          return (document.documentElement.lang || '').toLowerCase().startsWith('pt') ? 'pt' : 'en';
         }
 
-        function getLocalized(field) {
+        function t(key, fallback) {
+          if (window.i18n && typeof window.i18n.t === 'function') {
+            const val = window.i18n.t(key);
+            if (val && val !== key) return val;
+          }
+          return fallback;
+        }
+
+        function localized(field) {
           if (!field) return '';
-          const lang = getActiveLanguage();
-          if (typeof field === 'object' && field !== null) {
+          if (typeof field === 'object') {
+            const lang = getLang();
             return field[lang] || field.en || '';
           }
           return String(field);
         }
 
-        function getCategoryLabel(category, isPt) {
-          if (category === 'shaders') return isPt ? 'Shader' : 'Shader';
+        function getCategoryLabel(category) {
+          const isPt = getLang() === 'pt';
+          if (category === 'shaders') return 'Shader';
           if (category === 'particles') return isPt ? 'Partículas & VFX' : 'Particles & VFX';
           return isPt ? 'Procedimental' : 'Procedural';
         }
 
-        async function fetchEffects() {
-          try {
-            const res = await fetch('/images.json?t=' + Date.now(), { cache: 'no-cache' });
-            if (!res.ok) throw new Error('HTTP ' + res.status);
-            const data = await res.json();
-            if (Array.isArray(data.effects)) {
-              return data.effects;
-            }
-          } catch (err) {
-            console.warn('[effects] Could not load effects from images.json:', err);
+        function renderEffects() {
+          if (!menuGrid) return;
+          menuGrid.innerHTML = '';
+
+          if (menuCount) {
+            menuCount.textContent = `${filteredEffects.length} ${t('effects.menu_count', 'effects')}`;
           }
-          return [];
-        }
 
-        function ensureViewer() {
-          if (!viewerInstance && canvasContainer) {
-            viewerInstance = initEffectViewer(canvasContainer);
+          if (!filteredEffects.length) {
+            if (emptyState) emptyState.classList.remove('hidden');
+            menuGrid.classList.add('hidden');
+            return;
           }
-          return viewerInstance;
-        }
 
-        function openModalForEffect(effectIndex) {
-          if (!filteredEffects || filteredEffects.length === 0) return;
-          if (effectIndex < 0) effectIndex = 0;
-          if (effectIndex >= filteredEffects.length) effectIndex = filteredEffects.length - 1;
+          if (emptyState) emptyState.classList.add('hidden');
+          menuGrid.classList.remove('hidden');
 
-          activeEffectIndex = effectIndex;
-          const effect = filteredEffects[activeEffectIndex];
-          if (!effect) return;
+          const openWord = t('effects.view_effect', 'Open effect');
 
-          const lang = getActiveLanguage();
-          const isPt = lang === 'pt';
-          const title = getLocalized(effect.title);
-          const desc = getLocalized(effect.description);
-          const categoryLabel = getCategoryLabel(effect.category, isPt);
-
-          modalEffectTitle.textContent = title;
-          modalEffectCategorySub.textContent = `${categoryLabel} · ${effect.specs || 'Real-time WebGL'}`;
-          modalCategoryBadge.textContent = categoryLabel;
-          modalSpecsBadge.textContent = effect.specs || 'Shader / VFX';
-          modalEffectDesc.textContent = desc;
-          modalSpecsTarget.textContent = effect.specs || 'Real-time WebGL';
-          modalSpecsFormats.textContent = Array.isArray(effect.formats) ? effect.formats.join(', ') : 'SHADER, GLSL, BLEND';
-          modalSpecsPipeline.textContent = effect.pipeline || 'Custom Shader / Real-Time WebGL';
-          modalItemCounter.textContent = `${activeEffectIndex + 1} / ${filteredEffects.length}`;
-
-          // Download Link
-          modalDownloadBtn.href = effect.download_url || effect.downloadUrl || '/assets/models/sofia-3d-sample-package.zip';
-          modalDownloadBtn.setAttribute('download', effect.download_file || (effect.id + '-pack.zip'));
-
-          // Sketchfab Link
-          modalSketchfabBtn.href = effect.sketchfab_url || effect.sketchfabUrl || 'https://sketchfab.com/sofias3dcontent/models';
-
-          // Show Modal
-          modal.classList.remove('opacity-0', 'pointer-events-none');
-          modalWindow.classList.remove('scale-95');
-          modalWindow.classList.add('scale-100');
-          document.body.style.overflow = 'hidden';
-
-          // Initialize / Load 3D shader/effect into Three.js canvas
-          const viewer = ensureViewer();
-          if (viewer) {
+          filteredEffects.forEach((effect, idx) => {
+            const id = effect.id || `effect-${idx + 1}`;
+            const originalIdx = Math.max(0, allEffects.findIndex((e) => e.id === effect.id));
+            const idxLabel = String(originalIdx + 1).padStart(2, '0');
+            const title = localized(effect.title);
+            const category = getCategoryLabel(effect.category);
+            const description = localized(effect.description);
+            const alt = localized(effect.alt) || title;
             const effectType = effect.effect_type || effect.effectType || 'water';
-            viewer.loadEffect(effectType, effect.id);
-            setTimeout(() => viewer.resize(), 50);
-          }
-        }
+            const thumbUrl = getEffectThumbnailUrl(effectType, effect.url);
 
-        function closeModal() {
-          modalWindow.classList.remove('scale-100');
-          modalWindow.classList.add('scale-95');
-          modal.classList.add('opacity-0', 'pointer-events-none');
-          document.body.style.overflow = '';
+            const link = document.createElement('a');
+            link.href = `effect-detail.html?id=${encodeURIComponent(id)}`;
+            link.className = 'group flex flex-col rounded-2xl overflow-hidden bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400';
+
+            const media = document.createElement('div');
+            media.className = 'relative aspect-[4/3] w-full overflow-hidden bg-[#070c12]';
+
+            const img = document.createElement('img');
+            img.src = thumbUrl;
+            img.alt = alt;
+            img.loading = idx < 3 ? 'eager' : 'lazy';
+            img.setAttribute('referrerpolicy', 'no-referrer');
+            img.className = 'w-full h-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.03] filter brightness-95 group-hover:brightness-105';
+
+            const fallback = document.createElement('div');
+            fallback.className = 'hidden absolute inset-0 bg-gradient-to-br from-[#0f1c2a] to-[#081018] flex items-center justify-center text-teal-400/60';
+            fallback.innerHTML = `
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+              </svg>
+            `;
+            img.onerror = () => {
+              img.classList.add('hidden');
+              fallback.classList.remove('hidden');
+            };
+
+            const scrim = document.createElement('div');
+            scrim.className = 'absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#05090e]/70 to-transparent pointer-events-none';
+
+            media.appendChild(img);
+            media.appendChild(fallback);
+            media.appendChild(scrim);
+
+            const body = document.createElement('div');
+            body.className = 'flex-1 flex flex-col justify-between p-5 gap-4';
+
+            const textWrap = document.createElement('div');
+            textWrap.className = 'space-y-2';
+
+            const meta = document.createElement('p');
+            meta.className = 'text-xs font-sans text-slate-400 tabular-nums';
+            meta.textContent = `${idxLabel} · ${category} · CC0`;
+
+            const heading = document.createElement('h3');
+            heading.className = 'font-title text-lg font-semibold text-white tracking-tight group-hover:text-teal-300 transition-colors';
+            heading.textContent = title;
+
+            const desc = document.createElement('p');
+            desc.className = 'font-serif text-sm text-slate-300/90 leading-relaxed line-clamp-2';
+            desc.textContent = description;
+
+            textWrap.appendChild(meta);
+            textWrap.appendChild(heading);
+            textWrap.appendChild(desc);
+
+            const action = document.createElement('span');
+            action.className = 'inline-flex items-center gap-1.5 text-xs font-title font-medium text-teal-400 group-hover:text-teal-300 transition-colors whitespace-nowrap';
+            action.innerHTML = `
+              <span>${openWord}</span>
+              <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            `;
+
+            body.appendChild(textWrap);
+            body.appendChild(action);
+
+            link.appendChild(media);
+            link.appendChild(body);
+            menuGrid.appendChild(link);
+          });
         }
 
         function filterAndRender() {
           const query = searchQuery.trim().toLowerCase();
-          filteredEffects = allEffects.filter(item => {
-            const matchesCategory = currentFilter === 'all' || item.category === currentFilter;
+          filteredEffects = allEffects.filter((e) => {
+            const matchesCategory = currentFilter === 'all' || e.category === currentFilter;
             if (!matchesCategory) return false;
             if (!query) return true;
-            const titleEn = (item.title?.en || '').toLowerCase();
-            const titlePt = (item.title?.pt || '').toLowerCase();
-            const descEn = (item.description?.en || '').toLowerCase();
-            const descPt = (item.description?.pt || '').toLowerCase();
-            return titleEn.includes(query) || titlePt.includes(query) || descEn.includes(query) || descPt.includes(query);
+            const hay = [
+              e.title?.en || '',
+              e.title?.pt || '',
+              e.description?.en || '',
+              e.description?.pt || ''
+            ].join(' ').toLowerCase();
+            return hay.includes(query);
           });
-
-          renderList();
+          renderEffects();
         }
 
-        function renderList() {
-          if (!effectsList) return;
-          effectsList.innerHTML = '';
-
-          const lang = getActiveLanguage();
-          const isPt = lang === 'pt';
-
-          if (countBadge) {
-            const countLabel = isPt ? 'efeitos e shaders no arquivo' : 'effects & shaders in archive';
-            countBadge.innerHTML = `${allEffects.length} <span>${countLabel}</span>`;
-          }
-
-          if (visualListCount) {
-            const countText = isPt ? `${filteredEffects.length} efeitos visualizados` : `Showing ${filteredEffects.length} shader & VFX effects`;
-            visualListCount.textContent = countText;
-          }
-
-          if (filteredEffects.length === 0) {
-            if (emptyState) emptyState.classList.remove('hidden');
-            return;
-          } else {
-            if (emptyState) emptyState.classList.add('hidden');
-          }
-
-          filteredEffects.forEach((effect, index) => {
-            const title = getLocalized(effect.title);
-            const desc = getLocalized(effect.description);
-            const alt = getLocalized(effect.alt) || title;
-            const categoryLabel = getCategoryLabel(effect.category, isPt);
-
-            const effectType = effect.effect_type || effect.effectType || 'water';
-            const thumbUrl = getEffectThumbnailUrl(effectType, effect.url);
-            const formats = Array.isArray(effect.formats) ? effect.formats : ['SHADER', 'GLSL', 'BLEND'];
-
-            const row = document.createElement('article');
-            row.className = 'group rounded-2xl bg-[#100a18]/90 hover:bg-[#191026] border border-pink-950/70 hover:border-pink-500/50 p-3 sm:p-4 transition-all duration-200 cursor-pointer shadow-md hover:shadow-pink-950/30 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400';
-            row.setAttribute('role', 'button');
-            row.setAttribute('tabindex', '0');
-            row.setAttribute('aria-label', `${title} - ${categoryLabel}`);
-
-            row.innerHTML = `
-              <!-- Left: Effect Image Thumbnail -->
-              <div class="w-full sm:w-36 md:w-44 h-40 sm:h-28 md:h-32 rounded-xl overflow-hidden bg-[#090710] border border-pink-950/80 group-hover:border-pink-500/60 shrink-0 relative transition-colors shadow-inner">
-                <img
-                  src="${thumbUrl}"
-                  alt="${alt}"
-                  loading="${index < 4 ? 'eager' : 'lazy'}"
-                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-108"
-                  referrerpolicy="no-referrer"
-                />
-                <div class="absolute inset-0 bg-gradient-to-t from-[#090710]/80 via-transparent to-transparent opacity-60 group-hover:opacity-20 transition-opacity pointer-events-none"></div>
-                
-                <!-- Top-left VFX / Shader Tag -->
-                <div class="absolute top-2 left-2 pointer-events-none">
-                  <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold tracking-wider uppercase bg-[#0b0712]/90 text-pink-300 border border-pink-800/50 backdrop-blur-sm shadow">
-                    VFX / SHADER
-                  </span>
-                </div>
-
-                <!-- Hover Zoom/Inspect Overlay Icon -->
-                <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none">
-                  <span class="w-9 h-9 rounded-xl bg-[#130b1c]/90 border border-pink-400 text-pink-300 flex items-center justify-center shadow-lg backdrop-blur-sm">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
-                    </svg>
-                  </span>
-                </div>
-              </div>
-
-              <!-- Middle: Effect Name, Visible CC0 Note, Specs & Description -->
-              <div class="flex-1 min-w-0 space-y-1.5 sm:space-y-2">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <h3 class="font-title text-base sm:text-lg md:text-xl font-bold text-white group-hover:text-pink-300 transition-colors tracking-tight truncate">
-                    ${title}
-                  </h3>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-[11px] font-mono text-emerald-300 bg-emerald-950/70 border border-emerald-800/40 shrink-0">
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                    <span>${isPt ? 'CC0 Domínio Público' : 'CC0 Public Domain'}</span>
-                  </span>
-                </div>
-
-                <p class="font-sans text-xs sm:text-sm text-slate-300 line-clamp-2 leading-relaxed">
-                  ${desc}
-                </p>
-
-                <div class="flex flex-wrap items-center gap-2 pt-0.5 text-xs font-mono text-slate-400">
-                  <span class="text-pink-400 font-sans">${categoryLabel}</span>
-                  <span>·</span>
-                  <span class="text-cyan-300">${effect.specs || 'Real-time GLSL'}</span>
-                  <span>·</span>
-                  <span class="text-slate-400">${formats.join(', ')}</span>
-                </div>
-              </div>
-
-              <!-- Right: Inspect 3D Action Button -->
-              <div class="shrink-0 flex items-center justify-between sm:justify-end pt-2 sm:pt-0 border-t sm:border-t-0 border-pink-950/60">
-                <span class="sm:hidden text-xs font-mono text-emerald-400">CC0 1.0</span>
-                <span class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-pink-950/80 group-hover:bg-pink-500 text-pink-300 group-hover:text-slate-950 border border-pink-800/50 group-hover:border-pink-400 font-title text-xs font-semibold transition-all duration-200 shadow-sm">
-                  <span>${isPt ? 'Inspecionar 3D' : 'Inspect 3D'}</span>
-                  <svg class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                  </svg>
-                </span>
-              </div>
-            `;
-
-            row.addEventListener('click', () => {
-              openModalForEffect(index);
-            });
-
-            row.addEventListener('keydown', (e) => {
-              if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                openModalForEffect(index);
-              }
-            });
-
-            effectsList.appendChild(row);
-          });
-        }
-
-        // Search Input Handlers
         if (searchInput) {
           searchInput.addEventListener('input', (e) => {
             searchQuery = e.target.value;
-            if (searchClear) {
-              if (searchQuery) searchClear.classList.remove('hidden');
-              else searchClear.classList.add('hidden');
-            }
+            if (searchClear) searchClear.classList.toggle('hidden', !searchQuery);
             filterAndRender();
           });
         }
 
         if (searchClear) {
           searchClear.addEventListener('click', () => {
-            if (searchInput) {
-              searchInput.value = '';
-              searchQuery = '';
-              searchClear.classList.add('hidden');
-              searchInput.focus();
-              filterAndRender();
-            }
+            if (!searchInput) return;
+            searchInput.value = '';
+            searchQuery = '';
+            searchClear.classList.add('hidden');
+            searchInput.focus();
+            filterAndRender();
           });
         }
 
-        // Category Filter Buttons
-        filterBtns.forEach(btn => {
+        filterBtns.forEach((btn) => {
           btn.addEventListener('click', () => {
             currentFilter = btn.getAttribute('data-filter') || 'all';
-            filterBtns.forEach(b => {
+            filterBtns.forEach((b) => {
               const active = b === btn;
               b.setAttribute('aria-selected', active ? 'true' : 'false');
-              if (active) {
-                b.className = 'px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-all duration-200 cursor-pointer bg-pink-950/80 text-pink-300 border border-pink-800/60 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400';
-              } else {
-                b.className = 'px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-all duration-200 cursor-pointer bg-[#0e0a14] text-slate-400 hover:text-white hover:bg-[#191124] border border-pink-900/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400';
-              }
+              b.className = active
+                ? 'px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-colors cursor-pointer bg-teal-950/80 text-teal-300 border border-teal-700/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400'
+                : 'px-3.5 py-1.5 rounded-lg text-xs font-title font-medium transition-colors cursor-pointer bg-[#0c1520] text-slate-400 hover:text-white border border-teal-900/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400';
             });
             filterAndRender();
           });
         });
 
-        // Modal Controls
-        if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeModal);
-        if (modal) {
-          modal.addEventListener('click', (e) => {
-            if (e.target === modal) closeModal();
-          });
-        }
-
-        if (modalPrevBtn) {
-          modalPrevBtn.addEventListener('click', () => {
-            if (activeEffectIndex > 0) openModalForEffect(activeEffectIndex - 1);
-            else openModalForEffect(filteredEffects.length - 1);
-          });
-        }
-
-        if (modalNextBtn) {
-          modalNextBtn.addEventListener('click', () => {
-            if (activeEffectIndex < filteredEffects.length - 1) openModalForEffect(activeEffectIndex + 1);
-            else openModalForEffect(0);
-          });
-        }
-
-        // Viewport Actions
-        if (wireframeBtn) {
-          wireframeBtn.addEventListener('click', () => {
-            if (viewerInstance) {
-              const isWf = viewerInstance.toggleWireframe();
-              wireframeBtn.classList.toggle('text-pink-300', isWf);
-              wireframeBtn.classList.toggle('bg-[#2c1942]', isWf);
-            }
-          });
-        }
-
-        if (resetBtn) {
-          resetBtn.addEventListener('click', () => {
-            if (viewerInstance) viewerInstance.resetView();
-          });
-        }
-
-        if (autorotateBtn) {
-          autorotateBtn.addEventListener('click', () => {
-            if (viewerInstance) {
-              const isRot = viewerInstance.toggleAutoRotate();
-              autorotateBtn.classList.toggle('text-pink-300', isRot);
-              autorotateBtn.classList.toggle('bg-[#2c1942]', isRot);
-            }
-          });
-        }
-
-        // Keyboard Shortcuts
-        window.addEventListener('keydown', (e) => {
-          if (!modal || modal.classList.contains('pointer-events-none')) {
-            if (e.key === '/' && document.activeElement !== searchInput) {
-              e.preventDefault();
-              searchInput?.focus();
-            }
-            return;
+        async function init() {
+          try {
+            const res = await fetch('/images.json?t=' + Date.now(), { cache: 'no-cache' });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const data = await res.json();
+            allEffects = Array.isArray(data.effects) ? data.effects : [];
+          } catch (err) {
+            console.warn('[effects] Could not load effects:', err);
+            allEffects = [];
           }
-
-          if (e.key === 'Escape') {
-            closeModal();
-          } else if (e.key === 'ArrowLeft') {
-            if (modalPrevBtn) modalPrevBtn.click();
-          } else if (e.key === 'ArrowRight') {
-            if (modalNextBtn) modalNextBtn.click();
-          } else if (e.key.toLowerCase() === 'w') {
-            if (wireframeBtn) wireframeBtn.click();
-          } else if (e.key.toLowerCase() === 'r') {
-            if (resetBtn) resetBtn.click();
-          }
-        });
-
-        // Window resize
-        window.addEventListener('resize', () => {
-          if (viewerInstance) viewerInstance.resize();
-        });
-
-        // Initialize Effects
-        fetchEffects().then(data => {
-          allEffects = data;
           filterAndRender();
-        });
+        }
 
-        // Re-render when language changes (shared/i18n.js dispatches 'languagechange')
-        window.addEventListener('languagechange', () => {
-          filterAndRender();
-          if (modal && !modal.classList.contains('pointer-events-none')) {
-            openModalForEffect(activeEffectIndex);
-          }
-        });
+        window.addEventListener('languagechange', renderEffects);
+        init();
       })();
     </script>
   </body>
