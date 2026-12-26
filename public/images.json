@@ -84,6 +84,15 @@
       },
       "width": 800,
       "height": 500
+    },
+    "card-6": {
+      "url": "https://iili.io/KqXcjUtJ.png",
+      "alt": {
+        "en": "MicroPrint QR Studio thumbnail",
+        "pt": "Miniatura do MicroPrint QR Studio"
+      },
+      "width": 800,
+      "height": 500
     }
   },
   "ux-ui": {
@@ -106,6 +115,204 @@
       "height": 500
     }
   },
+  "ux-ui-gallery": [
+    {
+      "url": "https://iili.io/7NEidpcg.jpg",
+      "thumb": "https://iili.io/7NEidpcg.jpg",
+      "alt": {
+        "en": "UX/UI design showcase — Item 1",
+        "pt": "Projeto de design UX/UI — Item 1"
+      },
+      "width": 7000,
+      "height": 3938
+    },
+    {
+      "url": "https://iili.io/kYDa6pqv.jpg",
+      "thumb": "https://iili.io/kYDa6pqv.jpg",
+      "alt": {
+        "en": "UX/UI design showcase — Item 2",
+        "pt": "Projeto de design UX/UI — Item 2"
+      },
+      "width": 7000,
+      "height": 4872
+    },
+    {
+      "url": "https://iili.io/oiJHXSnA.jpg",
+      "thumb": "https://iili.io/oiJHXSnA.jpg",
+      "alt": {
+        "en": "UX/UI design showcase — Item 3",
+        "pt": "Projeto de design UX/UI — Item 3"
+      },
+      "width": 7000,
+      "height": 3938
+    },
+    {
+      "url": "https://iili.io/HHzYxnVs.gif",
+      "thumb": "https://iili.io/HHzYxnVs.gif",
+      "alt": {
+        "en": "UX/UI design animated preview — Item 4",
+        "pt": "Pré-visualização animada de design UX/UI — Item 4"
+      },
+      "width": 800,
+      "height": 450
+    },
+    {
+      "url": "https://iili.io/j9mhbE8g.jpg",
+      "thumb": "https://iili.io/j9mhbE8g.jpg",
+      "alt": {
+        "en": "UX/UI design showcase — Item 5",
+        "pt": "Projeto de design UX/UI — Item 5"
+      },
+      "width": 1920,
+      "height": 1600
+    }
+  ],
+  "product-design-projects": [
+    {
+      "id": "project-01",
+      "index": "01",
+      "url": "/assets/product-design/project-01.jpg",
+      "thumb": "/assets/product-design/project-01.jpg",
+      "title": {
+        "en": "Project 01 — Desk Lamp",
+        "pt": "Projeto 01 — Candeeiro de Secretária"
+      },
+      "category": {
+        "en": "Lighting",
+        "pt": "Iluminação"
+      },
+      "description": {
+        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
+        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+      },
+      "alt": {
+        "en": "Minimalist anodized aluminum desk lamp product design placeholder",
+        "pt": "Imagem de espaço reservado de candeeiro de secretária minimalista em alumínio anodizado"
+      },
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "id": "project-02",
+      "index": "02",
+      "url": "/assets/product-design/project-02.jpg",
+      "thumb": "/assets/product-design/project-02.jpg",
+      "title": {
+        "en": "Project 02 — Ceramic Carafe",
+        "pt": "Projeto 02 — Garrafa de Cerâmica"
+      },
+      "category": {
+        "en": "Tabletop",
+        "pt": "Mesa"
+      },
+      "description": {
+        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
+        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+      },
+      "alt": {
+        "en": "Matte charcoal ceramic pour-over carafe and tumbler product design placeholder",
+        "pt": "Imagem de espaço reservado de garrafa e copo em cerâmica cinza-escura mate"
+      },
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "id": "project-03",
+      "index": "03",
+      "url": "/assets/product-design/project-03.jpg",
+      "thumb": "/assets/product-design/project-03.jpg",
+      "title": {
+        "en": "Project 03 — Audio Dial",
+        "pt": "Projeto 03 — Controlador de Áudio"
+      },
+      "category": {
+        "en": "Hardware",
+        "pt": "Hardware"
+      },
+      "description": {
+        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
+        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+      },
+      "alt": {
+        "en": "Brushed aluminum and matte black rotary audio dial product design placeholder",
+        "pt": "Imagem de espaço reservado de controlador rotativo de áudio em alumínio escovado e preto mate"
+      },
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "id": "project-04",
+      "index": "04",
+      "url": "/assets/product-design/project-04.jpg",
+      "thumb": "/assets/product-design/project-04.jpg",
+      "title": {
+        "en": "Project 04 — Glass Vessel & Box",
+        "pt": "Projeto 04 — Frasco e Embalagem"
+      },
+      "category": {
+        "en": "Packaging",
+        "pt": "Embalagem"
+      },
+      "description": {
+        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
+        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+      },
+      "alt": {
+        "en": "Uncoated slate paper box and frosted amber glass vessel packaging placeholder",
+        "pt": "Imagem de espaço reservado de caixa em papel não revestido e frasco de vidro âmbar fosco"
+      },
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "id": "project-05",
+      "index": "05",
+      "url": "/assets/product-design/project-05.jpg",
+      "thumb": "/assets/product-design/project-05.jpg",
+      "title": {
+        "en": "Project 05 — Pocket Notebook & Pen",
+        "pt": "Projeto 05 — Caderno e Caneta"
+      },
+      "category": {
+        "en": "Everyday Objects",
+        "pt": "Objetos do Quotidiano"
+      },
+      "description": {
+        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
+        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+      },
+      "alt": {
+        "en": "Dark linen pocket notebook and machined brass pen product design placeholder",
+        "pt": "Imagem de espaço reservado de caderno em linho escuro e caneta em latão"
+      },
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "id": "project-06",
+      "index": "06",
+      "url": "/assets/product-design/project-06.jpg",
+      "thumb": "/assets/product-design/project-06.jpg",
+      "title": {
+        "en": "Project 06 — Portable Lantern",
+        "pt": "Projeto 06 — Lanterna Portátil"
+      },
+      "category": {
+        "en": "Lighting",
+        "pt": "Iluminação"
+      },
+      "description": {
+        "en": "Placeholder slot for a future product design study. Replace this image and copy with your final project photography, concept notes, and specifications.",
+        "pt": "Espaço reservado para um futuro estudo de design de produto. Substitua esta imagem e descrição pelas fotografias, notas de conceito e especificações finais."
+      },
+      "alt": {
+        "en": "Frosted glass and matte graphite portable lantern product design placeholder",
+        "pt": "Imagem de espaço reservado de lanterna portátil em vidro fosco e grafite mate"
+      },
+      "width": 1200,
+      "height": 900
+    }
+  ],
   "youtube": {
     "channel-1": {
       "url": "https://iili.io/nVDa3XI.jpg",
@@ -117,7 +324,7 @@
       "height": 400
     },
     "channel-2": {
-      "url": "https://iili.io/naGx4yb.jpg",
+      "url": "https://iili.io/FUSqfFaC.png",
       "alt": {
         "en": "Secaski Games channel thumbnail",
         "pt": "Miniatura do canal Secaski Games"
@@ -2071,6 +2278,127 @@
       "category": "digital",
       "width": 1900,
       "height": 1267
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_dbd2363e824c6496c8b3a9ba229c089e.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_dbd2363e824c6496c8b3a9ba229c089e.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #166)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #166)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_73bdb1bb64a251a1ab0283cfef70155f.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_73bdb1bb64a251a1ab0283cfef70155f.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #167)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #167)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_f91fadd87c92fe324d481a0af766a0ff.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_f91fadd87c92fe324d481a0af766a0ff.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #168)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #168)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_49a7498afd065980ad945049e02e762a.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_49a7498afd065980ad945049e02e762a.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #169)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #169)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_96264804cd5ffd897d81bb29504db5bc.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_96264804cd5ffd897d81bb29504db5bc.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #170)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #170)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_dfc4098c1bd19dba129f6e2da541675e.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_dfc4098c1bd19dba129f6e2da541675e.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #171)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #171)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_8d331919a0c9babe9b52af786d819110.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_8d331919a0c9babe9b52af786d819110.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #172)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #172)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_8881ca0568c103ed50d89fd5e68a9cc8.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_8881ca0568c103ed50d89fd5e68a9cc8.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #173)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #173)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_8766afd9a7625b0323bc5e51fcdefbef.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_8766afd9a7625b0323bc5e51fcdefbef.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #174)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #174)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_beb761d4d8b053e8699bdb8b8a890672.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_beb761d4d8b053e8699bdb8b8a890672.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #175)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #175)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
+    },
+    {
+      "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_6b9bdf2597e104e14a7ebddd260327ca.jpg",
+      "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_6b9bdf2597e104e14a7ebddd260327ca.jpg",
+      "alt": {
+        "en": "Digital photograph — Sofia Monteiro archive (Archive #176)",
+        "pt": "Fotografia digital — Arquivo Sofia Monteiro (Arquivo #176)"
+      },
+      "category": "digital",
+      "width": 1900,
+      "height": 1425
     }
   ],
   "models": [

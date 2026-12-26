@@ -20,10 +20,15 @@ class LightboxViewer {
     this.panX = 0;
     this.panY = 0;
     this.isDragging = false;
+    this.hasDragged = false;
+    this.suppressNextClick = false;
+    this.suppressClickTimer = null;
+    this.pointerDownTarget = null;
     this.dragStartX = 0;
     this.dragStartY = 0;
     this.initialPanX = 0;
     this.initialPanY = 0;
+    this.activePointerId = null;
     this.lastTriggerElement = null;
 
     this.dom = null;
@@ -213,7 +218,7 @@ class LightboxViewer {
 
       <!-- Bottom Hint Bar -->
       <div id="lightbox-footer" class="relative z-20 px-4 py-3 bg-gradient-to-t from-[#060b11]/90 to-transparent text-center text-[11px] sm:text-xs font-mono text-slate-400">
-        <span class="hidden sm:inline">Use Arrow keys &larr; &rarr; to navigate · Esc to close · Drag to pan when zoomed</span>
+        <span class="hidden sm:inline">Use Arrow keys &larr; &rarr; to navigate · Scroll to zoom · Drag to pan when zoomed · Esc to close</span>
         <span class="sm:hidden">Swipe or tap arrows to navigate · Tap outside to close</span>
       </div>
     `;
@@ -276,51 +281,120 @@ class LightboxViewer {
 
     // Backdrop click outside photo closes viewer
     stage.addEventListener('click', (e) => {
-      if (e.target === stage || e.target.id === 'lightbox-img-wrapper') {
-        this.close();
+      if (this.suppressNextClick) {
+        this.suppressNextClick = false;
+        if (this.suppressClickTimer) {
+          clearTimeout(this.suppressClickTimer);
+          this.suppressClickTimer = null;
+        }
+        return;
       }
+      const isBackdropTarget = e.target === stage || e.target.id === 'lightbox-img-wrapper';
+      if (!isBackdropTarget) return;
+      if (
+        this.pointerDownTarget &&
+        this.pointerDownTarget !== stage &&
+        this.pointerDownTarget.id !== 'lightbox-img-wrapper'
+      ) {
+        this.pointerDownTarget = null;
+        return;
+      }
+      this.pointerDownTarget = null;
+      this.close();
     });
 
-    // Double-click on photo toggles zoom
+    // Double-click on photo toggles zoom toward cursor
     image.addEventListener('dblclick', (e) => {
       e.stopPropagation();
       if (this.zoom > 1) {
         this.resetZoom();
       } else {
-        this.zoomTo(2);
+        this.zoomTo(2, e.clientX, e.clientY, true);
       }
     });
 
+    // Mouse wheel scroll to zoom in/out centered around the cursor
+    stage.addEventListener(
+      'wheel',
+      (e) => {
+        if (!this.isOpen) return;
+        e.preventDefault();
+        if (e.deltaY === 0) return;
+
+        // Scale step gently for smooth mouse wheel & trackpad zooming
+        const rawDelta = e.deltaMode === 1 ? e.deltaY * 32 : e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY;
+        const clamped = Math.max(-120, Math.min(120, rawDelta));
+        const factor = Math.pow(0.9965, clamped);
+        const targetZoom = Math.min(this.maxZoom, Math.max(this.minZoom, Number((this.zoom * factor).toFixed(3))));
+        const finalZoom = targetZoom <= 1.02 ? 1 : targetZoom;
+
+        if (finalZoom !== this.zoom) {
+          this.zoomTo(finalZoom, e.clientX, e.clientY, false);
+        }
+      },
+      { passive: false }
+    );
+
     // Drag to pan when zoomed
     const onPointerDown = (e) => {
+      this.pointerDownTarget = e.target;
+      if (e.target.closest('button')) return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
       if (this.zoom <= 1) return;
+
       e.preventDefault();
       this.isDragging = true;
+      this.hasDragged = false;
+      this.activePointerId = e.pointerId;
       this.dragStartX = e.clientX;
       this.dragStartY = e.clientY;
       this.initialPanX = this.panX;
       this.initialPanY = this.panY;
-      image.classList.remove('transition-transform', 'duration-150');
-      image.style.cursor = 'grabbing';
-      stage.setPointerCapture?.(e.pointerId);
     };
 
     const onPointerMove = (e) => {
-      if (!this.isDragging || this.zoom <= 1) return;
+      if (!this.isDragging || this.zoom <= 1 || e.pointerId !== this.activePointerId) return;
       e.preventDefault();
       const dx = e.clientX - this.dragStartX;
       const dy = e.clientY - this.dragStartY;
-      this.panX = this.initialPanX + dx;
-      this.panY = this.initialPanY + dy;
-      this.applyTransform();
+
+      if (!this.hasDragged && Math.hypot(dx, dy) > 4) {
+        this.hasDragged = true;
+        image.classList.remove('transition-transform', 'duration-150');
+        image.style.cursor = 'grabbing';
+        try {
+          stage.setPointerCapture?.(e.pointerId);
+        } catch (_) {}
+      }
+
+      if (this.hasDragged) {
+        this.panX = this.initialPanX + dx;
+        this.panY = this.initialPanY + dy;
+        this.applyTransform();
+      }
     };
 
     const onPointerUp = (e) => {
-      if (!this.isDragging) return;
+      if (!this.isDragging || e.pointerId !== this.activePointerId) return;
+      const wasDrag = this.hasDragged;
       this.isDragging = false;
+      this.hasDragged = false;
+      this.activePointerId = null;
+
+      if (wasDrag) {
+        this.suppressNextClick = true;
+        if (this.suppressClickTimer) clearTimeout(this.suppressClickTimer);
+        this.suppressClickTimer = setTimeout(() => {
+          this.suppressNextClick = false;
+          this.suppressClickTimer = null;
+        }, 120);
+        try {
+          stage.releasePointerCapture?.(e.pointerId);
+        } catch (_) {}
+      }
+
       image.classList.add('transition-transform', 'duration-150');
       image.style.cursor = this.zoom > 1 ? 'grab' : 'default';
-      stage.releasePointerCapture?.(e.pointerId);
     };
 
     stage.addEventListener('pointerdown', onPointerDown);
@@ -453,7 +527,10 @@ class LightboxViewer {
   applyTransform() {
     if (!this.dom || !this.dom.image) return;
     this.dom.image.style.transform = `translate(${this.panX}px, ${this.panY}px) scale(${this.zoom})`;
-    this.dom.image.style.cursor = this.zoom > 1 ? (this.isDragging ? 'grabbing' : 'grab') : 'default';
+    this.dom.image.style.cursor = this.zoom > 1 ? (this.isDragging && this.hasDragged ? 'grabbing' : 'grab') : 'default';
+    if (this.dom.stage) {
+      this.dom.stage.style.cursor = this.zoom > 1 ? (this.isDragging && this.hasDragged ? 'grabbing' : 'grab') : 'zoom-out';
+    }
   }
 
   resetZoom() {
@@ -467,19 +544,44 @@ class LightboxViewer {
   }
 
   zoomIn() {
-    this.zoomTo(Math.min(this.maxZoom, Number((this.zoom + this.zoomStep).toFixed(2))));
+    this.zoomTo(Math.min(this.maxZoom, Number((this.zoom + this.zoomStep).toFixed(2))), null, null, true);
   }
 
   zoomOut() {
-    this.zoomTo(Math.max(this.minZoom, Number((this.zoom - this.zoomStep).toFixed(2))));
+    this.zoomTo(Math.max(this.minZoom, Number((this.zoom - this.zoomStep).toFixed(2))), null, null, true);
   }
 
-  zoomTo(newZoom) {
-    this.zoom = newZoom;
+  zoomTo(newZoom, focusX = null, focusY = null, smooth = true) {
+    const oldZoom = this.zoom;
+    const clampedZoom = Math.min(this.maxZoom, Math.max(this.minZoom, newZoom));
+    this.zoom = clampedZoom;
+
     if (this.zoom <= 1) {
       this.panX = 0;
       this.panY = 0;
+    } else if (focusX !== null && focusY !== null && this.dom && this.dom.imgWrapper && oldZoom !== clampedZoom) {
+      const rect = this.dom.imgWrapper.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const offsetX = focusX - cx;
+      const offsetY = focusY - cy;
+      const ratio = clampedZoom / oldZoom;
+      this.panX = offsetX - (offsetX - this.panX) * ratio;
+      this.panY = offsetY - (offsetY - this.panY) * ratio;
+    } else if (oldZoom > 0 && oldZoom !== clampedZoom) {
+      const ratio = clampedZoom / oldZoom;
+      this.panX *= ratio;
+      this.panY *= ratio;
     }
+
+    if (this.dom && this.dom.image) {
+      if (smooth) {
+        this.dom.image.classList.add('transition-transform', 'duration-150');
+      } else {
+        this.dom.image.classList.remove('transition-transform', 'duration-150');
+      }
+    }
+
     this.applyTransform();
   }
 
