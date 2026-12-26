@@ -3628,5 +3628,401 @@
       },
       "year": "2026"
     }
+  ],
+  "ux-ui-projects": [
+    {
+      "id": "featured-ux-ui",
+      "index": "01",
+      "isPlaceholder": false,
+      "url": "https://iili.io/7NEidpcg.jpg",
+      "thumb": "https://iili.io/7NEidpcg.jpg",
+      "gallery": [
+        {
+          "url": "https://iili.io/7NEidpcg.jpg",
+          "thumb": "https://iili.io/7NEidpcg.jpg",
+          "alt": {
+            "en": "UX/UI design showcase — Item 1",
+            "pt": "Projeto de design UX/UI — Item 1"
+          },
+          "width": 7000,
+          "height": 3938
+        },
+        {
+          "url": "https://iili.io/kYDa6pqv.jpg",
+          "thumb": "https://iili.io/kYDa6pqv.jpg",
+          "alt": {
+            "en": "UX/UI design showcase — Item 2",
+            "pt": "Projeto de design UX/UI — Item 2"
+          },
+          "width": 7000,
+          "height": 4872
+        },
+        {
+          "url": "https://iili.io/oiJHXSnA.jpg",
+          "thumb": "https://iili.io/oiJHXSnA.jpg",
+          "alt": {
+            "en": "UX/UI design showcase — Item 3",
+            "pt": "Projeto de design UX/UI — Item 3"
+          },
+          "width": 7000,
+          "height": 3938
+        },
+        {
+          "url": "https://iili.io/HHzYxnVs.gif",
+          "thumb": "https://iili.io/HHzYxnVs.gif",
+          "alt": {
+            "en": "UX/UI design animated preview — Item 4",
+            "pt": "Pré-visualização animada de design UX/UI — Item 4"
+          },
+          "width": 800,
+          "height": 450
+        },
+        {
+          "url": "https://iili.io/j9mhbE8g.jpg",
+          "thumb": "https://iili.io/j9mhbE8g.jpg",
+          "alt": {
+            "en": "UX/UI design showcase — Item 5",
+            "pt": "Projeto de design UX/UI — Item 5"
+          },
+          "width": 1920,
+          "height": 1600
+        }
+      ],
+      "alt": {
+        "en": "UX/UI design showcase — Item 1",
+        "pt": "Projeto de design UX/UI — Item 1"
+      },
+      "title": {
+        "en": "Featured UX/UI Project",
+        "pt": "Projeto UX/UI em Destaque"
+      },
+      "category": {
+        "en": "Interface Design",
+        "pt": "Design de Interface"
+      },
+      "year": "2026",
+      "role": {
+        "en": "UX/UI Design",
+        "pt": "Design UX/UI"
+      },
+      "tools": "Figma · Prototyping",
+      "platform": {
+        "en": "Web & Interactive",
+        "pt": "Web e Interativo"
+      },
+      "deliverables": {
+        "en": "UI screens, layout compositions, animated prototype",
+        "pt": "Ecrãs de interface, composições de layout, protótipo animado"
+      },
+      "description": {
+        "en": "Complete interface showcase featuring all screens, layout compositions, and the animated interaction preview.",
+        "pt": "Apresentação completa de interface com todos os ecrãs, composições de layout e a pré-visualização animada de interação."
+      },
+      "overview": {
+        "en": "This project brings together all five finished UX/UI visuals from the archive — high-resolution interface screens alongside the animated preview — organized into a single dedicated case-study page.",
+        "pt": "Este projeto reúne os cinco visuais finalizados de UX/UI do arquivo — ecrãs de interface em alta resolução e a pré-visualização animada — organizados numa única página dedicada."
+      },
+      "goals": {
+        "en": [
+          "Present every screen and interaction preview together inside one focused project view.",
+          "Preserve each image in its original aspect ratio with full-screen zoom and pan inspection.",
+          "Allow the project title and written case-study notes to be updated cleanly anytime."
+        ],
+        "pt": [
+          "Apresentar todos os ecrãs e a pré-visualização de interação numa única página de projeto.",
+          "Preservar cada imagem na proporção original com inspeção em ecrã inteiro, zoom e deslocamento.",
+          "Permitir atualizar o título e as notas de estudo de caso de forma simples a qualquer momento."
+        ]
+      },
+      "process": {
+        "en": "All five project images and the animated preview are displayed in full below. Click any item to open it in the zoom and pan image viewer.",
+        "pt": "Todas as cinco imagens e a pré-visualização animada são apresentadas na íntegra abaixo. Clique em qualquer item para abrir no visualizador com zoom e deslocamento."
+      }
+    },
+    {
+      "id": "project-02",
+      "index": "02",
+      "isPlaceholder": true,
+      "url": "/assets/ux-ui/placeholder-01.jpg",
+      "thumb": "/assets/ux-ui/placeholder-01.jpg",
+      "alt": {
+        "en": "Minimalist laptop displaying wireframe grid placeholder",
+        "pt": "Portátil minimalista com grelha de wireframe em espaço reservado"
+      },
+      "title": {
+        "en": "Wireframe System Study",
+        "pt": "Estudo de Sistema Wireframe"
+      },
+      "category": {
+        "en": "Design System",
+        "pt": "Sistema de Design"
+      },
+      "year": "2026",
+      "role": {
+        "en": "UX Architecture",
+        "pt": "Arquitetura de UX"
+      },
+      "tools": "Figma · Tokens",
+      "platform": {
+        "en": "Web Application",
+        "pt": "Aplicação Web"
+      },
+      "deliverables": {
+        "en": "Component grid, spacing tokens, wireframe templates",
+        "pt": "Grelha de componentes, tokens de espaçamento, modelos wireframe"
+      },
+      "description": {
+        "en": "Placeholder project reserved for a structured wireframe architecture and modular layout system.",
+        "pt": "Projeto de espaço reservado destinado a uma arquitetura de wireframes e sistema de layout modular."
+      },
+      "overview": {
+        "en": "Placeholder content — replace this overview with your real UX problem statement, design system structure, and component decisions.",
+        "pt": "Conteúdo de espaço reservado — substitua esta visão geral pelo problema de UX, estrutura do sistema de design e decisões reais."
+      },
+      "goals": {
+        "en": [
+          "Define consistent layout grids and reusable page templates across viewports.",
+          "Establish calm spacing tokens and accessible contrast defaults.",
+          "Document core navigation patterns for rapid prototyping."
+        ],
+        "pt": [
+          "Definir grelhas consistentes e modelos de página reutilizáveis em vários ecrãs.",
+          "Estabelecer tokens de espaçamento equilibrados e contraste acessível.",
+          "Documentar padrões base de navegação para prototipagem rápida."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes ready to be replaced with wireframes, component specs, and usability findings.",
+        "pt": "Notas de espaço reservado prontas a substituir por wireframes, especificações e testes de usabilidade."
+      }
+    },
+    {
+      "id": "project-03",
+      "index": "03",
+      "isPlaceholder": true,
+      "url": "/assets/ux-ui/placeholder-02.jpg",
+      "thumb": "/assets/ux-ui/placeholder-02.jpg",
+      "alt": {
+        "en": "Two dark smartphones showing abstract mobile UI cards placeholder",
+        "pt": "Dois smartphones escuros com cartões de interface móvel em espaço reservado"
+      },
+      "title": {
+        "en": "Mobile App Concept",
+        "pt": "Conceito de App Móvel"
+      },
+      "category": {
+        "en": "Mobile UI",
+        "pt": "UI Móvel"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Product & UI Design",
+        "pt": "Design de Produto e UI"
+      },
+      "tools": "Figma · Prototyping",
+      "platform": {
+        "en": "iOS & Android",
+        "pt": "iOS e Android"
+      },
+      "deliverables": {
+        "en": "User flows, mobile screens, interactive prototype",
+        "pt": "Fluxos de utilizador, ecrãs móveis, protótipo interativo"
+      },
+      "description": {
+        "en": "Placeholder project reserved for a handheld mobile interface exploration and interaction flow.",
+        "pt": "Projeto de espaço reservado destinado a uma exploração de interface móvel e fluxos de interação."
+      },
+      "overview": {
+        "en": "Placeholder content — outline the mobile product brief, primary user journeys, and visual direction once ready.",
+        "pt": "Conteúdo de espaço reservado — descreva o objetivo da aplicação, jornadas principais e direção visual quando estiver pronto."
+      },
+      "goals": {
+        "en": [
+          "Keep one-handed navigation effortless across core screens.",
+          "Reduce visual clutter so key actions stay clear on smaller displays.",
+          "Refine touch targets and motion feedback for smooth daily use."
+        ],
+        "pt": [
+          "Tornar a navegação com uma só mão intuitiva nos ecrãs principais.",
+          "Reduzir o ruído visual para manter as ações principais claras em ecrãs menores.",
+          "Refinar áreas de toque e transições para uma utilização diária fluida."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes ready to be swapped with final mobile mockups, user tests, and iteration highlights.",
+        "pt": "Notas de espaço reservado prontas a substituir por mockups finais, testes e iterações."
+      }
+    },
+    {
+      "id": "project-04",
+      "index": "04",
+      "isPlaceholder": true,
+      "url": "/assets/ux-ui/placeholder-03.jpg",
+      "thumb": "/assets/ux-ui/placeholder-03.jpg",
+      "alt": {
+        "en": "Tablet and stylus showing editorial layout placeholder",
+        "pt": "Tablet e caneta com layout editorial em espaço reservado"
+      },
+      "title": {
+        "en": "Editorial Reading Interface",
+        "pt": "Interface de Leitura Editorial"
+      },
+      "category": {
+        "en": "Editorial UX",
+        "pt": "UX Editorial"
+      },
+      "year": "2026",
+      "role": {
+        "en": "UX/UI Design",
+        "pt": "Design UX/UI"
+      },
+      "tools": "Figma · Typography",
+      "platform": {
+        "en": "Tablet & Web",
+        "pt": "Tablet e Web"
+      },
+      "deliverables": {
+        "en": "Reading canvas, typographic scale, annotation UI",
+        "pt": "Área de leitura, escala tipográfica, interface de anotações"
+      },
+      "description": {
+        "en": "Placeholder project reserved for a longform reading experience centered on calm typography.",
+        "pt": "Projeto de espaço reservado destinado a uma experiência de leitura longa focada em tipografia calma."
+      },
+      "overview": {
+        "en": "Placeholder content — describe the reading environment, typographic hierarchy, and distraction-free controls when your final assets are ready.",
+        "pt": "Conteúdo de espaço reservado — descreva o ambiente de leitura, hierarquia tipográfica e controlos sem distrações quando os ficheiros finais estiverem prontos."
+      },
+      "goals": {
+        "en": [
+          "Support comfortable long-session reading across bright and dark environments.",
+          "Pair legible serif body text with restrained navigation chrome.",
+          "Design subtle margin controls that never compete with the article."
+        ],
+        "pt": [
+          "Apoiar leituras prolongadas confortáveis em ambientes claros e escuros.",
+          "Combinar tipografia serifada legível com uma navegação discreta.",
+          "Conceber controlos subtis de margem que não compitam com o texto."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes ready to be updated with final typography studies and reader feedback.",
+        "pt": "Notas de espaço reservado prontas a atualizar com estudos tipográficos e feedback de leitores."
+      }
+    },
+    {
+      "id": "project-05",
+      "index": "05",
+      "isPlaceholder": true,
+      "url": "/assets/ux-ui/placeholder-04.jpg",
+      "thumb": "/assets/ux-ui/placeholder-04.jpg",
+      "alt": {
+        "en": "Tactile UI cards and frosted acrylic shapes placeholder",
+        "pt": "Cartões táteis de UI e formas acrílicas foscas em espaço reservado"
+      },
+      "title": {
+        "en": "Component Library Study",
+        "pt": "Estudo de Biblioteca de Componentes"
+      },
+      "category": {
+        "en": "UI Kit",
+        "pt": "Kit de UI"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Design Systems",
+        "pt": "Sistemas de Design"
+      },
+      "tools": "Figma · CSS Variables",
+      "platform": {
+        "en": "Cross-Platform",
+        "pt": "Multiplataforma"
+      },
+      "deliverables": {
+        "en": "Icon set, cards, form elements, state documentation",
+        "pt": "Conjunto de ícones, cartões, formulários, documentação de estados"
+      },
+      "description": {
+        "en": "Placeholder project reserved for a reusable UI component kit and interaction state library.",
+        "pt": "Projeto de espaço reservado destinado a um kit reutilizável de componentes e estados de interação."
+      },
+      "overview": {
+        "en": "Placeholder content — add details about component variants, interaction states, and developer handoff standards once available.",
+        "pt": "Conteúdo de espaço reservado — adicione detalhes sobre variantes, estados e normas de entrega quando disponível."
+      },
+      "goals": {
+        "en": [
+          "Standardize cards, buttons, icons, and input states under one coherent visual language.",
+          "Verify focus, hover, disabled, and error states for keyboard accessibility.",
+          "Keep naming and token hierarchy straightforward for engineering handoff."
+        ],
+        "pt": [
+          "Uniformizar cartões, botões, ícones e campos sob uma linguagem visual coerente.",
+          "Validar estados de foco, hover, desativado e erro para acessibilidade por teclado.",
+          "Manter nomenclatura e hierarquia de tokens simples para implementação."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes ready to be replaced with your component audit and documentation previews.",
+        "pt": "Notas de espaço reservado prontas a substituir pela auditoria de componentes e documentação."
+      }
+    },
+    {
+      "id": "project-06",
+      "index": "06",
+      "isPlaceholder": true,
+      "url": "/assets/ux-ui/placeholder-05.jpg",
+      "thumb": "/assets/ux-ui/placeholder-05.jpg",
+      "alt": {
+        "en": "Curved monitor displaying modular desktop UI blocks placeholder",
+        "pt": "Monitor curvo com blocos modulares de UI desktop em espaço reservado"
+      },
+      "title": {
+        "en": "Desktop Workspace Concept",
+        "pt": "Conceito de Espaço Desktop"
+      },
+      "category": {
+        "en": "Web App UI",
+        "pt": "UI de Aplicação Web"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Lead UX/UI Designer",
+        "pt": "Designer UX/UI Principal"
+      },
+      "tools": "Figma · Prototyping",
+      "platform": {
+        "en": "Desktop & Widescreen",
+        "pt": "Desktop e Ecrã Panorâmico"
+      },
+      "deliverables": {
+        "en": "Workspace shell, modular panels, dark mode system",
+        "pt": "Estrutura principal, painéis modulares, modo escuro"
+      },
+      "description": {
+        "en": "Placeholder project reserved for a calm widescreen productivity workspace and panel system.",
+        "pt": "Projeto de espaço reservado destinado a um ambiente panorâmico de produtividade e painéis modulares."
+      },
+      "overview": {
+        "en": "Placeholder content — replace with screenshots, workflow explanations, and final outcomes for your desktop interface project.",
+        "pt": "Conteúdo de espaço reservado — substitua pelas capturas finais, fluxos de trabalho e resultados do projeto desktop."
+      },
+      "goals": {
+        "en": [
+          "Organize complex workspace controls into calm, predictable panels.",
+          "Balance information density with generous spacing on large monitors.",
+          "Design a restrained dark theme suited for extended focus sessions."
+        ],
+        "pt": [
+          "Organizar controlos complexos em painéis calmos e previsíveis.",
+          "Equilibrar densidade de informação com espaçamento generoso em monitores amplos.",
+          "Criar um tema escuro sóbrio adequado a longas sessões de foco."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes ready to be adapted with final widescreen captures and design rationale.",
+        "pt": "Notas de espaço reservado prontas a adaptar com capturas finais e justificação de design."
+      }
+    }
   ]
 }

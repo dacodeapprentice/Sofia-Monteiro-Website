@@ -69,6 +69,7 @@ export default defineConfig(() => {
           websitedetail: path.resolve(rootDir, 'website-detail.html'),
           contact: path.resolve(rootDir, 'contact.html'),
           uxui: path.resolve(rootDir, 'ux-ui.html'),
+          uxuidetail: path.resolve(rootDir, 'ux-ui-detail.html'),
           youtube: path.resolve(rootDir, 'youtube.html'),
           instagram: path.resolve(rootDir, 'instagram.html'),
           socialmedia: path.resolve(rootDir, 'social-media.html'),

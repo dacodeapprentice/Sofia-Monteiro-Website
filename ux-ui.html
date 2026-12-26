@@ -4,23 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title data-i18n="uxui.meta_title">UX/UI Design — Sofia</title>
-    <meta name="description" data-i18n-meta="uxui.meta_desc" content="Product interfaces, design systems, and thoughtful UX case studies created by Sofia." />
+    <meta name="description" data-i18n-meta="uxui.meta_desc" content="UX/UI design projects and placeholders created by Sofia." />
     <link rel="canonical" href="ux-ui.html" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     <!-- Open Graph & Social Card Previews -->
     <meta property="og:title" data-i18n-meta="uxui.og_title" content="UX/UI Design — Sofia" />
-    <meta property="og:description" data-i18n-meta="uxui.og_desc" content="Product interfaces, design systems, and thoughtful UX case studies created by Sofia." />
+    <meta property="og:description" data-i18n-meta="uxui.og_desc" content="UX/UI design projects and placeholders created by Sofia." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="ux-ui.html" />
-    <meta property="og:image" content="https://iili.io/naGx4yb.jpg" />
+    <meta property="og:image" content="https://iili.io/7NEidpcg.jpg" />
     <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:height" content="900" />
     <meta property="og:image:alt" content="UX/UI Design — Sofia" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="UX/UI Design — Sofia" />
-    <meta name="twitter:description" content="Product interfaces, design systems, and thoughtful UX case studies created by Sofia." />
-    <meta name="twitter:image" content="https://iili.io/naGx4yb.jpg" />
+    <meta name="twitter:title" data-i18n-meta="uxui.og_title" content="UX/UI Design — Sofia" />
+    <meta name="twitter:description" data-i18n-meta="uxui.og_desc" content="UX/UI design projects and placeholders created by Sofia." />
+    <meta name="twitter:image" content="https://iili.io/7NEidpcg.jpg" />
     <meta name="theme-color" content="#080d12" />
 
     <!-- Google Fonts: Lora for reading text (serif), Plus Jakarta Sans for titles (non-serif) -->
@@ -33,7 +33,7 @@
       (function() {
         try {
           var saved = localStorage.getItem('sofia_portfolio_lang');
-          var lang = (saved === 'pt' || saved === 'en') ? saved : ((navigator.language || '').toLowerCase().startsWith('pt') ? 'pt' : 'en');
+          var lang = (saved === 'pt' || saved === 'en') ? saved : ((navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('pt') ? 'pt' : 'en');
           document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en';
           document.documentElement.setAttribute('data-lang', lang);
         } catch(e) {}
@@ -51,81 +51,76 @@
     <!-- Unified Slide-out Drawer Mount -->
     <div id="site-drawer"></div>
 
-    <!-- Main Content Container: UX/UI Projects List -->
-    <main class="flex-1 w-full max-w-5xl mx-auto py-16 md:py-24 px-4 sm:px-6 lg:px-8">
+    <!-- Main Content Container: UX/UI Design Image Menu -->
+    <main class="flex-1 w-full max-w-6xl mx-auto py-14 md:py-20 px-4 sm:px-6 lg:px-8">
+
       <!-- Page Header -->
-      <div class="mb-14">
-        <div class="flex items-center gap-2 text-xs text-teal-400 font-sans tracking-wide uppercase mb-2.5">
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
-          </svg>
-          <span data-i18n="uxui.section_tag">Digital work · Design / UX &amp; UI</span>
-        </div>
-        <h1 class="font-title text-4xl sm:text-5xl font-extrabold tracking-tight text-white mb-3" data-i18n="uxui.title">
+      <header class="mb-10 max-w-2xl">
+        <p class="text-xs font-sans text-teal-400 tracking-wide mb-2.5" data-i18n="uxui.section_tag">
+          Digital work · Design / UX &amp; UI
+        </p>
+        <h1 class="font-title text-4xl sm:text-5xl font-bold tracking-tight text-white mb-3 [text-wrap:balance]" data-i18n="uxui.title">
           UX / UI Design
         </h1>
-        <p class="font-serif text-slate-300 text-lg sm:text-xl leading-relaxed max-w-2xl" data-i18n="uxui.subtitle">
-          Human-centered digital products, design systems, and thoughtful interface prototypes crafted for cognitive ease, accessibility, and enduring aesthetic clarity.
+        <p class="font-serif text-slate-300 text-base sm:text-lg leading-relaxed" data-i18n="uxui.subtitle">
+          Select any project below to open its dedicated page.
         </p>
-      </div>
+      </header>
 
-      <!-- Intro Note & Count -->
-      <div class="mb-8 p-4 rounded-xl bg-[#0b141e]/70 border border-teal-900/40 text-xs sm:text-sm text-slate-300 font-sans flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <p class="font-serif italic text-teal-200/90" data-i18n="uxui.gallery_hint">
-          Click any image to view full size, zoom, and pan.
-        </p>
-        <div class="flex items-center gap-2 text-xs font-mono text-teal-400 shrink-0">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span id="uxui-count-badge">5 <span data-i18n="uxui.count_items">designs in archive</span></span>
+      <!-- Projects Image Menu Grid (Each card redirects to ux-ui-detail.html?id=...) -->
+      <section aria-labelledby="uxui-menu-heading">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 mb-7 border-b border-teal-950/70">
+          <div class="flex items-baseline gap-3">
+            <h2 id="uxui-menu-heading" class="font-title text-xl font-semibold tracking-tight text-white" data-i18n="uxui.menu_heading">
+              Projects
+            </h2>
+            <span id="uxui-menu-count" class="text-xs font-sans text-slate-400 tabular-nums">
+              6 projects
+            </span>
+          </div>
+          <p class="text-xs font-sans text-slate-400" data-i18n="uxui.menu_hint">
+            Click any project to open its full page
+          </p>
         </div>
-      </div>
 
-      <!-- Empty State Card (Shown if images.json has no UX/UI items) -->
-      <div id="uxui-empty-state" class="hidden text-center py-16 px-6 rounded-2xl bg-[#0c141d]/70 border border-teal-900/40 max-w-lg mx-auto shadow-2xl">
-        <div class="w-12 h-12 mx-auto rounded-full bg-teal-950/80 border border-teal-800/50 flex items-center justify-center text-teal-300 mb-4">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-          </svg>
+        <!-- Empty State -->
+        <div id="uxui-empty-state" class="hidden rounded-2xl bg-[#0c1520] border border-teal-900/30 p-10 text-center">
+          <h3 class="font-title text-lg font-semibold text-white mb-2" data-i18n="uxui.empty_title">
+            No projects available
+          </h3>
+          <p class="font-serif text-sm text-slate-400" data-i18n="uxui.empty_desc">
+            UX/UI design projects will appear here once added.
+          </p>
         </div>
-        <h3 class="font-title text-lg font-semibold text-white tracking-tight" data-i18n="uxui.empty_title">
-          No Designs Available
-        </h3>
-        <p class="font-sans text-sm text-slate-400 mt-2" data-i18n="uxui.empty_desc">
-          The UX/UI design gallery is currently being curated. Please check back shortly.
-        </p>
-      </div>
 
-      <!-- UX/UI Masonry Gallery Grid: Preserves original uncropped aspect ratios -->
-      <div
-        id="uxui-masonry-grid"
-        class="columns-1 sm:columns-2 gap-6 space-y-6"
-        aria-label="UX/UI design gallery"
-      >
-        <!-- Dynamic UX/UI items populated by JavaScript from images.json -->
-      </div>
+        <!-- 3-Column Image Links Grid -->
+        <div
+          id="uxui-image-menu"
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <!-- Populated dynamically from /images.json -->
+        </div>
+      </section>
     </main>
 
     <!-- Unified Footer Mount -->
     <footer id="site-footer" class="w-full bg-[#05080c] border-t border-teal-950/80 py-12 md:py-16 px-4 sm:px-6 lg:px-8 text-slate-400 mt-auto"></footer>
 
-    <!-- Unified i18n, Images, Lightbox & Layout Scripts -->
+    <!-- Unified i18n, Images & Layout Scripts -->
     <script type="module" src="/shared/i18n.js"></script>
     <script type="module" src="/shared/images.js"></script>
-    <script type="module" src="/shared/lightbox.js"></script>
     <script type="module" src="/shared/layout.js"></script>
 
-    <!-- UX/UI Gallery Controller Script -->
+    <!-- UX/UI Project Directory Controller -->
     <script type="module">
-      import { openLightbox } from '/shared/lightbox.js';
-
       (function () {
-        const grid = document.getElementById('uxui-masonry-grid');
+        const menuGrid = document.getElementById('uxui-image-menu');
         const emptyState = document.getElementById('uxui-empty-state');
-        const countBadge = document.getElementById('uxui-count-badge');
+        const menuCount = document.getElementById('uxui-menu-count');
 
-        let allDesigns = [];
+        let projects = [];
 
-        function getActiveLanguage() {
+        function getLang() {
           if (window.i18n && typeof window.i18n.getLanguage === 'function') {
             return window.i18n.getLanguage();
           }
@@ -133,109 +128,145 @@
             const saved = localStorage.getItem('sofia_portfolio_lang');
             if (saved === 'pt' || saved === 'en') return saved;
           } catch (_) {}
-          const htmlLang = (document.documentElement.lang || '').toLowerCase();
-          return htmlLang.startsWith('pt') ? 'pt' : 'en';
+          return (document.documentElement.lang || '').toLowerCase().startsWith('pt') ? 'pt' : 'en';
         }
 
-        function getAltText(item) {
-          if (!item) return '';
-          const lang = getActiveLanguage();
-          if (typeof item.alt === 'object' && item.alt !== null) {
-            return item.alt[lang] || item.alt.en || '';
+        function t(key, fallback) {
+          if (window.i18n && typeof window.i18n.t === 'function') {
+            const val = window.i18n.t(key);
+            if (val && val !== key) return val;
           }
-          return String(item.alt || '');
+          return fallback;
         }
 
-        async function fetchDesigns() {
-          try {
-            const res = await fetch('/images.json?t=' + Date.now(), { cache: 'no-cache' });
-            if (!res.ok) throw new Error('HTTP ' + res.status);
-            const data = await res.json();
-            if (Array.isArray(data['ux-ui-gallery'])) {
-              return data['ux-ui-gallery'];
-            }
-            return [];
-          } catch (err) {
-            console.warn('[ux-ui] Could not load ux-ui-gallery from images.json:', err);
-            return [];
+        function localized(field) {
+          if (!field) return '';
+          if (typeof field === 'object') {
+            const lang = getLang();
+            return field[lang] || field.en || '';
           }
+          return String(field);
         }
 
-        function renderGallery() {
-          if (!grid) return;
-          grid.innerHTML = '';
+        function renderProjects() {
+          if (!menuGrid) return;
+          menuGrid.innerHTML = '';
 
-          if (countBadge) {
-            const countText = getActiveLanguage() === 'pt' ? 'projetos no arquivo' : 'designs in archive';
-            countBadge.innerHTML = `${allDesigns.length} <span data-i18n="uxui.count_items">${countText}</span>`;
+          if (menuCount) {
+            menuCount.textContent = `${projects.length} ${t('uxui.menu_count', 'projects')}`;
           }
 
-          if (allDesigns.length === 0) {
+          if (!projects.length) {
             if (emptyState) emptyState.classList.remove('hidden');
-            grid.classList.add('hidden');
+            menuGrid.classList.add('hidden');
             return;
           }
 
           if (emptyState) emptyState.classList.add('hidden');
-          grid.classList.remove('hidden');
+          menuGrid.classList.remove('hidden');
 
-          allDesigns.forEach((design, index) => {
-            const altText = getAltText(design);
-            const isFirstRow = index < 2;
+          const placeholderWord = t('uxui.placeholder_label', 'Placeholder');
+          const readyWord = t('uxui.ready_label', 'Ready');
+          const openWord = t('uxui.view_project', 'Open project');
 
-            const card = document.createElement('button');
-            card.type = 'button';
-            card.className = 'w-full break-inside-avoid mb-6 group relative rounded-2xl overflow-hidden bg-[#0c141d] border border-teal-900/40 shadow-xl hover:border-teal-700/60 transition-all duration-300 cursor-pointer block text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400';
-            card.setAttribute('aria-label', `${altText || 'UX/UI Design'} (${index + 1} of ${allDesigns.length})`);
-            card.setAttribute('title', altText || 'Click to view');
+          projects.forEach((project, idx) => {
+            const id = project.id || `project-${String(idx + 1).padStart(2, '0')}`;
+            const idxLabel = project.index || String(idx + 1).padStart(2, '0');
+            const title = localized(project.title);
+            const category = localized(project.category);
+            const description = localized(project.description);
+            const alt = localized(project.alt) || title;
+            const statusLabel = project.isPlaceholder === false ? readyWord : placeholderWord;
 
-            card.innerHTML = `
-              <div class="relative w-full overflow-hidden bg-[#0b141e]">
-                <img
-                  src="${design.thumb || design.url}"
-                  alt="${altText}"
-                  loading="${isFirstRow ? 'eager' : 'lazy'}"
-                  referrerpolicy="no-referrer"
-                  ${design.width ? `width="${design.width}"` : ''}
-                  ${design.height ? `height="${design.height}"` : ''}
-                  class="w-full h-auto object-contain block transition-transform duration-500 ease-out group-hover:scale-[1.02] filter brightness-95 group-hover:brightness-105"
-                />
+            const link = document.createElement('a');
+            link.href = `ux-ui-detail.html?id=${encodeURIComponent(id)}`;
+            link.className = 'group flex flex-col rounded-2xl overflow-hidden bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400';
 
-                <!-- Ambient Subtle Gradient Vignette -->
-                <div class="absolute inset-0 bg-gradient-to-t from-[#060b11]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+            const media = document.createElement('div');
+            media.className = 'relative aspect-[4/3] w-full overflow-hidden bg-[#070c12]';
 
-                <!-- Hover Caption -->
-                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-                  <span class="text-xs font-sans text-slate-200 truncate drop-shadow">${altText}</span>
-                  <span class="p-1.5 rounded-lg bg-[#080d12]/80 border border-teal-900/50 text-teal-300 shrink-0">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
-                    </svg>
-                  </span>
-                </div>
-              </div>
+            const img = document.createElement('img');
+            img.src = project.thumb || project.url;
+            img.alt = alt;
+            img.loading = idx < 3 ? 'eager' : 'lazy';
+            img.setAttribute('referrerpolicy', 'no-referrer');
+            img.className = 'w-full h-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.03] filter brightness-95 group-hover:brightness-105';
+
+            const fallback = document.createElement('div');
+            fallback.className = 'hidden absolute inset-0 bg-gradient-to-br from-[#0f1c2a] to-[#081018] flex items-center justify-center text-teal-400/60';
+            fallback.innerHTML = `
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            `;
+            img.onerror = () => {
+              img.classList.add('hidden');
+              fallback.classList.remove('hidden');
+            };
+
+            const scrim = document.createElement('div');
+            scrim.className = 'absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#05090e]/70 to-transparent pointer-events-none';
+
+            media.appendChild(img);
+            media.appendChild(fallback);
+            media.appendChild(scrim);
+
+            const body = document.createElement('div');
+            body.className = 'flex-1 flex flex-col justify-between p-5 gap-4';
+
+            const textWrap = document.createElement('div');
+            textWrap.className = 'space-y-2';
+
+            const meta = document.createElement('p');
+            meta.className = 'text-xs font-sans text-slate-400 tabular-nums';
+            meta.textContent = `${idxLabel} · ${category} · ${statusLabel}`;
+
+            const heading = document.createElement('h3');
+            heading.className = 'font-title text-lg font-semibold text-white tracking-tight group-hover:text-teal-300 transition-colors';
+            heading.textContent = title;
+
+            const desc = document.createElement('p');
+            desc.className = 'font-serif text-sm text-slate-300/90 leading-relaxed line-clamp-2';
+            desc.textContent = description;
+
+            textWrap.appendChild(meta);
+            textWrap.appendChild(heading);
+            textWrap.appendChild(desc);
+
+            const action = document.createElement('span');
+            action.className = 'inline-flex items-center gap-1.5 text-xs font-title font-medium text-teal-400 group-hover:text-teal-300 transition-colors whitespace-nowrap';
+            action.innerHTML = `
+              <span>${openWord}</span>
+              <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
             `;
 
-            card.addEventListener('click', () => {
-              openLightbox(allDesigns, index, card);
-            });
+            body.appendChild(textWrap);
+            body.appendChild(action);
 
-            grid.appendChild(card);
+            link.appendChild(media);
+            link.appendChild(body);
+            menuGrid.appendChild(link);
           });
         }
 
         async function init() {
-          allDesigns = await fetchDesigns();
-          renderGallery();
+          try {
+            const res = await fetch('/images.json?t=' + Date.now(), { cache: 'no-cache' });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const data = await res.json();
+            projects = Array.isArray(data['ux-ui-projects']) ? data['ux-ui-projects'] : [];
+          } catch (err) {
+            console.warn('[ux-ui] Could not load ux-ui-projects:', err);
+            projects = [];
+          }
+          renderProjects();
         }
 
-        window.addEventListener('languagechange', () => {
-          renderGallery();
-        });
-
+        window.addEventListener('languagechange', renderProjects);
         init();
       })();
     </script>
-
   </body>
 </html>

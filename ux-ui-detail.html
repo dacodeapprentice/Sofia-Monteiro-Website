@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="uxuidetail.meta_title">UX/UI Project — Sofia</title>
+    <meta name="description" data-i18n-meta="uxuidetail.meta_desc" content="Detailed UX/UI project page featuring screens, previews, goals, and notes." />
+    <link rel="canonical" href="ux-ui-detail.html" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph & Social Card Previews -->
+    <meta property="og:title" content="UX/UI Project — Sofia" />
+    <meta property="og:description" content="Detailed UX/UI project page featuring screens, previews, goals, and notes." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="ux-ui-detail.html" />
+    <meta property="og:image" content="https://iili.io/7NEidpcg.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#080d12" />
+
+    <!-- Google Fonts: Lora for reading text (serif), Plus Jakarta Sans for titles (non-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Anti-Flash Early Language Setter -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('sofia_portfolio_lang');
+          var lang = (saved === 'pt' || saved === 'en') ? saved : ((navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('pt') ? 'pt' : 'en');
+          document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en';
+          document.documentElement.setAttribute('data-lang', lang);
+        } catch(e) {}
+      })();
+    </script>
+
+    <!-- Shared Tailwind CSS Stylesheet -->
+    <link rel="stylesheet" href="/shared/style.css" />
+  </head>
+  <body class="bg-[#080d12] text-slate-200 antialiased selection:bg-teal-500/30 selection:text-teal-200 min-h-screen flex flex-col justify-between relative">
+
+    <!-- Unified Header Mount -->
+    <header id="site-header" class="sticky top-0 z-30 w-full bg-[#080d12]/90 backdrop-blur-md border-b border-teal-950/70 transition-colors"></header>
+
+    <!-- Unified Slide-out Drawer Mount -->
+    <div id="site-drawer"></div>
+
+    <!-- Main Content Container: Dedicated UX/UI Project Page -->
+    <main class="flex-1 w-full max-w-5xl mx-auto py-12 md:py-20 px-4 sm:px-6 lg:px-8">
+
+      <!-- Back Navigation -->
+      <div class="mb-8">
+        <a
+          href="ux-ui.html"
+          class="inline-flex items-center gap-2 text-sm font-title font-medium text-teal-400 hover:text-teal-300 transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 rounded-md"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          <span data-i18n="uxuidetail.back_link">Back to UX/UI Design</span>
+        </a>
+      </div>
+
+      <!-- Not Found Fallback -->
+      <section id="project-not-found" class="hidden rounded-2xl bg-[#0c1520] border border-teal-900/35 p-10 text-center">
+        <h1 class="font-title text-2xl font-bold text-white mb-3" data-i18n="uxuidetail.not_found_title">
+          Project not found
+        </h1>
+        <p class="font-serif text-slate-300 text-base max-w-md mx-auto mb-6" data-i18n="uxuidetail.not_found_desc">
+          The requested UX/UI project could not be loaded. Return to UX/UI Design to browse all projects.
+        </p>
+        <a
+          href="ux-ui.html"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-[#061014] text-sm font-title font-semibold transition-colors whitespace-nowrap"
+          data-i18n="uxuidetail.back_link"
+        >
+          Back to UX/UI Design
+        </a>
+      </section>
+
+      <!-- Full Project Article -->
+      <article id="project-content" class="space-y-12 md:space-y-16">
+        <!-- Title & Intro Header -->
+        <header class="space-y-4">
+          <p id="proj-breadcrumb" class="text-xs font-sans text-teal-400 tabular-nums">
+            Digital work · Design / UX &amp; UI / 01
+          </p>
+          <h1 id="proj-title" class="font-title text-4xl sm:text-5xl font-bold tracking-tight text-white [text-wrap:balance]">
+            Featured UX/UI Project
+          </h1>
+          <p id="proj-lead" class="font-serif text-slate-300 text-lg sm:text-xl leading-relaxed max-w-3xl">
+            Loading project details...
+          </p>
+          <p id="proj-notice" class="text-xs font-sans text-slate-400 pt-1"></p>
+        </header>
+
+        <!-- Hero Image (opens in zoom/pan lightbox) -->
+        <figure class="space-y-3">
+          <button
+            type="button"
+            id="proj-hero-btn"
+            class="group relative w-full aspect-[4/3] sm:aspect-[16/10] rounded-2xl overflow-hidden bg-[#0c1520] border border-teal-900/35 block cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+            aria-label="Expand project image"
+          >
+            <img
+              id="proj-hero-img"
+              src=""
+              alt=""
+              referrerpolicy="no-referrer"
+              class="w-full h-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+            />
+            <div
+              id="proj-hero-fallback"
+              class="hidden absolute inset-0 bg-gradient-to-br from-[#0f1c2a] to-[#081018] flex items-center justify-center text-teal-400/60"
+            >
+              <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#05090e]/75 via-[#05090e]/20 to-transparent pointer-events-none"></div>
+            <span class="absolute bottom-4 right-4 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#080d12]/85 text-xs font-title font-medium text-slate-100 backdrop-blur-sm group-hover:text-teal-300 transition-colors">
+              <svg class="w-3.5 h-3.5 text-teal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+              </svg>
+              <span class="whitespace-nowrap shrink-0" data-i18n="uxuidetail.btn_expand">Expand image</span>
+            </span>
+          </button>
+          <figcaption id="proj-hero-caption" class="text-xs font-sans text-slate-400"></figcaption>
+        </figure>
+
+        <!-- Key Facts Row (Hairline-separated, unboxed) -->
+        <dl class="grid grid-cols-2 sm:grid-cols-4 gap-6 py-6 border-y border-teal-950/80 text-sm font-sans">
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="uxuidetail.meta_year">Year</dt>
+            <dd id="proj-year" class="text-white font-medium tabular-nums">2026</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="uxuidetail.meta_discipline">Discipline</dt>
+            <dd id="proj-discipline" class="text-white font-medium">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="uxuidetail.meta_role">Role</dt>
+            <dd id="proj-role" class="text-white font-medium">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-slate-400 mb-1" data-i18n="uxuidetail.meta_status">Status</dt>
+            <dd id="proj-status" class="text-teal-300 font-medium">—</dd>
+          </div>
+        </dl>
+
+        <!-- Full Project Gallery (Shown when a project has multiple screens/previews) -->
+        <section id="proj-gallery-section" class="hidden space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 border-b border-teal-950/70">
+            <h2 class="font-title text-2xl font-semibold tracking-tight text-white" data-i18n="uxuidetail.heading_gallery">
+              Project screens &amp; preview
+            </h2>
+            <p class="text-xs font-sans text-slate-400" data-i18n="uxuidetail.ready_notice">
+              Click any image below to inspect it full size with zoom and pan.
+            </p>
+          </div>
+          <div id="proj-gallery-grid" class="columns-1 sm:columns-2 gap-6 space-y-6"></div>
+        </section>
+
+        <!-- Editorial Sections -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+          <!-- Left Column: Overview, Goals & Process -->
+          <div class="lg:col-span-7 space-y-10">
+            <section class="space-y-3">
+              <h2 class="font-title text-2xl font-semibold tracking-tight text-white" data-i18n="uxuidetail.heading_overview">
+                Overview &amp; concept
+              </h2>
+              <p id="proj-overview" class="font-serif text-slate-300 text-base sm:text-lg leading-relaxed max-w-[65ch]"></p>
+            </section>
+
+            <section class="space-y-4 pt-8 border-t border-teal-950/70">
+              <h2 class="font-title text-2xl font-semibold tracking-tight text-white" data-i18n="uxuidetail.heading_goals">
+                Design goals
+              </h2>
+              <ul id="proj-goals" class="space-y-3 font-serif text-slate-300 text-base leading-relaxed list-decimal list-inside marker:text-teal-400 marker:font-mono marker:text-sm"></ul>
+            </section>
+
+            <section class="space-y-3 pt-8 border-t border-teal-950/70">
+              <h2 class="font-title text-2xl font-semibold tracking-tight text-white" data-i18n="uxuidetail.heading_process">
+                Process &amp; notes
+              </h2>
+              <p id="proj-process" class="font-serif text-slate-300 text-base leading-relaxed max-w-[65ch]"></p>
+            </section>
+          </div>
+
+          <!-- Right Column: Project Details -->
+          <aside class="lg:col-span-5">
+            <div class="rounded-2xl bg-[#0c1520] border border-teal-900/35 p-6 sm:p-7 space-y-5">
+              <h2 class="font-title text-lg font-semibold tracking-tight text-white" data-i18n="uxuidetail.heading_specs">
+                Project details
+              </h2>
+              <dl class="divide-y divide-teal-950/70 text-sm font-sans">
+                <div class="py-3 flex items-baseline justify-between gap-4">
+                  <dt class="text-xs text-slate-400 shrink-0" data-i18n="uxuidetail.meta_tools">Tools</dt>
+                  <dd id="proj-tools" class="text-slate-100 text-right">—</dd>
+                </div>
+                <div class="py-3 flex items-baseline justify-between gap-4">
+                  <dt class="text-xs text-slate-400 shrink-0" data-i18n="uxuidetail.meta_platform">Platform</dt>
+                  <dd id="proj-platform" class="text-slate-100 text-right">—</dd>
+                </div>
+                <div class="py-3 flex flex-col gap-1">
+                  <dt class="text-xs text-slate-400" data-i18n="uxuidetail.meta_deliverables">Deliverables</dt>
+                  <dd id="proj-deliverables" class="text-slate-100 leading-relaxed">—</dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Previous / Next Project Navigation -->
+        <nav aria-label="Project pagination" class="pt-10 border-t border-teal-950/80 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <a
+            id="proj-prev-link"
+            href="ux-ui.html"
+            class="group rounded-2xl bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 p-5 transition-colors flex items-center gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+          >
+            <img id="proj-prev-thumb" src="" alt="" referrerpolicy="no-referrer" class="w-16 h-12 rounded-lg object-cover bg-[#070c12] shrink-0" />
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-sans text-slate-400 mb-0.5" data-i18n="uxuidetail.prev_label">Previous project</p>
+              <p id="proj-prev-title" class="font-title text-sm font-semibold text-white group-hover:text-teal-300 transition-colors truncate">—</p>
+            </div>
+          </a>
+
+          <a
+            id="proj-next-link"
+            href="ux-ui.html"
+            class="group rounded-2xl bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 p-5 transition-colors flex items-center justify-end gap-4 text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
+          >
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-sans text-slate-400 mb-0.5" data-i18n="uxuidetail.next_label">Next project</p>
+              <p id="proj-next-title" class="font-title text-sm font-semibold text-white group-hover:text-teal-300 transition-colors truncate">—</p>
+            </div>
+            <img id="proj-next-thumb" src="" alt="" referrerpolicy="no-referrer" class="w-16 h-12 rounded-lg object-cover bg-[#070c12] shrink-0" />
+          </a>
+        </nav>
+
+        <!-- Other Projects Quick Links -->
+        <section class="pt-4">
+          <div class="flex items-baseline justify-between gap-4 mb-5">
+            <h2 class="font-title text-lg font-semibold tracking-tight text-white" data-i18n="uxuidetail.heading_more">
+              Other projects
+            </h2>
+            <a href="ux-ui.html" class="text-xs font-title font-medium text-teal-400 hover:text-teal-300 transition-colors whitespace-nowrap" data-i18n="uxuidetail.back_link">
+              Back to UX/UI Design
+            </a>
+          </div>
+          <div id="proj-other-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4"></div>
+        </section>
+      </article>
+    </main>
+
+    <!-- Unified Footer Mount -->
+    <footer id="site-footer" class="w-full bg-[#05080c] border-t border-teal-950/80 py-12 md:py-16 px-4 sm:px-6 lg:px-8 text-slate-400 mt-auto"></footer>
+
+    <!-- Unified i18n, Images, Lightbox & Layout Scripts -->
+    <script type="module" src="/shared/i18n.js"></script>
+    <script type="module" src="/shared/images.js"></script>
+    <script type="module" src="/shared/lightbox.js"></script>
+    <script type="module" src="/shared/layout.js"></script>
+
+    <!-- UX/UI Project Detail Controller -->
+    <script type="module">
+      import { openLightbox } from '/shared/lightbox.js';
+
+      (function () {
+        const contentEl = document.getElementById('project-content');
+        const notFoundEl = document.getElementById('project-not-found');
+        const breadcrumbEl = document.getElementById('proj-breadcrumb');
+        const titleEl = document.getElementById('proj-title');
+        const leadEl = document.getElementById('proj-lead');
+        const noticeEl = document.getElementById('proj-notice');
+        const heroBtn = document.getElementById('proj-hero-btn');
+        const heroImg = document.getElementById('proj-hero-img');
+        const heroFallback = document.getElementById('proj-hero-fallback');
+        const heroCaption = document.getElementById('proj-hero-caption');
+        const yearEl = document.getElementById('proj-year');
+        const disciplineEl = document.getElementById('proj-discipline');
+        const roleEl = document.getElementById('proj-role');
+        const statusEl = document.getElementById('proj-status');
+        const gallerySection = document.getElementById('proj-gallery-section');
+        const galleryGrid = document.getElementById('proj-gallery-grid');
+        const overviewEl = document.getElementById('proj-overview');
+        const goalsEl = document.getElementById('proj-goals');
+        const processEl = document.getElementById('proj-process');
+        const toolsEl = document.getElementById('proj-tools');
+        const platformEl = document.getElementById('proj-platform');
+        const deliverablesEl = document.getElementById('proj-deliverables');
+        const prevLink = document.getElementById('proj-prev-link');
+        const prevThumb = document.getElementById('proj-prev-thumb');
+        const prevTitle = document.getElementById('proj-prev-title');
+        const nextLink = document.getElementById('proj-next-link');
+        const nextThumb = document.getElementById('proj-next-thumb');
+        const nextTitle = document.getElementById('proj-next-title');
+        const otherGrid = document.getElementById('proj-other-grid');
+
+        let projects = [];
+        let currentIndex = -1;
+
+        function getLang() {
+          if (window.i18n && typeof window.i18n.getLanguage === 'function') {
+            return window.i18n.getLanguage();
+          }
+          try {
+            const saved = localStorage.getItem('sofia_portfolio_lang');
+            if (saved === 'pt' || saved === 'en') return saved;
+          } catch (_) {}
+          return (document.documentElement.lang || '').toLowerCase().startsWith('pt') ? 'pt' : 'en';
+        }
+
+        function t(key, fallback) {
+          if (window.i18n && typeof window.i18n.t === 'function') {
+            const val = window.i18n.t(key);
+            if (val && val !== key) return val;
+          }
+          return fallback;
+        }
+
+        function localized(field) {
+          if (!field) return '';
+          if (Array.isArray(field)) return field;
+          if (typeof field === 'object') {
+            const lang = getLang();
+            return field[lang] !== undefined ? field[lang] : (field.en || '');
+          }
+          return String(field);
+        }
+
+        function renderProject() {
+          if (!projects.length || currentIndex < 0) {
+            if (contentEl) contentEl.classList.add('hidden');
+            if (notFoundEl) notFoundEl.classList.remove('hidden');
+            return;
+          }
+
+          if (contentEl) contentEl.classList.remove('hidden');
+          if (notFoundEl) notFoundEl.classList.add('hidden');
+
+          const project = projects[currentIndex];
+          const isReady = project.isPlaceholder === false;
+          const idxLabel = project.index || String(currentIndex + 1).padStart(2, '0');
+          const title = localized(project.title);
+          const category = localized(project.category);
+          const desc = localized(project.description);
+          const overview = localized(project.overview) || desc;
+          const processText = localized(project.process);
+          const role = localized(project.role) || 'UX/UI Design';
+          const platform = localized(project.platform) || '—';
+          const deliverables = localized(project.deliverables) || '—';
+          const alt = localized(project.alt) || title;
+          const goals = localized(project.goals);
+          const gallery = Array.isArray(project.gallery) ? project.gallery : [];
+          const sectionPrefix = t('uxui.section_tag', 'Digital work · Design / UX & UI');
+
+          document.title = `${title} — Sofia`;
+
+          if (breadcrumbEl) breadcrumbEl.textContent = `${sectionPrefix} / ${idxLabel}`;
+          if (titleEl) titleEl.textContent = title;
+          if (leadEl) leadEl.textContent = desc;
+          if (noticeEl) {
+            noticeEl.textContent = isReady
+              ? t('uxuidetail.ready_notice', 'Click any image below to inspect it full size with zoom and pan.')
+              : t('uxuidetail.placeholder_notice', 'Placeholder content — ready to be adapted with final imagery and project notes.');
+          }
+          if (heroCaption) heroCaption.textContent = alt;
+          if (yearEl) yearEl.textContent = project.year || '2026';
+          if (disciplineEl) disciplineEl.textContent = category;
+          if (roleEl) roleEl.textContent = role;
+          if (statusEl) {
+            statusEl.textContent = isReady
+              ? t('uxuidetail.meta_status_ready', 'Complete')
+              : t('uxuidetail.meta_status_placeholder', 'Placeholder');
+          }
+          if (overviewEl) overviewEl.textContent = overview;
+          if (processEl) processEl.textContent = processText;
+          if (toolsEl) toolsEl.textContent = project.tools || '—';
+          if (platformEl) platformEl.textContent = platform;
+          if (deliverablesEl) deliverablesEl.textContent = deliverables;
+
+          if (heroImg && heroFallback) {
+            heroImg.classList.remove('hidden');
+            heroFallback.classList.add('hidden');
+            heroImg.onerror = () => {
+              heroImg.classList.add('hidden');
+              heroFallback.classList.remove('hidden');
+            };
+            heroImg.src = project.url;
+            heroImg.alt = alt;
+          }
+
+          if (heroBtn) {
+            heroBtn.setAttribute('aria-label', `${t('uxuidetail.btn_expand', 'Expand image')}: ${title}`);
+          }
+
+          // Multi-image gallery for ready projects (preserves all 5 original screens/GIF)
+          if (gallerySection && galleryGrid) {
+            galleryGrid.innerHTML = '';
+            if (gallery.length > 0) {
+              gallerySection.classList.remove('hidden');
+              gallery.forEach((item, idx) => {
+                const itemAlt = localized(item.alt) || `${title} — ${idx + 1}`;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'w-full break-inside-avoid mb-6 group relative rounded-2xl overflow-hidden bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 transition-colors cursor-pointer block text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400';
+                btn.setAttribute('aria-label', `${itemAlt} (${idx + 1} / ${gallery.length})`);
+                btn.innerHTML = `
+                  <div class="relative w-full overflow-hidden bg-[#070c12]">
+                    <img
+                      src="${item.thumb || item.url}"
+                      alt="${itemAlt}"
+                      loading="${idx < 2 ? 'eager' : 'lazy'}"
+                      referrerpolicy="no-referrer"
+                      ${item.width ? `width="${item.width}"` : ''}
+                      ${item.height ? `height="${item.height}"` : ''}
+                      class="w-full h-auto object-contain block transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#05090e]/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none"></div>
+                    <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none">
+                      <span class="text-xs font-sans text-slate-200 truncate">${itemAlt}</span>
+                      <span class="p-1.5 rounded-lg bg-[#080d12]/85 text-teal-300 shrink-0">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                        </svg>
+                      </span>
+                    </div>
+                  </div>
+                `;
+                btn.addEventListener('click', () => {
+                  openLightbox(gallery, idx, btn);
+                });
+                galleryGrid.appendChild(btn);
+              });
+            } else {
+              gallerySection.classList.add('hidden');
+            }
+          }
+
+          if (goalsEl) {
+            goalsEl.innerHTML = '';
+            const items = Array.isArray(goals) ? goals : [];
+            items.forEach((goal) => {
+              const li = document.createElement('li');
+              li.textContent = String(goal);
+              goalsEl.appendChild(li);
+            });
+          }
+
+          const prevIdx = (currentIndex - 1 + projects.length) % projects.length;
+          const nextIdx = (currentIndex + 1) % projects.length;
+          const prevProject = projects[prevIdx];
+          const nextProject = projects[nextIdx];
+
+          if (prevLink && prevThumb && prevTitle && prevProject) {
+            prevLink.href = `ux-ui-detail.html?id=${encodeURIComponent(prevProject.id)}`;
+            prevThumb.src = prevProject.thumb || prevProject.url;
+            prevThumb.alt = localized(prevProject.alt) || localized(prevProject.title);
+            prevTitle.textContent = localized(prevProject.title);
+          }
+
+          if (nextLink && nextThumb && nextTitle && nextProject) {
+            nextLink.href = `ux-ui-detail.html?id=${encodeURIComponent(nextProject.id)}`;
+            nextThumb.src = nextProject.thumb || nextProject.url;
+            nextThumb.alt = localized(nextProject.alt) || localized(nextProject.title);
+            nextTitle.textContent = localized(nextProject.title);
+          }
+
+          if (otherGrid) {
+            otherGrid.innerHTML = '';
+            projects.forEach((item, idx) => {
+              if (idx === currentIndex) return;
+              const a = document.createElement('a');
+              a.href = `ux-ui-detail.html?id=${encodeURIComponent(item.id)}`;
+              a.className = 'group block space-y-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 rounded-xl';
+              a.innerHTML = `
+                <div class="aspect-[4/3] w-full rounded-xl overflow-hidden bg-[#0c1520] border border-teal-900/35 group-hover:border-teal-600/70 transition-colors">
+                  <img
+                    src="${item.thumb || item.url}"
+                    alt="${localized(item.alt) || localized(item.title)}"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03] brightness-90 group-hover:brightness-105"
+                  />
+                </div>
+                <p class="font-title text-xs font-medium text-slate-300 group-hover:text-teal-300 transition-colors truncate">
+                  ${item.index || String(idx + 1).padStart(2, '0')} · ${localized(item.title)}
+                </p>
+              `;
+              otherGrid.appendChild(a);
+            });
+          }
+        }
+
+        function bindEvents() {
+          if (heroBtn) {
+            heroBtn.addEventListener('click', () => {
+              if (!projects.length || currentIndex < 0) return;
+              const project = projects[currentIndex];
+              if (Array.isArray(project.gallery) && project.gallery.length > 0) {
+                openLightbox(project.gallery, 0, heroBtn);
+                return;
+              }
+              const items = projects.map((p) => ({
+                url: p.url,
+                thumb: p.thumb || p.url,
+                alt: {
+                  en: localized(p.title),
+                  pt: localized(p.title)
+                }
+              }));
+              openLightbox(items, currentIndex, heroBtn);
+            });
+          }
+          window.addEventListener('languagechange', renderProject);
+        }
+
+        async function init() {
+          const params = new URLSearchParams(window.location.search);
+          const requestedId = (params.get('id') || '').trim();
+
+          try {
+            const res = await fetch('/images.json?t=' + Date.now(), { cache: 'no-cache' });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const data = await res.json();
+            projects = Array.isArray(data['ux-ui-projects']) ? data['ux-ui-projects'] : [];
+          } catch (err) {
+            console.warn('[ux-ui-detail] Could not load ux-ui-projects:', err);
+            projects = [];
+          }
+
+          if (projects.length) {
+            const matchIdx = requestedId ? projects.findIndex((p) => p.id === requestedId) : 0;
+            currentIndex = matchIdx >= 0 ? matchIdx : -1;
+          }
+
+          bindEvents();
+          renderProject();
+        }
+
+        init();
+      })();
+    </script>
+  </body>
+</html>
