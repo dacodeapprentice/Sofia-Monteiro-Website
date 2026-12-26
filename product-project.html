@@ -3,17 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title data-i18n="productproject.meta_title">Product Project — Sofia</title>
-    <meta name="description" data-i18n-meta="productproject.meta_desc" content="Detailed product design project page with placeholder overview, goals, specifications, and process notes." />
+    <title data-i18n="productproject.meta_title">Brand Project — Sofia</title>
+    <meta name="description" data-i18n-meta="productproject.meta_desc" content="Detailed brand design project page with visuals, overview, goals, specifications, and process notes." />
     <link rel="canonical" href="product-project.html" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     <!-- Open Graph & Social Card Previews -->
-    <meta property="og:title" content="Product Project — Sofia" />
-    <meta property="og:description" content="Detailed product design project page with placeholder overview, goals, specifications, and process notes." />
+    <meta property="og:title" content="Brand Project — Sofia" />
+    <meta property="og:description" content="Detailed brand design project page with visuals, overview, goals, specifications, and process notes." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="product-project.html" />
-    <meta property="og:image" content="/assets/product-design/project-01.jpg" />
+    <meta property="og:image" content="https://iili.io/uWiSuEnv.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#080d12" />
 
@@ -45,7 +45,7 @@
     <!-- Unified Slide-out Drawer Mount -->
     <div id="site-drawer"></div>
 
-    <!-- Main Content Container: Dedicated Product Design Project Page -->
+    <!-- Main Content Container: Dedicated Brand Design Project Page -->
     <main class="flex-1 w-full max-w-5xl mx-auto py-12 md:py-20 px-4 sm:px-6 lg:px-8">
 
       <!-- Back Navigation -->
@@ -57,7 +57,7 @@
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
           </svg>
-          <span data-i18n="productproject.back_link">Back to Product design</span>
+          <span data-i18n="productproject.back_link">Back to Brand design</span>
         </a>
       </div>
 
@@ -67,14 +67,14 @@
           Project not found
         </h1>
         <p class="font-serif text-slate-300 text-base max-w-md mx-auto mb-6" data-i18n="productproject.not_found_desc">
-          The requested project could not be loaded. Return to the Product design gallery to browse all projects.
+          The requested project could not be loaded. Return to the Brand design gallery to browse all projects.
         </p>
         <a
           href="edited-images.html"
           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-[#061014] text-sm font-title font-semibold transition-colors whitespace-nowrap"
           data-i18n="productproject.back_link"
         >
-          Back to Product design
+          Back to Brand design
         </a>
       </section>
 
@@ -83,16 +83,16 @@
         <!-- Title & Intro Header -->
         <header class="space-y-4">
           <p id="proj-breadcrumb" class="text-xs font-sans text-teal-400 tabular-nums">
-            Digital work · Design / Product design / 01
+            Digital work · Design / Brand design / 01
           </p>
           <h1 id="proj-title" class="font-title text-4xl sm:text-5xl font-bold tracking-tight text-white [text-wrap:balance]">
-            Arco Task Lamp
+            Featured Brand Design
           </h1>
           <p id="proj-lead" class="font-serif text-slate-300 text-lg sm:text-xl leading-relaxed max-w-3xl">
             Loading project details...
           </p>
-          <p class="text-xs font-sans text-slate-400 pt-1" data-i18n="productproject.placeholder_notice">
-            Placeholder content — ready to be adapted with final imagery and project notes.
+          <p id="proj-notice" class="text-xs font-sans text-slate-400 pt-1">
+            Click any image below to inspect it full size with zoom and pan.
           </p>
         </header>
 
@@ -106,7 +106,7 @@
           >
             <img
               id="proj-hero-img"
-              src="/assets/product-design/project-01.jpg"
+              src="https://iili.io/uWiSuEnv.jpg"
               alt=""
               referrerpolicy="no-referrer"
               class="w-full h-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.02]"
@@ -146,9 +146,22 @@
           </div>
           <div>
             <dt class="text-xs text-slate-400 mb-1" data-i18n="productproject.meta_status">Status</dt>
-            <dd class="text-teal-300 font-medium" data-i18n="productproject.meta_status_val">Placeholder</dd>
+            <dd id="proj-status" class="text-teal-300 font-medium">—</dd>
           </div>
         </dl>
+
+        <!-- Full Project Gallery (Shown when a project has multiple visuals/animations) -->
+        <section id="proj-gallery-section" class="hidden space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 border-b border-teal-950/70">
+            <h2 class="font-title text-2xl font-semibold tracking-tight text-white" data-i18n="productproject.heading_gallery">
+              Project visuals
+            </h2>
+            <p class="text-xs font-sans text-slate-400" data-i18n="productproject.ready_notice">
+              Click any image below to inspect it full size with zoom and pan.
+            </p>
+          </div>
+          <div id="proj-gallery-grid" class="columns-1 sm:columns-2 gap-6 space-y-6"></div>
+        </section>
 
         <!-- Editorial Sections -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
@@ -238,7 +251,7 @@
               Other projects
             </h2>
             <a href="edited-images.html" class="text-xs font-title font-medium text-teal-400 hover:text-teal-300 transition-colors whitespace-nowrap" data-i18n="productproject.back_link">
-              Back to Product design
+              Back to Brand design
             </a>
           </div>
           <div id="proj-other-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4"></div>
@@ -265,6 +278,7 @@
         const breadcrumbEl = document.getElementById('proj-breadcrumb');
         const titleEl = document.getElementById('proj-title');
         const leadEl = document.getElementById('proj-lead');
+        const noticeEl = document.getElementById('proj-notice');
         const heroBtn = document.getElementById('proj-hero-btn');
         const heroImg = document.getElementById('proj-hero-img');
         const heroFallback = document.getElementById('proj-hero-fallback');
@@ -272,6 +286,9 @@
         const yearEl = document.getElementById('proj-year');
         const disciplineEl = document.getElementById('proj-discipline');
         const roleEl = document.getElementById('proj-role');
+        const statusEl = document.getElementById('proj-status');
+        const gallerySection = document.getElementById('proj-gallery-section');
+        const galleryGrid = document.getElementById('proj-gallery-grid');
         const overviewEl = document.getElementById('proj-overview');
         const goalsEl = document.getElementById('proj-goals');
         const processEl = document.getElementById('proj-process');
@@ -330,28 +347,40 @@
           if (notFoundEl) notFoundEl.classList.add('hidden');
 
           const project = projects[currentIndex];
+          const isReady = project.isPlaceholder === false;
           const idxLabel = project.index || String(currentIndex + 1).padStart(2, '0');
           const title = localized(project.title);
           const category = localized(project.category);
           const desc = localized(project.description);
           const overview = localized(project.overview) || desc;
           const processText = localized(project.process);
-          const role = localized(project.role) || 'Product Design';
+          const role = localized(project.role) || 'Brand Design';
           const materials = localized(project.materials) || '—';
           const finish = localized(project.finish) || '—';
           const alt = localized(project.alt) || title;
           const goals = localized(project.goals);
-          const sectionPrefix = t('editedimages.section_tag', 'Digital work · Design / Product design');
+          const gallery = Array.isArray(project.gallery) ? project.gallery : [];
+          const sectionPrefix = t('editedimages.section_tag', 'Digital work · Design / Brand design');
 
           document.title = `${title} — Sofia`;
 
           if (breadcrumbEl) breadcrumbEl.textContent = `${sectionPrefix} / ${idxLabel}`;
           if (titleEl) titleEl.textContent = title;
           if (leadEl) leadEl.textContent = desc;
+          if (noticeEl) {
+            noticeEl.textContent = isReady
+              ? t('productproject.ready_notice', 'Click any image below to inspect it full size with zoom and pan.')
+              : t('productproject.placeholder_notice', 'Placeholder content — ready to be adapted with final imagery and project notes.');
+          }
           if (heroCaption) heroCaption.textContent = alt;
           if (yearEl) yearEl.textContent = project.year || '2026';
           if (disciplineEl) disciplineEl.textContent = category;
           if (roleEl) roleEl.textContent = role;
+          if (statusEl) {
+            statusEl.textContent = isReady
+              ? t('productproject.meta_status_ready', 'Complete')
+              : t('productproject.meta_status_placeholder', 'Placeholder');
+          }
           if (overviewEl) overviewEl.textContent = overview;
           if (processEl) processEl.textContent = processText;
           if (materialsEl) materialsEl.textContent = materials;
@@ -372,6 +401,50 @@
 
           if (heroBtn) {
             heroBtn.setAttribute('aria-label', `${t('productproject.btn_expand', 'Expand image')}: ${title}`);
+          }
+
+          // Multi-image gallery for ready projects (shows all images/GIFs in their original aspect ratio)
+          if (gallerySection && galleryGrid) {
+            galleryGrid.innerHTML = '';
+            if (gallery.length > 0) {
+              gallerySection.classList.remove('hidden');
+              gallery.forEach((item, idx) => {
+                const itemAlt = localized(item.alt) || `${title} — ${idx + 1}`;
+                const isGif = /\.gif(\?|$)/i.test(String(item.url || ''));
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'w-full break-inside-avoid mb-6 group relative rounded-2xl overflow-hidden bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 transition-colors cursor-pointer block text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400';
+                btn.setAttribute('aria-label', `${itemAlt} (${idx + 1} / ${gallery.length})`);
+                btn.innerHTML = `
+                  <div class="relative w-full overflow-hidden bg-[#070c12]">
+                    <img
+                      src="${item.thumb || item.url}"
+                      alt="${itemAlt}"
+                      loading="${isGif || idx >= 2 ? 'lazy' : 'eager'}"
+                      referrerpolicy="no-referrer"
+                      ${item.width ? `width="${item.width}"` : ''}
+                      ${item.height ? `height="${item.height}"` : ''}
+                      class="w-full h-auto object-contain block transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#05090e]/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none"></div>
+                    <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none">
+                      <span class="text-xs font-sans text-slate-200 truncate">${itemAlt}</span>
+                      <span class="p-1.5 rounded-lg bg-[#080d12]/85 text-teal-300 shrink-0">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                        </svg>
+                      </span>
+                    </div>
+                  </div>
+                `;
+                btn.addEventListener('click', () => {
+                  openLightbox(gallery, idx, btn);
+                });
+                galleryGrid.appendChild(btn);
+              });
+            } else {
+              gallerySection.classList.add('hidden');
+            }
           }
 
           if (goalsEl) {
@@ -433,6 +506,11 @@
           if (heroBtn) {
             heroBtn.addEventListener('click', () => {
               if (!projects.length || currentIndex < 0) return;
+              const project = projects[currentIndex];
+              if (Array.isArray(project.gallery) && project.gallery.length > 0) {
+                openLightbox(project.gallery, 0, heroBtn);
+                return;
+              }
               const items = projects.map((p) => ({
                 url: p.url,
                 thumb: p.thumb || p.url,
@@ -457,7 +535,7 @@
             const data = await res.json();
             projects = Array.isArray(data['product-design-projects']) ? data['product-design-projects'] : [];
           } catch (err) {
-            console.warn('[product-project] Could not load project data:', err);
+            console.warn('[brand-project] Could not load project data:', err);
             projects = [];
           }
 

@@ -82,6 +82,8 @@ export default defineConfig(() => {
           imageediting: path.resolve(rootDir, 'image-editing.html'),
           editedimages: path.resolve(rootDir, 'edited-images.html'),
           productproject: path.resolve(rootDir, 'product-project.html'),
+          editorialdesign: path.resolve(rootDir, 'editorial-design.html'),
+          editorialdetail: path.resolve(rootDir, 'editorial-detail.html'),
           freemockups: path.resolve(rootDir, 'free-mockups.html'),
         },
       },

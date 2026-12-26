@@ -19,7 +19,7 @@ import { applyTranslations, bindToggleEvents, updateToggles } from '/shared/i18n
     if (path.includes('instagram')) return 'instagram';
     if (path.includes('social-media')) return 'social-media';
     if (path.includes('contact')) return 'contact';
-    if (path.includes('digital') || path.includes('3d') || path.includes('video') || path.includes('models') || path.includes('model-detail') || path.includes('effects') || path.includes('effect-detail') || path.includes('image') || path.includes('edited-images') || path.includes('product-project') || path.includes('free-mockups')) return 'digital-projects';
+    if (path.includes('digital') || path.includes('3d') || path.includes('video') || path.includes('models') || path.includes('model-detail') || path.includes('effects') || path.includes('effect-detail') || path.includes('image') || path.includes('edited-images') || path.includes('product-project') || path.includes('editorial-design') || path.includes('editorial-detail') || path.includes('free-mockups')) return 'digital-projects';
     if (path.includes('photo') || path.includes('analog') || path.includes('analogic')) return 'photography-projects';
     return 'home';
   }
@@ -282,7 +282,7 @@ import { applyTranslations, bindToggleEvents, updateToggles } from '/shared/i18n
                   id="digital-projects-img-trigger"
                   aria-haspopup="true"
                   aria-expanded="false"
-                  class="flex items-center justify-between w-full px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-[#121e2b] group-hover/dpimg:bg-[#121e2b] group-hover/dpimg:text-white group-hover/dpimg:rounded-r-none group-hover/dpimg:-mr-1.5 group-hover/dpimg:pr-3 cursor-pointer transition-all ${path.includes('edited-images') || path.includes('product-project') || path.includes('free-mockups') || path.includes('image-editing') || path.includes('ux-ui') ? 'bg-[#121e2b] text-emerald-300 font-medium' : ''}"
+                  class="flex items-center justify-between w-full px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-[#121e2b] group-hover/dpimg:bg-[#121e2b] group-hover/dpimg:text-white group-hover/dpimg:rounded-r-none group-hover/dpimg:-mr-1.5 group-hover/dpimg:pr-3 cursor-pointer transition-all ${path.includes('edited-images') || path.includes('product-project') || path.includes('editorial-design') || path.includes('editorial-detail') || path.includes('free-mockups') || path.includes('image-editing') || path.includes('ux-ui') ? 'bg-[#121e2b] text-emerald-300 font-medium' : ''}"
                 >
                   <div class="flex items-center gap-2.5">
                     <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
@@ -295,7 +295,7 @@ import { applyTranslations, bindToggleEvents, updateToggles } from '/shared/i18n
                   </svg>
                 </div>
 
-                <!-- Submenu Opening to the Right: Product design, Free Mockups & UX/UI -->
+                <!-- Submenu Opening to the Right: Brand design, Editorial design, Free Mockups & UX/UI -->
                 <div
                   id="image-editing-submenu"
                   role="menu"
@@ -309,7 +309,18 @@ import { applyTranslations, bindToggleEvents, updateToggles } from '/shared/i18n
                     <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
                     </svg>
-                    <span class="font-title text-sm tracking-tight" data-i18n="nav.edited_images">Product design</span>
+                    <span class="font-title text-sm tracking-tight" data-i18n="nav.edited_images">Brand design</span>
+                  </a>
+
+                  <a
+                    href="editorial-design.html"
+                    role="menuitem"
+                    class="group/item flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-[#121e2b] transition-all ${path.includes('editorial-design') || path.includes('editorial-detail') ? 'bg-[#121e2b] text-teal-300 font-medium' : ''}"
+                  >
+                    <svg class="w-4 h-4 text-teal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                    <span class="font-title text-sm tracking-tight" data-i18n="nav.editorial_design">Editorial design</span>
                   </a>
 
                   <a
@@ -684,7 +695,7 @@ import { applyTranslations, bindToggleEvents, updateToggles } from '/shared/i18n
                     type="button"
                     id="drawer-imgedit-accordion-btn"
                     class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-[#0f1924] transition-colors cursor-pointer"
-                    aria-expanded="${path.includes('edited-images') || path.includes('product-project') || path.includes('free-mockups') || path.includes('image-editing') || path.includes('ux-ui') ? 'true' : 'false'}"
+                    aria-expanded="${path.includes('edited-images') || path.includes('product-project') || path.includes('editorial-design') || path.includes('editorial-detail') || path.includes('free-mockups') || path.includes('image-editing') || path.includes('ux-ui') ? 'true' : 'false'}"
                   >
                     <div class="flex items-center gap-2.5">
                       <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
@@ -692,17 +703,24 @@ import { applyTranslations, bindToggleEvents, updateToggles } from '/shared/i18n
                       </svg>
                       <span class="font-title text-sm tracking-tight" data-i18n="nav.image_editing">Design</span>
                     </div>
-                    <svg id="drawer-imgedit-chevron" class="w-3.5 h-3.5 text-slate-400 transition-transform duration-200 ${path.includes('edited-images') || path.includes('product-project') || path.includes('free-mockups') || path.includes('image-editing') || path.includes('ux-ui') ? 'rotate-180 text-emerald-400' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                    <svg id="drawer-imgedit-chevron" class="w-3.5 h-3.5 text-slate-400 transition-transform duration-200 ${path.includes('edited-images') || path.includes('product-project') || path.includes('editorial-design') || path.includes('editorial-detail') || path.includes('free-mockups') || path.includes('image-editing') || path.includes('ux-ui') ? 'rotate-180 text-emerald-400' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
 
-                  <div id="drawer-imgedit-sublist" class="pl-4 pr-1 pt-1 space-y-1 ${path.includes('edited-images') || path.includes('product-project') || path.includes('free-mockups') || path.includes('image-editing') || path.includes('ux-ui') ? '' : 'hidden'}">
+                  <div id="drawer-imgedit-sublist" class="pl-4 pr-1 pt-1 space-y-1 ${path.includes('edited-images') || path.includes('product-project') || path.includes('editorial-design') || path.includes('editorial-detail') || path.includes('free-mockups') || path.includes('image-editing') || path.includes('ux-ui') ? '' : 'hidden'}">
                     <a href="edited-images.html" class="flex items-center gap-2.5 px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-[#0f1924] transition-all ${path.includes('edited-images') || path.includes('product-project') ? 'bg-[#0f1924] text-emerald-300 font-medium' : ''}">
                       <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
                       </svg>
-                      <span class="font-title text-sm tracking-tight" data-i18n="nav.edited_images">Product design</span>
+                      <span class="font-title text-sm tracking-tight" data-i18n="nav.edited_images">Brand design</span>
+                    </a>
+
+                    <a href="editorial-design.html" class="flex items-center gap-2.5 px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-[#0f1924] transition-all ${path.includes('editorial-design') || path.includes('editorial-detail') ? 'bg-[#0f1924] text-teal-300 font-medium' : ''}">
+                      <svg class="w-4 h-4 text-teal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                      </svg>
+                      <span class="font-title text-sm tracking-tight" data-i18n="nav.editorial_design">Editorial design</span>
                     </a>
 
                     <a href="free-mockups.html" class="flex items-center gap-2.5 px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-[#0f1924] transition-all ${path.includes('free-mockups') ? 'bg-[#0f1924] text-cyan-300 font-medium' : ''}">
@@ -814,7 +832,7 @@ import { applyTranslations, bindToggleEvents, updateToggles } from '/shared/i18n
               <span class="text-slate-600">·</span>
               <a href="video-editing.html" class="font-title text-sm ${path.includes('video-editing') ? 'text-teal-300 font-medium' : 'text-slate-400 hover:text-teal-300'} transition-colors" data-i18n="nav.video_editing">Video Editing</a>
               <span class="text-slate-600">·</span>
-              <span class="font-title text-sm text-slate-400"><span data-i18n="nav.image_editing">Design</span> (<a href="edited-images.html" class="hover:text-teal-300 transition-colors ${path.includes('edited-images') || path.includes('product-project') ? 'text-teal-300 font-medium' : ''}"><span data-i18n="nav.edited_images">Product design</span></a>, <a href="free-mockups.html" class="hover:text-teal-300 transition-colors ${path.includes('free-mockups') ? 'text-teal-300 font-medium' : ''}"><span data-i18n="nav.free_mockups">Free Mockups</span></a>, <a href="ux-ui.html" class="hover:text-teal-300 transition-colors ${activeKey === 'ux-ui' || path.includes('ux-ui') ? 'text-teal-300 font-medium' : ''}"><span data-i18n="nav.ux_ui">UX/UI</span></a>)</span>
+              <span class="font-title text-sm text-slate-400"><span data-i18n="nav.image_editing">Design</span> (<a href="edited-images.html" class="hover:text-teal-300 transition-colors ${path.includes('edited-images') || path.includes('product-project') ? 'text-teal-300 font-medium' : ''}"><span data-i18n="nav.edited_images">Brand design</span></a>, <a href="editorial-design.html" class="hover:text-teal-300 transition-colors ${path.includes('editorial-design') || path.includes('editorial-detail') ? 'text-teal-300 font-medium' : ''}"><span data-i18n="nav.editorial_design">Editorial design</span></a>, <a href="free-mockups.html" class="hover:text-teal-300 transition-colors ${path.includes('free-mockups') ? 'text-teal-300 font-medium' : ''}"><span data-i18n="nav.free_mockups">Free Mockups</span></a>, <a href="ux-ui.html" class="hover:text-teal-300 transition-colors ${activeKey === 'ux-ui' || path.includes('ux-ui') ? 'text-teal-300 font-medium' : ''}"><span data-i18n="nav.ux_ui">UX/UI</span></a>)</span>
             </div>
             <div class="flex items-center gap-3">
               <span class="font-title text-xs uppercase tracking-wider text-teal-400/80 font-semibold" data-i18n="footer.photo_label">Photography Projects:</span>

@@ -171,297 +171,486 @@
     {
       "id": "project-01",
       "index": "01",
-      "url": "/assets/product-design/project-01.jpg",
-      "thumb": "/assets/product-design/project-01.jpg",
+      "isPlaceholder": false,
+      "url": "https://iili.io/uWiSuEnv.jpg",
+      "thumb": "https://iili.io/uWiSuEnv.jpg",
       "title": {
-        "en": "Arco Task Lamp",
-        "pt": "Candeeiro de Secretária Arco"
+        "en": "Featured Brand Design",
+        "pt": "Projeto de Design de Marca"
       },
       "category": {
-        "en": "Lighting",
-        "pt": "Iluminação"
+        "en": "Brand Identity",
+        "pt": "Identidade de Marca"
       },
       "year": "2026",
       "role": {
-        "en": "Industrial Design & Concept",
-        "pt": "Design Industrial e Conceito"
+        "en": "Brand Design",
+        "pt": "Design de Marca"
       },
       "materials": {
-        "en": "Anodized aluminum, opal diffuser, braided fabric cable",
-        "pt": "Alumínio anodizado, difusor opalino, cabo em tecido entrançado"
+        "en": "Visual identity, typography, color system, motion asset",
+        "pt": "Identidade visual, tipografia, sistema de cor e animação"
       },
-      "dimensions": "420 × 140 × 310 mm",
-      "weight": "1.6 kg",
+      "dimensions": "—",
+      "weight": "—",
       "finish": {
-        "en": "Bead-blasted matte titanium",
-        "pt": "Titânio mate jateado"
+        "en": "Digital & Print-Ready Assets",
+        "pt": "Ativos Digitais e para Impressão"
       },
       "description": {
-        "en": "A quiet architectural desk lamp designed to cast a focused pool of warm light across reading and sketching surfaces without visual glare.",
-        "pt": "Um candeeiro de secretária arquitetónico e discreto, concebido para projetar uma luz quente e focada sobre áreas de leitura e desenho sem encandeamento."
+        "en": "A brand design showcase bringing together key static identity visuals and an animated presentation piece.",
+        "pt": "Um projeto de design de marca que reúne peças estáticas de identidade visual e uma apresentação animada."
       },
       "overview": {
-        "en": "This placeholder case study outlines a minimalist task lamp built around a single extruded square-tube arm and a pivoting cylindrical shade. Every proportion favors visual calm on a busy studio desk, hiding fasteners internally so the silhouette reads as two intersecting planes and a point of light.",
-        "pt": "Este estudo de caso reservado apresenta um candeeiro minimalista construído em torno de um único braço de secção quadrada extrudida e um refletor cilíndrico articulado. Cada proporção privilegia a serenidade visual numa secretária de trabalho, ocultando fixações internas para uma silhueta limpa."
+        "en": "This featured brand design project presents the core visual language, graphic compositions, and motion direction together on one dedicated page. Click any visual below to inspect it in full size.",
+        "pt": "Este projeto em destaque de design de marca apresenta a linguagem visual, as composições gráficas e a direção de movimento numa página dedicada. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro."
       },
       "goals": {
         "en": [
-          "Eliminate visible hardware and glare while preserving a wide, even reading cone.",
-          "Achieve effortless single-hand head adjustment using a damped friction hinge.",
-          "Design for disassembly so the LED module, diffuser, and cable can be serviced or recycled."
+          "Establish a cohesive and recognizable visual identity across static and animated formats.",
+          "Balance strong typographic hierarchy with clean spacing and adaptable compositions.",
+          "Present both high-resolution stills and motion work cleanly in one project view."
         ],
         "pt": [
-          "Eliminar ferragens visíveis e encandeamento mantendo um foco de leitura amplo e uniforme.",
-          "Permitir ajuste suave com uma só mão através de uma dobradiça de fricção amortecida.",
-          "Conceber para desmontagem fácil, permitindo reparar ou reciclar o módulo LED, difusor e cabo."
+          "Estabelecer uma identidade visual coesa e reconhecível em formatos estáticos e animados.",
+          "Equilibrar hierarquia tipográfica forte com espaçamento limpo e composições adaptáveis.",
+          "Apresentar imagens de alta resolução e trabalho em movimento numa só vista de projeto."
         ]
       },
       "process": {
-        "en": "Early placeholder notes cover cardboard proportion tests, quick CAD massing studies for base stability, and light-temperature evaluations comparing 2700K and 3000K optics. Replace this section with your real sketches, prototypes, and production notes.",
-        "pt": "As notas iniciais abrangem testes de proporção em cartão, estudos rápidos de massa em CAD para estabilidade da base e avaliações de temperatura de cor entre 2700K e 3000K. Substitua esta secção pelos seus esboços, protótipos e notas reais."
+        "en": "Developed through visual exploration, composition studies, and motion testing. All four project pieces are included in the gallery above — including the animated showcase.",
+        "pt": "Desenvolvido através de exploração visual, estudos de composição e testes de movimento. As quatro peças do projeto estão incluídas na galeria acima — incluindo a apresentação animada."
       },
       "alt": {
-        "en": "Minimalist anodized aluminum desk lamp product design placeholder",
-        "pt": "Imagem de espaço reservado de candeeiro de secretária minimalista em alumínio anodizado"
+        "en": "Featured brand design cover visual",
+        "pt": "Imagem principal do projeto de design de marca"
       },
-      "width": 1200,
-      "height": 900
+      "gallery": [
+        {
+          "url": "https://iili.io/uWiSuEnv.jpg",
+          "thumb": "https://iili.io/uWiSuEnv.jpg",
+          "alt": {
+            "en": "Brand design visual 01",
+            "pt": "Visual de design de marca 01"
+          }
+        },
+        {
+          "url": "https://iili.io/KTbwScAz.jpg",
+          "thumb": "https://iili.io/KTbwScAz.jpg",
+          "alt": {
+            "en": "Brand design visual 02",
+            "pt": "Visual de design de marca 02"
+          }
+        },
+        {
+          "url": "https://iili.io/75QXb5ED.jpg",
+          "thumb": "https://iili.io/75QXb5ED.jpg",
+          "alt": {
+            "en": "Brand design visual 03",
+            "pt": "Visual de design de marca 03"
+          }
+        },
+        {
+          "url": "https://iili.io/7rmYafFJ.gif",
+          "thumb": "https://iili.io/7rmYafFJ.gif",
+          "alt": {
+            "en": "Brand design animated showcase",
+            "pt": "Apresentação animada de design de marca"
+          }
+        }
+      ]
     },
     {
       "id": "project-02",
       "index": "02",
-      "url": "/assets/product-design/project-02.jpg",
-      "thumb": "/assets/product-design/project-02.jpg",
+      "isPlaceholder": false,
+      "url": "https://iili.io/eJMcrwL7.jpg",
+      "thumb": "https://iili.io/eJMcrwL7.jpg",
       "title": {
-        "en": "Kuro Pour-Over Set",
-        "pt": "Conjunto de Café Kuro"
+        "en": "Brand Design Project 02",
+        "pt": "Projeto de Design de Marca 02"
       },
       "category": {
-        "en": "Tabletop",
-        "pt": "Mesa"
+        "en": "Brand Identity",
+        "pt": "Identidade de Marca"
       },
       "year": "2026",
       "role": {
-        "en": "Object Design & Prototyping",
-        "pt": "Design de Objeto e Prototipagem"
+        "en": "Brand Design",
+        "pt": "Design de Marca"
       },
       "materials": {
-        "en": "Wheel-thrown stoneware, satin charcoal mineral glaze",
-        "pt": "Grés moldado à roda, vidrado mineral antracite acetinado"
+        "en": "Visual identity, graphic assets, typography & brand visuals",
+        "pt": "Identidade visual, ativos gráficos, tipografia e visuais de marca"
       },
-      "dimensions": "165 × 115 × 195 mm",
-      "weight": "680 g",
+      "dimensions": "—",
+      "weight": "—",
       "finish": {
-        "en": "Raw matte exterior, gloss food-safe interior",
-        "pt": "Exterior mate cru, interior vidrado brilhante próprio para alimentos"
+        "en": "Digital & Print-Ready Assets",
+        "pt": "Ativos Digitais e para Impressão"
       },
       "description": {
-        "en": "A two-piece ceramic pour-over carafe and matching tumbler shaped for slow morning rituals, heat retention, and a balanced one-handed pour.",
-        "pt": "Uma garrafa de café em cerâmica de duas peças e copo a combinar, moldados para rituais matinais calmos, retenção de calor e um verter equilibrado."
+        "en": "A brand design project presenting four curated identity visuals and graphic applications together in one dedicated showcase.",
+        "pt": "Um projeto de design de marca que reúne quatro visuais selecionados de identidade e aplicações gráficas numa apresentação dedicada."
       },
       "overview": {
-        "en": "This placeholder case study explores tactile ceramic geometry where the conical dripper nests seamlessly into the carafe shoulder. Fine throwing ribs along the matte body improve dry grip while the thick stoneware foot protects tabletop surfaces from thermal shock.",
-        "pt": "Este estudo de caso reservado explora uma geometria cerâmica tátil na qual o filtro cónico encaixa perfeitamente no ombro da garrafa. Estrias sutis no corpo mate melhoram a aderência, enquanto a base espessa protege as superfícies da mesa."
+        "en": "This brand design project brings together the core visual compositions, identity pieces, and supporting graphics on one page. Click any visual below to inspect it in full size with zoom and pan.",
+        "pt": "Este projeto de design de marca reúne as composições visuais principais, peças de identidade e gráficos de apoio numa só página. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro com zoom e deslocamento."
       },
       "goals": {
         "en": [
-          "Ensure a clean, drip-free spout contour verified across slow and steady pour angles.",
-          "Nest the dripper, carafe, and tumbler cleanly for compact everyday kitchen storage.",
-          "Balance glaze texture between natural stoneware warmth and stain resistance."
+          "Build a cohesive visual language across all brand touchpoints and graphic compositions.",
+          "Maintain crisp clarity and balanced hierarchy across digital and print-oriented formats.",
+          "Present every final visual together in one clean, inspectable gallery view."
         ],
         "pt": [
-          "Garantir um bico limpo e sem pingos validado em diferentes ângulos de serviço.",
-          "Permitir arrumação compacta encaixando filtro, garrafa e copo com precisão.",
-          "Equilibrar a textura mineral mate com resistência a manchas no uso diário."
+          "Construir uma linguagem visual coesa em todos os pontos de contacto e composições gráficas.",
+          "Manter clareza nítida e hierarquia equilibrada em formatos digitais e de impressão.",
+          "Apresentar todos os visuais finais juntos numa galeria limpa e fácil de inspecionar."
         ]
       },
       "process": {
-        "en": "Placeholder development log includes spout-curve tests, handle ergonomics for varied grip sizes, and kiln shrinkage measurements for dripper-to-rim tolerances. Adapt this copy later with final firing photos and workshop stories.",
-        "pt": "O registo inclui testes de curvatura do bico, ergonomia da pega e medições de retração em forno para tolerâncias entre filtro e garrafa. Adapte este texto com fotografias e notas reais da oficina."
+        "en": "Developed through concept exploration, visual refinement, and layout testing. All four project visuals are included in the gallery above.",
+        "pt": "Desenvolvido através de exploração de conceito, refinamento visual e testes de composição. Os quatro visuais do projeto estão incluídos na galeria acima."
       },
       "alt": {
-        "en": "Matte charcoal ceramic pour-over carafe and tumbler product design placeholder",
-        "pt": "Imagem de espaço reservado de garrafa e copo em cerâmica cinza-escura mate"
+        "en": "Brand design project 02 cover visual",
+        "pt": "Imagem principal do projeto de design de marca 02"
       },
-      "width": 1200,
-      "height": 900
+      "gallery": [
+        {
+          "url": "https://iili.io/eJMcrwL7.jpg",
+          "thumb": "https://iili.io/eJMcrwL7.jpg",
+          "alt": {
+            "en": "Brand design 02 visual 01",
+            "pt": "Visual de design de marca 02 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/nL4nCQEh.png",
+          "thumb": "https://iili.io/nL4nCQEh.png",
+          "alt": {
+            "en": "Brand design 02 visual 02",
+            "pt": "Visual de design de marca 02 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/RbNouuTH.png",
+          "thumb": "https://iili.io/RbNouuTH.png",
+          "alt": {
+            "en": "Brand design 02 visual 03",
+            "pt": "Visual de design de marca 02 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/KZKPbVX4.png",
+          "thumb": "https://iili.io/KZKPbVX4.png",
+          "alt": {
+            "en": "Brand design 02 visual 04",
+            "pt": "Visual de design de marca 02 — 04"
+          }
+        }
+      ]
     },
     {
       "id": "project-03",
       "index": "03",
-      "url": "/assets/product-design/project-03.jpg",
-      "thumb": "/assets/product-design/project-03.jpg",
+      "isPlaceholder": false,
+      "url": "https://iili.io/wz4WLHyB.jpg",
+      "thumb": "https://iili.io/wz4WLHyB.jpg",
       "title": {
-        "en": "Dial 01 Audio Controller",
-        "pt": "Controlador de Áudio Dial 01"
+        "en": "Brand Design Project 03",
+        "pt": "Projeto de Design de Marca 03"
       },
       "category": {
-        "en": "Hardware",
-        "pt": "Hardware"
+        "en": "Brand Identity",
+        "pt": "Identidade de Marca"
       },
       "year": "2026",
       "role": {
-        "en": "Industrial Design & Tactile UX",
-        "pt": "Design Industrial e UX Tátil"
+        "en": "Brand Design",
+        "pt": "Design de Marca"
       },
       "materials": {
-        "en": "CNC-machined aluminum, matte anodized top cap, weighted steel core",
-        "pt": "Alumínio maquinado CNC, tampa anodizada mate, núcleo em aço pesado"
+        "en": "Visual identity, graphic assets, typography & brand visuals",
+        "pt": "Identidade visual, ativos gráficos, tipografia e visuais de marca"
       },
-      "dimensions": "72 × 72 × 28 mm",
-      "weight": "420 g",
+      "dimensions": "—",
+      "weight": "—",
       "finish": {
-        "en": "Diamond-knurled perimeter, satin obsidian face",
-        "pt": "Recartilhado losangular lateral, face obsidiana acetinada"
+        "en": "Digital & Print-Ready Assets",
+        "pt": "Ativos Digitais e para Impressão"
       },
       "description": {
-        "en": "A dedicated desktop volume and timeline dial giving physical precision and quiet feedback to music listening and video editing workflows.",
-        "pt": "Um botão dedicado de volume e linha de tempo para secretária, oferecendo precisão física e resposta silenciosa em áudio e edição de vídeo."
+        "en": "A brand design project presenting five curated identity visuals and graphic applications together in one dedicated showcase.",
+        "pt": "Um projeto de design de marca que reúne cinco visuais selecionados de identidade e aplicações gráficas numa apresentação dedicada."
       },
       "overview": {
-        "en": "This placeholder case study imagines replacing tiny on-screen sliders with a single weighted rotary control. A low chamfered skirt keeps the dial planted on the desk, while a crisp engraved index mark communicates relative position even in dim room lighting.",
-        "pt": "Este estudo de caso reservado propõe substituir pequenos cursores no ecrã por um único controlador rotativo com peso calibrado. A saia chanfrada mantém a peça estável na mesa e a marca gravada indica a posição mesmo com pouca luz."
+        "en": "This brand design project brings together the core visual compositions, identity pieces, and supporting graphics on one page. Click any visual below to inspect it in full size with zoom and pan.",
+        "pt": "Este projeto de design de marca reúne as composições visuais principais, peças de identidade e gráficos de apoio numa só página. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro com zoom e deslocamento."
       },
       "goals": {
         "en": [
-          "Deliver zero-slip finger tracking with fine diamond knurling along the outer ring.",
-          "Anchor the base cleanly with internal steel ballast and a micro-suction silicone pad.",
-          "Simplify interaction to rotation, single tap mute, and double tap track skip."
+          "Build a cohesive visual language across all brand touchpoints and graphic compositions.",
+          "Maintain crisp clarity and balanced hierarchy across digital and print-oriented formats.",
+          "Present every final visual together in one clean, inspectable gallery view."
         ],
         "pt": [
-          "Oferecer controlo antiderrapante através de recartilhado fino em todo o aro exterior.",
-          "Ancorar a base com lastro interno em aço e base em silicone discreta.",
-          "Simplificar a interação para rotação, clique único para silêncio e duplo para avançar."
+          "Construir uma linguagem visual coesa em todos os pontos de contacto e composições gráficas.",
+          "Manter clareza nítida e hierarquia equilibrada em formatos digitais e de impressão.",
+          "Apresentar todos os visuais finais juntos numa galeria limpa e fácil de inspecionar."
         ]
       },
       "process": {
-        "en": "Placeholder notes outline knurl-pitch sampling, rotary encoder torque comparisons, and chamfer angle tuning to feel comfortable during long editing sessions. Replace with your final hardware renders or workshop photos.",
-        "pt": "As notas reservadas detalham amostras de recartilhado, comparações de binário do encoder rotativo e ajustes do chanfro para conforto prolongado. Substitua pelas suas fotografias ou renders finais."
+        "en": "Developed through concept exploration, visual refinement, and layout testing. All five project visuals are included in the gallery above.",
+        "pt": "Desenvolvido através de exploração de conceito, refinamento visual e testes de composição. Os cinco visuais do projeto estão incluídos na galeria acima."
       },
       "alt": {
-        "en": "Brushed aluminum and matte black rotary audio dial product design placeholder",
-        "pt": "Imagem de espaço reservado de controlador rotativo de áudio em alumínio escovado e preto mate"
+        "en": "Brand design project 03 cover visual",
+        "pt": "Imagem principal do projeto de design de marca 03"
       },
-      "width": 1200,
-      "height": 900
+      "gallery": [
+        {
+          "url": "https://iili.io/wz4WLHyB.jpg",
+          "thumb": "https://iili.io/wz4WLHyB.jpg",
+          "alt": {
+            "en": "Brand design 03 visual 01",
+            "pt": "Visual de design de marca 03 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/TZ9k5pj7.png",
+          "thumb": "https://iili.io/TZ9k5pj7.png",
+          "alt": {
+            "en": "Brand design 03 visual 02",
+            "pt": "Visual de design de marca 03 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/h3sHZ659.png",
+          "thumb": "https://iili.io/h3sHZ659.png",
+          "alt": {
+            "en": "Brand design 03 visual 03",
+            "pt": "Visual de design de marca 03 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/SqegLDdv.png",
+          "thumb": "https://iili.io/SqegLDdv.png",
+          "alt": {
+            "en": "Brand design 03 visual 04",
+            "pt": "Visual de design de marca 03 — 04"
+          }
+        },
+        {
+          "url": "https://iili.io/n2M12tby.png",
+          "thumb": "https://iili.io/n2M12tby.png",
+          "alt": {
+            "en": "Brand design 03 visual 05",
+            "pt": "Visual de design de marca 03 — 05"
+          }
+        }
+      ]
     },
     {
       "id": "project-04",
       "index": "04",
-      "url": "/assets/product-design/project-04.jpg",
-      "thumb": "/assets/product-design/project-04.jpg",
+      "isPlaceholder": false,
+      "url": "https://iili.io/c7vgU861.jpg",
+      "thumb": "https://iili.io/c7vgU861.jpg",
       "title": {
-        "en": "Vessel No. 04 Packaging",
-        "pt": "Embalagem Frasco N.º 04"
+        "en": "Brand Design Project 04",
+        "pt": "Projeto de Design de Marca 04"
       },
       "category": {
-        "en": "Packaging",
-        "pt": "Embalagem"
+        "en": "Brand Identity",
+        "pt": "Identidade de Marca"
       },
       "year": "2026",
       "role": {
-        "en": "Structural Packaging & Print",
-        "pt": "Embalagem Estrutural e Impressão"
+        "en": "Brand Design",
+        "pt": "Design de Marca"
       },
       "materials": {
-        "en": "Uncoated recycled cotton board, frosted amber glass, natural cork",
-        "pt": "Cartão reciclado de algodão não revestido, vidro âmbar fosco, cortiça natural"
+        "en": "Visual identity, graphic assets, typography & brand visuals",
+        "pt": "Identidade visual, ativos gráficos, tipografia e visuais de marca"
       },
-      "dimensions": "95 × 95 × 125 mm",
-      "weight": "340 g",
+      "dimensions": "—",
+      "weight": "—",
       "finish": {
-        "en": "Blind-folded rigid box, acid-etched bottle",
-        "pt": "Caixa rígida sem cola visível, frasco fosco"
+        "en": "Digital & Print-Ready Assets",
+        "pt": "Ativos Digitais e para Impressão"
       },
       "description": {
-        "en": "Plastic-free structural packaging pairing a tactile dyed-through rigid paperboard box with a refillable frosted amber glass vessel and cork stopper.",
-        "pt": "Embalagem estrutural sem plástico que combina uma caixa rígida em papel tingido na massa com um frasco recarregável de vidro âmbar fosco e rolha de cortiça."
+        "en": "A brand design project presenting five curated identity visuals and graphic applications together in one dedicated showcase.",
+        "pt": "Um projeto de design de marca que reúne cinco visuais selecionados de identidade e aplicações gráficas numa apresentação dedicada."
       },
       "overview": {
-        "en": "This placeholder case study focuses on material honesty and unboxing restraint. By removing laminates, magnets, and synthetic foam inserts, the rigid outer sleeve protects the vessel solely through folded paperboard geometry and natural cork compression.",
-        "pt": "Este estudo de caso reservado foca-se na honestidade dos materiais e na contenção no ato de abrir. Sem laminações, ímanes ou espumas sintéticas, a caixa protege o frasco apenas através de geometria dobrada e cortiça natural."
+        "en": "This brand design project brings together the core visual compositions, identity pieces, and supporting graphics on one page. Click any visual below to inspect it in full size with zoom and pan.",
+        "pt": "Este projeto de design de marca reúne as composições visuais principais, peças de identidade e gráficos de apoio numa só página. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro com zoom e deslocamento."
       },
       "goals": {
         "en": [
-          "Construct a mono-material outer carton that flattens effortlessly for recycling.",
-          "Elevate sensory weight through dyed uncoated fibers and raw Portuguese cork.",
-          "Ensure snug drop protection without secondary plastic trays or wraps."
+          "Build a cohesive visual language across all brand touchpoints and graphic compositions.",
+          "Maintain crisp clarity and balanced hierarchy across digital and print-oriented formats.",
+          "Present every final visual together in one clean, inspectable gallery view."
         ],
         "pt": [
-          "Construir uma embalagem monomaterial que se achata facilmente para reciclagem.",
-          "Valorizar o toque através de fibras não revestidas e cortiça natural portuguesa.",
-          "Garantir proteção contra impacto sem tabuleiros ou películas plásticas."
+          "Construir uma linguagem visual coesa em todos os pontos de contacto e composições gráficas.",
+          "Manter clareza nítida e hierarquia equilibrada em formatos digitais e de impressão.",
+          "Apresentar todos os visuais finais juntos numa galeria limpa e fácil de inspecionar."
         ]
       },
       "process": {
-        "en": "Placeholder milestones cover dieline folding prototypes, drop-test cushioning geometry, and paper-stock opacity checks under daylight and warm interiors. Swap these notes for your final packaging proofs and supplier specs.",
-        "pt": "As etapas incluem protótipos de corte e vinco, testes de amortecimento e avaliação de opacidade dos papéis sob luz natural e quente. Substitua pelas suas provas e especificações finais."
+        "en": "Developed through concept exploration, visual refinement, and layout testing. All five project visuals are included in the gallery above.",
+        "pt": "Desenvolvido através de exploração de conceito, refinamento visual e testes de composição. Os cinco visuais do projeto estão incluídos na galeria acima."
       },
       "alt": {
-        "en": "Uncoated slate paper box and frosted amber glass vessel packaging placeholder",
-        "pt": "Imagem de espaço reservado de caixa em papel não revestido e frasco de vidro âmbar fosco"
+        "en": "Brand design project 04 cover visual",
+        "pt": "Imagem principal do projeto de design de marca 04"
       },
-      "width": 1200,
-      "height": 900
+      "gallery": [
+        {
+          "url": "https://iili.io/c7vgU861.jpg",
+          "thumb": "https://iili.io/c7vgU861.jpg",
+          "alt": {
+            "en": "Brand design 04 visual 01",
+            "pt": "Visual de design de marca 04 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/3UcBk4Cy.jpg",
+          "thumb": "https://iili.io/3UcBk4Cy.jpg",
+          "alt": {
+            "en": "Brand design 04 visual 02",
+            "pt": "Visual de design de marca 04 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/ZA5xiNrr.png",
+          "thumb": "https://iili.io/ZA5xiNrr.png",
+          "alt": {
+            "en": "Brand design 04 visual 03",
+            "pt": "Visual de design de marca 04 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/wEFb41Mk.png",
+          "thumb": "https://iili.io/wEFb41Mk.png",
+          "alt": {
+            "en": "Brand design 04 visual 04",
+            "pt": "Visual de design de marca 04 — 04"
+          }
+        },
+        {
+          "url": "https://iili.io/FZq5niDW.png",
+          "thumb": "https://iili.io/FZq5niDW.png",
+          "alt": {
+            "en": "Brand design 04 visual 05",
+            "pt": "Visual de design de marca 04 — 05"
+          }
+        }
+      ]
     },
     {
       "id": "project-05",
       "index": "05",
-      "url": "/assets/product-design/project-05.jpg",
-      "thumb": "/assets/product-design/project-05.jpg",
+      "isPlaceholder": false,
+      "url": "https://iili.io/DqBg5EFQ.jpg",
+      "thumb": "https://iili.io/DqBg5EFQ.jpg",
       "title": {
-        "en": "Field Linen Notebook & Pen",
-        "pt": "Caderno em Linho e Caneta"
+        "en": "Brand Design Project 05",
+        "pt": "Projeto de Design de Marca 05"
       },
       "category": {
-        "en": "Everyday Objects",
-        "pt": "Objetos do Quotidiano"
+        "en": "Brand Identity",
+        "pt": "Identidade de Marca"
       },
       "year": "2026",
       "role": {
-        "en": "Product & Editorial Direction",
-        "pt": "Design de Produto e Direção Editorial"
+        "en": "Brand Design",
+        "pt": "Design de Marca"
       },
       "materials": {
-        "en": "Woven bookcloth linen, 100gsm fountain-pen paper, solid brushed brass",
-        "pt": "Linho tecido para encadernação, papel 100g, latão maciço escovado"
+        "en": "Visual identity, graphic assets, typography & brand visuals",
+        "pt": "Identidade visual, ativos gráficos, tipografia e visuais de marca"
       },
-      "dimensions": "105 × 148 × 14 mm",
-      "weight": "210 g",
+      "dimensions": "—",
+      "weight": "—",
       "finish": {
-        "en": "Raw uncoated brass (patinas naturally), Smyth-sewn lay-flat binding",
-        "pt": "Latão cru (ganha pátina natural), costura que abre totalmente plana"
+        "en": "Digital & Print-Ready Assets",
+        "pt": "Ativos Digitais e para Impressão"
       },
       "description": {
-        "en": "A pocket-sized analog companion set designed to age gracefully with daily carry — pairing a lay-flat linen notebook with a compact knurled brass pen.",
-        "pt": "Um conjunto analógico de bolso pensado para envelhecer com elegância no uso diário — caderno em linho de abertura plana e caneta compacta em latão."
+        "en": "A brand design project presenting five curated identity visuals and graphic applications together in one dedicated showcase.",
+        "pt": "Um projeto de design de marca que reúne cinco visuais selecionados de identidade e aplicações gráficas numa apresentação dedicada."
       },
       "overview": {
-        "en": "This placeholder case study celebrates quiet analog tools made for uninterrupted thinking away from screens. The exposed cloth spine opens completely flat at any spread, while the solid brass barrel shifts balance slightly forward for relaxed longhand notes.",
-        "pt": "Este estudo de caso reservado celebra ferramentas analógicas criadas para pensar longe dos ecrãs. A lombada em linho abre completamente plana em qualquer página e o corpo em latão equilibra o peso para escrita prolongada."
+        "en": "This brand design project brings together the core visual compositions, identity pieces, and supporting graphics on one page. Click any visual below to inspect it in full size with zoom and pan.",
+        "pt": "Este projeto de design de marca reúne as composições visuais principais, peças de identidade e gráficos de apoio numa só página. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro com zoom e deslocamento."
       },
       "goals": {
         "en": [
-          "Open truly flat from the first to the last signature without cracking the spine.",
-          "Size the pen barrel and grip knurling to clip flush with an A6 cover.",
-          "Select fountain-pen-friendly cream stock with subtle dot-grid rulings."
+          "Build a cohesive visual language across all brand touchpoints and graphic compositions.",
+          "Maintain crisp clarity and balanced hierarchy across digital and print-oriented formats.",
+          "Present every final visual together in one clean, inspectable gallery view."
         ],
         "pt": [
-          "Abrir totalmente plano da primeira à última folha sem danificar a lombada.",
-          "Dimensionar a caneta e o recartilhado para acompanhar o formato A6.",
-          "Selecionar papel creme amigo de caneta de aparo com grelha de pontos discreta."
+          "Construir uma linguagem visual coesa em todos os pontos de contacto e composições gráficas.",
+          "Manter clareza nítida e hierarquia equilibrada em formatos digitais e de impressão.",
+          "Apresentar todos os visuais finais juntos numa galeria limpa e fácil de inspecionar."
         ]
       },
       "process": {
-        "en": "Placeholder notes include ink-bleed testing across five paper mills, binding thread durability trials, and pen weight balance mockups. Adapt this page later with real print production samples.",
-        "pt": "As notas incluem testes de absorção de tinta em vários papéis, ensaios de costura e modelos de equilíbrio da caneta. Adapte mais tarde com amostras reais de produção."
+        "en": "Developed through concept exploration, visual refinement, and layout testing. All five project visuals are included in the gallery above.",
+        "pt": "Desenvolvido através de exploração de conceito, refinamento visual e testes de composição. Os cinco visuais do projeto estão incluídos na galeria acima."
       },
       "alt": {
-        "en": "Dark linen pocket notebook and machined brass pen product design placeholder",
-        "pt": "Imagem de espaço reservado de caderno em linho escuro e caneta em latão"
+        "en": "Brand design project 05 cover visual",
+        "pt": "Imagem principal do projeto de design de marca 05"
       },
-      "width": 1200,
-      "height": 900
+      "gallery": [
+        {
+          "url": "https://iili.io/DqBg5EFQ.jpg",
+          "thumb": "https://iili.io/DqBg5EFQ.jpg",
+          "alt": {
+            "en": "Brand design 05 visual 01",
+            "pt": "Visual de design de marca 05 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/VHPa77ic.png",
+          "thumb": "https://iili.io/VHPa77ic.png",
+          "alt": {
+            "en": "Brand design 05 visual 02",
+            "pt": "Visual de design de marca 05 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/ceWy3THZ.png",
+          "thumb": "https://iili.io/ceWy3THZ.png",
+          "alt": {
+            "en": "Brand design 05 visual 03",
+            "pt": "Visual de design de marca 05 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/PcyiWYFD.png",
+          "thumb": "https://iili.io/PcyiWYFD.png",
+          "alt": {
+            "en": "Brand design 05 visual 04",
+            "pt": "Visual de design de marca 05 — 04"
+          }
+        },
+        {
+          "url": "https://iili.io/SKHoBrBV.png",
+          "thumb": "https://iili.io/SKHoBrBV.png",
+          "alt": {
+            "en": "Brand design 05 visual 05",
+            "pt": "Visual de design de marca 05 — 05"
+          }
+        }
+      ]
     },
     {
       "id": "project-06",
@@ -520,7 +709,8 @@
         "pt": "Imagem de espaço reservado de lanterna portátil em vidro fosco e grafite mate"
       },
       "width": 1200,
-      "height": 900
+      "height": 900,
+      "isPlaceholder": true
     }
   ],
   "youtube": {
@@ -597,6 +787,330 @@
     }
   },
   "photography": [
+    {
+      "url": "https://iili.io/Sr6Huf6U.jpg",
+      "thumb": "https://iili.io/Sr6Huf6U.jpg",
+      "alt": {
+        "en": "Analog photography — Film frame #01",
+        "pt": "Fotografia analógica — Fotograma #01"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/wrqAqL2o.jpg",
+      "thumb": "https://iili.io/wrqAqL2o.jpg",
+      "alt": {
+        "en": "Analog photography — Film frame #02",
+        "pt": "Fotografia analógica — Fotograma #02"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/81BvvKTq.png",
+      "thumb": "https://iili.io/81BvvKTq.png",
+      "alt": {
+        "en": "Analog photography — Film frame #03",
+        "pt": "Fotografia analógica — Fotograma #03"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/gKgQyZJC.png",
+      "thumb": "https://iili.io/gKgQyZJC.png",
+      "alt": {
+        "en": "Analog photography — Film frame #04",
+        "pt": "Fotografia analógica — Fotograma #04"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/q7NPmCXV.png",
+      "thumb": "https://iili.io/q7NPmCXV.png",
+      "alt": {
+        "en": "Analog photography — Film frame #05",
+        "pt": "Fotografia analógica — Fotograma #05"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/UfRNvrV8.png",
+      "thumb": "https://iili.io/UfRNvrV8.png",
+      "alt": {
+        "en": "Analog photography — Film frame #06",
+        "pt": "Fotografia analógica — Fotograma #06"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/esDVPDyg.png",
+      "thumb": "https://iili.io/esDVPDyg.png",
+      "alt": {
+        "en": "Analog photography — Film frame #07",
+        "pt": "Fotografia analógica — Fotograma #07"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/ZoRncvtC.png",
+      "thumb": "https://iili.io/ZoRncvtC.png",
+      "alt": {
+        "en": "Analog photography — Film frame #08",
+        "pt": "Fotografia analógica — Fotograma #08"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/oFBZHZir.png",
+      "thumb": "https://iili.io/oFBZHZir.png",
+      "alt": {
+        "en": "Analog photography — Film frame #09",
+        "pt": "Fotografia analógica — Fotograma #09"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/oFxhaPgR.png",
+      "thumb": "https://iili.io/oFxhaPgR.png",
+      "alt": {
+        "en": "Analog photography — Film frame #10",
+        "pt": "Fotografia analógica — Fotograma #10"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/X7caAiV4.png",
+      "thumb": "https://iili.io/X7caAiV4.png",
+      "alt": {
+        "en": "Analog photography — Film frame #11",
+        "pt": "Fotografia analógica — Fotograma #11"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/mQxFFwmG.png",
+      "thumb": "https://iili.io/mQxFFwmG.png",
+      "alt": {
+        "en": "Analog photography — Film frame #12",
+        "pt": "Fotografia analógica — Fotograma #12"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/kYAUmktJ.png",
+      "thumb": "https://iili.io/kYAUmktJ.png",
+      "alt": {
+        "en": "Analog photography — Film frame #13",
+        "pt": "Fotografia analógica — Fotograma #13"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/dLdzWFVJ.png",
+      "thumb": "https://iili.io/dLdzWFVJ.png",
+      "alt": {
+        "en": "Analog photography — Film frame #14",
+        "pt": "Fotografia analógica — Fotograma #14"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/WBMx4LhK.png",
+      "thumb": "https://iili.io/WBMx4LhK.png",
+      "alt": {
+        "en": "Analog photography — Film frame #15",
+        "pt": "Fotografia analógica — Fotograma #15"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/DmCcdxrA.png",
+      "thumb": "https://iili.io/DmCcdxrA.png",
+      "alt": {
+        "en": "Analog photography — Film frame #16",
+        "pt": "Fotografia analógica — Fotograma #16"
+      },
+      "category": "analogic"
+    },
+    {
+      "url": "https://iili.io/TytpGmh4.png",
+      "thumb": "https://iili.io/TytpGmh4.png",
+      "alt": {
+        "en": "Digital photography — Capture #01",
+        "pt": "Fotografia digital — Registo #01"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/yRjwCqha.png",
+      "thumb": "https://iili.io/yRjwCqha.png",
+      "alt": {
+        "en": "Digital photography — Capture #02",
+        "pt": "Fotografia digital — Registo #02"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/4FYyVAyV.png",
+      "thumb": "https://iili.io/4FYyVAyV.png",
+      "alt": {
+        "en": "Digital photography — Capture #03",
+        "pt": "Fotografia digital — Registo #03"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/4WFPTvq6.png",
+      "thumb": "https://iili.io/4WFPTvq6.png",
+      "alt": {
+        "en": "Digital photography — Capture #04",
+        "pt": "Fotografia digital — Registo #04"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/fP8k8zZf.png",
+      "thumb": "https://iili.io/fP8k8zZf.png",
+      "alt": {
+        "en": "Digital photography — Capture #05",
+        "pt": "Fotografia digital — Registo #05"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/o8mCs8wQ.png",
+      "thumb": "https://iili.io/o8mCs8wQ.png",
+      "alt": {
+        "en": "Digital photography — Capture #06",
+        "pt": "Fotografia digital — Registo #06"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/cG1RzaPU.png",
+      "thumb": "https://iili.io/cG1RzaPU.png",
+      "alt": {
+        "en": "Digital photography — Capture #07",
+        "pt": "Fotografia digital — Registo #07"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/CMB1Af8a.png",
+      "thumb": "https://iili.io/CMB1Af8a.png",
+      "alt": {
+        "en": "Digital photography — Capture #08",
+        "pt": "Fotografia digital — Registo #08"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/1Cwo6xid.png",
+      "thumb": "https://iili.io/1Cwo6xid.png",
+      "alt": {
+        "en": "Digital photography — Capture #09",
+        "pt": "Fotografia digital — Registo #09"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/MPu63yFy.png",
+      "thumb": "https://iili.io/MPu63yFy.png",
+      "alt": {
+        "en": "Digital photography — Capture #10",
+        "pt": "Fotografia digital — Registo #10"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/37SDCub6.png",
+      "thumb": "https://iili.io/37SDCub6.png",
+      "alt": {
+        "en": "Digital photography — Capture #11",
+        "pt": "Fotografia digital — Registo #11"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/owex93Gf.png",
+      "thumb": "https://iili.io/owex93Gf.png",
+      "alt": {
+        "en": "Digital photography — Capture #12",
+        "pt": "Fotografia digital — Registo #12"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/9bFDBVSf.png",
+      "thumb": "https://iili.io/9bFDBVSf.png",
+      "alt": {
+        "en": "Digital photography — Capture #13",
+        "pt": "Fotografia digital — Registo #13"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/nV4PYWG9.png",
+      "thumb": "https://iili.io/nV4PYWG9.png",
+      "alt": {
+        "en": "Digital photography — Capture #14",
+        "pt": "Fotografia digital — Registo #14"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/F2PGHUGQ.png",
+      "thumb": "https://iili.io/F2PGHUGQ.png",
+      "alt": {
+        "en": "Digital photography — Capture #15",
+        "pt": "Fotografia digital — Registo #15"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/kw87TBCn.png",
+      "thumb": "https://iili.io/kw87TBCn.png",
+      "alt": {
+        "en": "Digital photography — Capture #16",
+        "pt": "Fotografia digital — Registo #16"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/W5FVust4.png",
+      "thumb": "https://iili.io/W5FVust4.png",
+      "alt": {
+        "en": "Digital photography — Capture #17",
+        "pt": "Fotografia digital — Registo #17"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/LE1z5vtD.png",
+      "thumb": "https://iili.io/LE1z5vtD.png",
+      "alt": {
+        "en": "Digital photography — Capture #18",
+        "pt": "Fotografia digital — Registo #18"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/Czbc4Eki.png",
+      "thumb": "https://iili.io/Czbc4Eki.png",
+      "alt": {
+        "en": "Digital photography — Capture #19",
+        "pt": "Fotografia digital — Registo #19"
+      },
+      "category": "digital"
+    },
+    {
+      "url": "https://iili.io/AkYXZWJi.png",
+      "thumb": "https://iili.io/AkYXZWJi.png",
+      "alt": {
+        "en": "Digital photography — Capture #20",
+        "pt": "Fotografia digital — Registo #20"
+      },
+      "category": "digital"
+    },
     {
       "url": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_0bd1a5f243c0f32b13de005665e2bc65.jpg",
       "thumb": "https://photos.gurushots.com/unsafe/0x0/970a881300de2a75cf6e09bc4cfdac35/3_0bd1a5f243c0f32b13de005665e2bc65.jpg",
@@ -4023,6 +4537,544 @@
         "en": "Placeholder notes ready to be adapted with final widescreen captures and design rationale.",
         "pt": "Notas de espaço reservado prontas a adaptar com capturas finais e justificação de design."
       }
+    }
+  ],
+  "editorial-design-projects": [
+    {
+      "id": "editorial-01",
+      "index": "01",
+      "isPlaceholder": false,
+      "url": "https://iili.io/TmbgCGBd.jpg",
+      "thumb": "https://iili.io/TmbgCGBd.jpg",
+      "title": {
+        "en": "Featured Editorial Design",
+        "pt": "Projeto de Design Editorial"
+      },
+      "category": {
+        "en": "Editorial & Print",
+        "pt": "Editorial e Impressão"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Editorial Design",
+        "pt": "Design Editorial"
+      },
+      "format": {
+        "en": "Print & Digital Publication",
+        "pt": "Publicação Impressa e Digital"
+      },
+      "dimensions": "—",
+      "pages": "—",
+      "paper": {
+        "en": "Uncoated Editorial Stock",
+        "pt": "Papel Editorial Não Revestido"
+      },
+      "description": {
+        "en": "A featured editorial design showcase bringing together seven spreads, layouts, and publication visuals in one dedicated page.",
+        "pt": "Um projeto em destaque de design editorial que reúne sete páginas, paginações e visuais de publicação numa só página dedicada."
+      },
+      "overview": {
+        "en": "This editorial design project presents the typography, grid rhythm, imagery pacing, and layout compositions together in one clean showcase. Click any visual below to inspect it in full size with zoom and pan.",
+        "pt": "Este projeto de design editorial apresenta a tipografia, o ritmo da grelha, o equilíbrio das imagens e as composições de paginação numa só apresentação. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro com zoom e deslocamento."
+      },
+      "goals": {
+        "en": [
+          "Establish a clear typographic hierarchy and comfortable reading cadence across spreads.",
+          "Balance generous negative space with expressive photography and print compositions.",
+          "Present all seven final publication visuals cleanly for full-size inspection."
+        ],
+        "pt": [
+          "Estabelecer uma hierarquia tipográfica clara e um ritmo de leitura confortável.",
+          "Equilibrar espaço negativo generoso com fotografia expressiva e composição gráfica.",
+          "Apresentar os sete visuais finais de forma limpa para inspeção em ecrã inteiro."
+        ]
+      },
+      "process": {
+        "en": "Developed through grid exploration, typographic pairing, pacing tests, and visual refinement. All seven project visuals are included in the gallery above.",
+        "pt": "Desenvolvido através de exploração de grelhas, combinação tipográfica, testes de ritmo e refinamento visual. Os sete visuais do projeto estão incluídos na galeria acima."
+      },
+      "alt": {
+        "en": "Featured editorial design cover visual",
+        "pt": "Imagem principal do projeto de design editorial"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/TmbgCGBd.jpg",
+          "thumb": "https://iili.io/TmbgCGBd.jpg",
+          "alt": {
+            "en": "Editorial design visual 01",
+            "pt": "Visual de design editorial 01"
+          }
+        },
+        {
+          "url": "https://iili.io/rP7P6mUp.jpg",
+          "thumb": "https://iili.io/rP7P6mUp.jpg",
+          "alt": {
+            "en": "Editorial design visual 02",
+            "pt": "Visual de design editorial 02"
+          }
+        },
+        {
+          "url": "https://iili.io/r2YFjz9F.jpg",
+          "thumb": "https://iili.io/r2YFjz9F.jpg",
+          "alt": {
+            "en": "Editorial design visual 03",
+            "pt": "Visual de design editorial 03"
+          }
+        },
+        {
+          "url": "https://iili.io/Dp5jW1y9.jpg",
+          "thumb": "https://iili.io/Dp5jW1y9.jpg",
+          "alt": {
+            "en": "Editorial design visual 04",
+            "pt": "Visual de design editorial 04"
+          }
+        },
+        {
+          "url": "https://iili.io/qAhpWpE3.jpg",
+          "thumb": "https://iili.io/qAhpWpE3.jpg",
+          "alt": {
+            "en": "Editorial design visual 05",
+            "pt": "Visual de design editorial 05"
+          }
+        },
+        {
+          "url": "https://iili.io/Nw5fmbqS.png",
+          "thumb": "https://iili.io/Nw5fmbqS.png",
+          "alt": {
+            "en": "Editorial design visual 06",
+            "pt": "Visual de design editorial 06"
+          }
+        },
+        {
+          "url": "https://iili.io/qtvaQqBC.jpg",
+          "thumb": "https://iili.io/qtvaQqBC.jpg",
+          "alt": {
+            "en": "Editorial design visual 07",
+            "pt": "Visual de design editorial 07"
+          }
+        }
+      ]
+    },
+    {
+      "id": "editorial-02",
+      "index": "02",
+      "isPlaceholder": false,
+      "url": "https://iili.io/Tf75i4Zr.jpg",
+      "thumb": "https://iili.io/Tf75i4Zr.jpg",
+      "title": {
+        "en": "Editorial Design Project 02",
+        "pt": "Projeto de Design Editorial 02"
+      },
+      "category": {
+        "en": "Editorial & Print",
+        "pt": "Editorial e Impressão"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Editorial Design",
+        "pt": "Design Editorial"
+      },
+      "format": {
+        "en": "Print & Digital Publication",
+        "pt": "Publicação Impressa e Digital"
+      },
+      "dimensions": "—",
+      "pages": "—",
+      "paper": {
+        "en": "Uncoated Editorial Stock",
+        "pt": "Papel Editorial Não Revestido"
+      },
+      "description": {
+        "en": "An editorial design project presenting six curated spreads, layouts, and publication visuals together in one dedicated page.",
+        "pt": "Um projeto de design editorial que reúne seis páginas, paginações e visuais de publicação numa só página dedicada."
+      },
+      "overview": {
+        "en": "This editorial design project brings together typography, grid rhythm, imagery pacing, and layout compositions in one clean showcase. Click any visual below to inspect it in full size with zoom and pan.",
+        "pt": "Este projeto de design editorial reúne tipografia, ritmo de grelha, equilíbrio das imagens e composições de paginação numa só apresentação. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro com zoom e deslocamento."
+      },
+      "goals": {
+        "en": [
+          "Establish a clear typographic hierarchy and comfortable reading cadence across spreads.",
+          "Balance generous negative space with expressive photography and print compositions.",
+          "Present all six final publication visuals cleanly for full-size inspection."
+        ],
+        "pt": [
+          "Estabelecer uma hierarquia tipográfica clara e um ritmo de leitura confortável.",
+          "Equilibrar espaço negativo generoso com fotografia expressiva e composição gráfica.",
+          "Apresentar os seis visuais finais de forma limpa para inspeção em ecrã inteiro."
+        ]
+      },
+      "process": {
+        "en": "Developed through grid exploration, typographic pairing, pacing tests, and visual refinement. All six project visuals are included in the gallery above.",
+        "pt": "Desenvolvido através de exploração de grelhas, combinação tipográfica, testes de ritmo e refinamento visual. Os seis visuais do projeto estão incluídos na galeria acima."
+      },
+      "alt": {
+        "en": "Editorial design project 02 cover visual",
+        "pt": "Imagem principal do projeto de design editorial 02"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/Tf75i4Zr.jpg",
+          "thumb": "https://iili.io/Tf75i4Zr.jpg",
+          "alt": {
+            "en": "Editorial design 02 visual 01",
+            "pt": "Visual de design editorial 02 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/ej3Pv29L.jpg",
+          "thumb": "https://iili.io/ej3Pv29L.jpg",
+          "alt": {
+            "en": "Editorial design 02 visual 02",
+            "pt": "Visual de design editorial 02 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/yNLoTKrC.jpg",
+          "thumb": "https://iili.io/yNLoTKrC.jpg",
+          "alt": {
+            "en": "Editorial design 02 visual 03",
+            "pt": "Visual de design editorial 02 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/aUtzYhzB.jpg",
+          "thumb": "https://iili.io/aUtzYhzB.jpg",
+          "alt": {
+            "en": "Editorial design 02 visual 04",
+            "pt": "Visual de design editorial 02 — 04"
+          }
+        },
+        {
+          "url": "https://iili.io/CdjGz5xy.jpg",
+          "thumb": "https://iili.io/CdjGz5xy.jpg",
+          "alt": {
+            "en": "Editorial design 02 visual 05",
+            "pt": "Visual de design editorial 02 — 05"
+          }
+        },
+        {
+          "url": "https://iili.io/ggjBXgLs.jpg",
+          "thumb": "https://iili.io/ggjBXgLs.jpg",
+          "alt": {
+            "en": "Editorial design 02 visual 06",
+            "pt": "Visual de design editorial 02 — 06"
+          }
+        }
+      ]
+    },
+    {
+      "id": "editorial-03",
+      "index": "03",
+      "isPlaceholder": false,
+      "url": "https://iili.io/HF3jqGRV.jpg",
+      "thumb": "https://iili.io/HF3jqGRV.jpg",
+      "title": {
+        "en": "Editorial Design Project 03",
+        "pt": "Projeto de Design Editorial 03"
+      },
+      "category": {
+        "en": "Editorial & Print",
+        "pt": "Editorial e Impressão"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Editorial Design",
+        "pt": "Design Editorial"
+      },
+      "format": {
+        "en": "Print & Digital Publication",
+        "pt": "Publicação Impressa e Digital"
+      },
+      "dimensions": "—",
+      "pages": "—",
+      "paper": {
+        "en": "Uncoated Editorial Stock",
+        "pt": "Papel Editorial Não Revestido"
+      },
+      "description": {
+        "en": "An editorial design project presenting five curated spreads, layouts, and publication visuals together in one dedicated page.",
+        "pt": "Um projeto de design editorial que reúne cinco páginas, paginações e visuais de publicação numa só página dedicada."
+      },
+      "overview": {
+        "en": "This editorial design project brings together typography, grid rhythm, imagery pacing, and layout compositions in one clean showcase. Click any visual below to inspect it in full size with zoom and pan.",
+        "pt": "Este projeto de design editorial reúne tipografia, ritmo de grelha, equilíbrio das imagens e composições de paginação numa só apresentação. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro com zoom e deslocamento."
+      },
+      "goals": {
+        "en": [
+          "Establish a clear typographic hierarchy and comfortable reading cadence across spreads.",
+          "Balance generous negative space with expressive photography and print compositions.",
+          "Present all five final publication visuals cleanly for full-size inspection."
+        ],
+        "pt": [
+          "Estabelecer uma hierarquia tipográfica clara e um ritmo de leitura confortável.",
+          "Equilibrar espaço negativo generoso com fotografia expressiva e composição gráfica.",
+          "Apresentar os cinco visuais finais de forma limpa para inspeção em ecrã inteiro."
+        ]
+      },
+      "process": {
+        "en": "Developed through grid exploration, typographic pairing, pacing tests, and visual refinement. All five project visuals are included in the gallery above.",
+        "pt": "Desenvolvido através de exploração de grelhas, combinação tipográfica, testes de ritmo e refinamento visual. Os cinco visuais do projeto estão incluídos na galeria acima."
+      },
+      "alt": {
+        "en": "Editorial design project 03 cover visual",
+        "pt": "Imagem principal do projeto de design editorial 03"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/HF3jqGRV.jpg",
+          "thumb": "https://iili.io/HF3jqGRV.jpg",
+          "alt": {
+            "en": "Editorial design 03 visual 01",
+            "pt": "Visual de design editorial 03 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/QbsXfS48.jpg",
+          "thumb": "https://iili.io/QbsXfS48.jpg",
+          "alt": {
+            "en": "Editorial design 03 visual 02",
+            "pt": "Visual de design editorial 03 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/RWy7gdy3.jpg",
+          "thumb": "https://iili.io/RWy7gdy3.jpg",
+          "alt": {
+            "en": "Editorial design 03 visual 03",
+            "pt": "Visual de design editorial 03 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/c8BtYCJG.png",
+          "thumb": "https://iili.io/c8BtYCJG.png",
+          "alt": {
+            "en": "Editorial design 03 visual 04",
+            "pt": "Visual de design editorial 03 — 04"
+          }
+        },
+        {
+          "url": "https://iili.io/Pzpw5zzU.png",
+          "thumb": "https://iili.io/Pzpw5zzU.png",
+          "alt": {
+            "en": "Editorial design 03 visual 05",
+            "pt": "Visual de design editorial 03 — 05"
+          }
+        }
+      ]
+    },
+    {
+      "id": "editorial-04",
+      "index": "04",
+      "isPlaceholder": false,
+      "url": "https://iili.io/iEuW1aBk.jpg",
+      "thumb": "https://iili.io/iEuW1aBk.jpg",
+      "title": {
+        "en": "Editorial Design Project 04",
+        "pt": "Projeto de Design Editorial 04"
+      },
+      "category": {
+        "en": "Editorial & Print",
+        "pt": "Editorial e Impressão"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Editorial Design",
+        "pt": "Design Editorial"
+      },
+      "format": {
+        "en": "Print & Digital Publication",
+        "pt": "Publicação Impressa e Digital"
+      },
+      "dimensions": "—",
+      "pages": "—",
+      "paper": {
+        "en": "Uncoated Editorial Stock",
+        "pt": "Papel Editorial Não Revestido"
+      },
+      "description": {
+        "en": "An editorial design project presenting four curated spreads, layouts, and publication visuals together in one dedicated page.",
+        "pt": "Um projeto de design editorial que reúne quatro páginas, paginações e visuais de publicação numa só página dedicada."
+      },
+      "overview": {
+        "en": "This editorial design project brings together typography, grid rhythm, imagery pacing, and layout compositions in one clean showcase. Click any visual below to inspect it in full size with zoom and pan.",
+        "pt": "Este projeto de design editorial reúne tipografia, ritmo de grelha, equilíbrio das imagens e composições de paginação numa só apresentação. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro com zoom e deslocamento."
+      },
+      "goals": {
+        "en": [
+          "Establish a clear typographic hierarchy and comfortable reading cadence across spreads.",
+          "Balance generous negative space with expressive photography and print compositions.",
+          "Present all four final publication visuals cleanly for full-size inspection."
+        ],
+        "pt": [
+          "Estabelecer uma hierarquia tipográfica clara e um ritmo de leitura confortável.",
+          "Equilibrar espaço negativo generoso com fotografia expressiva e composição gráfica.",
+          "Apresentar os quatro visuais finais de forma limpa para inspeção em ecrã inteiro."
+        ]
+      },
+      "process": {
+        "en": "Developed through grid exploration, typographic pairing, pacing tests, and visual refinement. All four project visuals are included in the gallery above.",
+        "pt": "Desenvolvido através de exploração de grelhas, combinação tipográfica, testes de ritmo e refinamento visual. Os quatro visuais do projeto estão incluídos na galeria acima."
+      },
+      "alt": {
+        "en": "Editorial design project 04 cover visual",
+        "pt": "Imagem principal do projeto de design editorial 04"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/iEuW1aBk.jpg",
+          "thumb": "https://iili.io/iEuW1aBk.jpg",
+          "alt": {
+            "en": "Editorial design 04 visual 01",
+            "pt": "Visual de design editorial 04 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/jt99bGKi.png",
+          "thumb": "https://iili.io/jt99bGKi.png",
+          "alt": {
+            "en": "Editorial design 04 visual 02",
+            "pt": "Visual de design editorial 04 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/B6ok38Yz.png",
+          "thumb": "https://iili.io/B6ok38Yz.png",
+          "alt": {
+            "en": "Editorial design 04 visual 03",
+            "pt": "Visual de design editorial 04 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/DPvQ9XaQ.png",
+          "thumb": "https://iili.io/DPvQ9XaQ.png",
+          "alt": {
+            "en": "Editorial design 04 visual 04",
+            "pt": "Visual de design editorial 04 — 04"
+          }
+        }
+      ]
+    },
+    {
+      "id": "editorial-05",
+      "index": "05",
+      "isPlaceholder": true,
+      "url": "/assets/editorial-design/placeholder-04.jpg",
+      "thumb": "/assets/editorial-design/placeholder-04.jpg",
+      "title": {
+        "en": "Broadsheet & Poster Series",
+        "pt": "Jornal e Série de Cartazes"
+      },
+      "category": {
+        "en": "Print & Broadsheet",
+        "pt": "Impresso e Jornal"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Typography & Layout",
+        "pt": "Tipografia e Paginação"
+      },
+      "format": {
+        "en": "Folded Cotton Broadsheet",
+        "pt": "Jornal Dobrado em Papel Algodão"
+      },
+      "dimensions": "289 × 380 mm",
+      "pages": "24 pp",
+      "paper": {
+        "en": "70gsm tinted recycled newsprint / cotton blend",
+        "pt": "Papel jornal reciclado 70g tingido"
+      },
+      "description": {
+        "en": "Placeholder slot for a folded broadsheet publication exploring crisp Swiss typography, rules, and tactile newsprint folds.",
+        "pt": "Espaço reservado para uma publicação em formato jornal explorando tipografia rigorosa e dobras táteis."
+      },
+      "overview": {
+        "en": "Ready to be updated with final broadsheet scans, folded detail shots, and production specifications.",
+        "pt": "Pronto a atualizar com digitalizações finais, detalhes de dobra e especificações de produção."
+      },
+      "goals": {
+        "en": [
+          "Organize dense editorial schedules into clean, scannable typographic columns.",
+          "Respect natural fold lines so headlines and photographs stay uninterrupted.",
+          "Embrace lightweight recycled paper warmth and subtle ink absorption."
+        ],
+        "pt": [
+          "Organizar programação editorial densa em colunas tipográficas claras.",
+          "Respeitar as linhas de dobra sem interromper títulos nem imagens.",
+          "Valorizar o toque quente do papel reciclado leve."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes covering folding dummies, column-gutter tuning, and offset dot-gain adjustments.",
+        "pt": "Notas reservadas para maquetas de dobra, ajuste de colunas e compensação de tinta."
+      },
+      "alt": {
+        "en": "Folded cotton broadsheet paper beside brass ruler placeholder",
+        "pt": "Espaço reservado de jornal dobrado junto a régua de latão"
+      },
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "id": "editorial-06",
+      "index": "06",
+      "isPlaceholder": true,
+      "url": "/assets/editorial-design/placeholder-05.jpg",
+      "thumb": "/assets/editorial-design/placeholder-05.jpg",
+      "title": {
+        "en": "Specimen & Visual Archive",
+        "pt": "Espécime e Arquivo Visual"
+      },
+      "category": {
+        "en": "Publication",
+        "pt": "Publicação"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Editorial & Archive Design",
+        "pt": "Design Editorial e Arquivo"
+      },
+      "format": {
+        "en": "Swiss-Bound Specimen",
+        "pt": "Espécime em Encadernação Suíça"
+      },
+      "dimensions": "165 × 230 mm",
+      "pages": "96 pp",
+      "paper": {
+        "en": "Mixed uncoated swatches with exposed thread spine",
+        "pt": "Mistura de papéis não revestidos com costura exposta"
+      },
+      "description": {
+        "en": "Placeholder slot reserved for an exposed-spine specimen cataloging typographic studies, paper tests, and archival notes.",
+        "pt": "Espaço reservado para um espécime de lombada exposta catalogando estudos tipográficos e testes de papel."
+      },
+      "overview": {
+        "en": "This final placeholder slot is ready to hold another complete editorial project whenever you are ready to add images.",
+        "pt": "Este espaço reservado final está pronto para receber outro projeto editorial completo quando quiser adicionar imagens."
+      },
+      "goals": {
+        "en": [
+          "Celebrate structural craft through clean exposed Smyth-sewn binding.",
+          "Index paper weights and typographic scales for effortless studio reference.",
+          "Preserve generous annotation room alongside specimen spreads."
+        ],
+        "pt": [
+          "Valorizar a construção gráfica através da costura exposta.",
+          "Catalogar gramagens e escalas tipográficas para consulta rápida.",
+          "Manter espaço generoso para anotações junto aos exemplos."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes for paper-stock sourcing, exposed thread tension trials, and numbered indexing.",
+        "pt": "Notas reservadas sobre escolha de papéis, testes de costura e indexação numerada."
+      },
+      "alt": {
+        "en": "Swiss-bound open sketchbook and paper swatch fan placeholder",
+        "pt": "Espaço reservado de caderno com encadernação suíça e amostra de papéis"
+      },
+      "width": 1200,
+      "height": 900
     }
   ]
 }

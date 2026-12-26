@@ -3,24 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title data-i18n="editedimages.meta_title">Product design — Sofia</title>
-    <meta name="description" data-i18n-meta="editedimages.meta_desc" content="Browse product design project placeholders and open each project page for full details." />
+    <title data-i18n="editedimages.meta_title">Brand design — Sofia</title>
+    <meta name="description" data-i18n-meta="editedimages.meta_desc" content="Browse brand design projects and open each project page for full details and visuals." />
     <link rel="canonical" href="edited-images.html" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     <!-- Open Graph & Social Card Previews -->
-    <meta property="og:title" data-i18n-meta="editedimages.og_title" content="Product design — Sofia" />
-    <meta property="og:description" data-i18n-meta="editedimages.og_desc" content="Browse product design project placeholders and open each project page for full details." />
+    <meta property="og:title" data-i18n-meta="editedimages.og_title" content="Brand design — Sofia" />
+    <meta property="og:description" data-i18n-meta="editedimages.og_desc" content="Browse brand design projects and open each project page for full details and visuals." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="edited-images.html" />
-    <meta property="og:image" content="/assets/product-design/project-01.jpg" />
+    <meta property="og:image" content="https://iili.io/uWiSuEnv.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="900" />
-    <meta property="og:image:alt" content="Product design — Sofia" />
+    <meta property="og:image:alt" content="Brand design — Sofia" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" data-i18n-meta="editedimages.og_title" content="Product design — Sofia" />
-    <meta name="twitter:description" data-i18n-meta="editedimages.og_desc" content="Browse product design project placeholders and open each project page for full details." />
-    <meta name="twitter:image" content="/assets/product-design/project-01.jpg" />
+    <meta name="twitter:title" data-i18n-meta="editedimages.og_title" content="Brand design — Sofia" />
+    <meta name="twitter:description" data-i18n-meta="editedimages.og_desc" content="Browse brand design projects and open each project page for full details and visuals." />
+    <meta name="twitter:image" content="https://iili.io/uWiSuEnv.jpg" />
     <meta name="theme-color" content="#080d12" />
 
     <!-- Google Fonts: Lora for reading text (serif), Plus Jakarta Sans for titles (non-serif) -->
@@ -51,15 +51,15 @@
     <!-- Unified Slide-out Drawer Mount -->
     <div id="site-drawer"></div>
 
-    <!-- Main Content Container: Product design -->
+    <!-- Main Content Container: Brand design -->
     <main class="flex-1 w-full max-w-6xl mx-auto py-14 md:py-20 px-4 sm:px-6 lg:px-8">
       <!-- Page Header -->
       <header class="mb-10 max-w-2xl">
         <p class="text-xs font-sans text-teal-400 tracking-wide mb-2.5" data-i18n="editedimages.section_tag">
-          Digital work · Design / Product design
+          Digital work · Design / Brand design
         </p>
         <h1 class="font-title text-4xl sm:text-5xl font-bold tracking-tight text-white mb-3 [text-wrap:balance]" data-i18n="editedimages.title">
-          Product design
+          Brand design
         </h1>
         <p class="font-serif text-slate-300 text-base sm:text-lg leading-relaxed" data-i18n="editedimages.subtitle">
           Select any project below to open its dedicated page.
@@ -88,7 +88,7 @@
             No projects available
           </h3>
           <p class="font-serif text-sm text-slate-400" data-i18n="editedimages.empty_desc">
-            Product design project placeholders will appear here once added.
+            Brand design projects will appear here once added.
           </p>
         </div>
 
@@ -110,7 +110,7 @@
     <script type="module" src="/shared/images.js"></script>
     <script type="module" src="/shared/layout.js"></script>
 
-    <!-- Product Design Project Directory Controller -->
+    <!-- Brand Design Project Directory Controller -->
     <script type="module">
       (function () {
         const menuGrid = document.getElementById('product-image-menu');
@@ -165,6 +165,7 @@
           menuGrid.classList.remove('hidden');
 
           const placeholderWord = t('editedimages.placeholder_label', 'Placeholder');
+          const readyWord = t('editedimages.ready_label', 'Ready');
           const openWord = t('editedimages.view_project', 'Open project');
 
           projects.forEach((project, idx) => {
@@ -174,6 +175,7 @@
             const category = localized(project.category);
             const description = localized(project.description);
             const alt = localized(project.alt) || title;
+            const statusLabel = project.isPlaceholder === false ? readyWord : placeholderWord;
 
             const link = document.createElement('a');
             link.href = `product-project.html?id=${encodeURIComponent(id)}`;
@@ -216,7 +218,7 @@
 
             const meta = document.createElement('p');
             meta.className = 'text-xs font-sans text-slate-400 tabular-nums';
-            meta.textContent = `${idxLabel} · ${category} · ${placeholderWord}`;
+            meta.textContent = `${idxLabel} · ${category} · ${statusLabel}`;
 
             const heading = document.createElement('h3');
             heading.className = 'font-title text-lg font-semibold text-white tracking-tight group-hover:text-teal-300 transition-colors';
@@ -256,7 +258,7 @@
             const data = await res.json();
             projects = Array.isArray(data['product-design-projects']) ? data['product-design-projects'] : [];
           } catch (err) {
-            console.warn('[product-design] Could not load product-design-projects:', err);
+            console.warn('[brand-design] Could not load product-design-projects:', err);
             projects = [];
           }
           renderProjects();
