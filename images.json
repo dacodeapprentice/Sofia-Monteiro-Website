@@ -2925,6 +2925,17 @@
       "category": "digital",
       "width": 1900,
       "height": 1425
+    },
+    {
+      "url": "https://iili.io/E976d6ch.png",
+      "thumb": "https://iili.io/E976d6ch.png",
+      "width": 4686,
+      "height": 3502,
+      "alt": {
+        "en": "Digital photography — #177",
+        "pt": "Fotografia digital — #177"
+      },
+      "category": "digital"
     }
   ],
   "models": [
@@ -4940,10 +4951,10 @@
     {
       "id": "drawings-02",
       "index": "02",
-      "isPlaceholder": true,
+      "isPlaceholder": false,
       "year": "2026",
-      "url": "/assets/artwork/drawings-placeholder.jpg",
-      "thumb": "/assets/artwork/drawings-placeholder.jpg",
+      "url": "https://iili.io/X177zKAd.png",
+      "thumb": "https://iili.io/X177zKAd.png",
       "category": {
         "en": "Graphite",
         "pt": "Grafite"
@@ -4953,16 +4964,16 @@
         "pt": "Desenho 02"
       },
       "alt": {
-        "en": "Placeholder cover for Drawing 02 — graphite study on paper",
-        "pt": "Capa provisória do Desenho 02 — estudo em grafite sobre papel"
+        "en": "Drawing 02",
+        "pt": "Desenho 02"
       },
       "description": {
-        "en": "Placeholder entry ready for a tonal study or line drawing series.",
-        "pt": "Entrada provisória pronta para um estudo tonal ou série de desenho de linha."
+        "en": "Drawing work available for full-resolution inspection.",
+        "pt": "Obra de desenho disponível para inspeção em alta resolução."
       },
       "overview": {
-        "en": "Upload one or more high-resolution images to enable full-resolution viewport zoom inspection.",
-        "pt": "Adiciona uma ou mais imagens em alta resolução para ativar a inspeção com zoom à resolução nativa."
+        "en": "Click the image to open it full screen and inspect fine details with high-resolution zoom and pan.",
+        "pt": "Clique na imagem para a abrir em ecrã inteiro e explorar os detalhes com zoom em alta resolução."
       },
       "process": {
         "en": "Placeholder notes ready to be updated with final process context.",
@@ -4980,7 +4991,19 @@
       "location": {
         "en": "Studio archive",
         "pt": "Arquivo de estúdio"
-      }
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/X177zKAd.png",
+          "thumb": "https://iili.io/X177zKAd.png",
+          "width": 2061,
+          "height": 2507,
+          "alt": {
+            "en": "Drawing 02 — 01",
+            "pt": "Desenho 02 — 01"
+          }
+        }
+      ]
     },
     {
       "id": "drawings-03",
