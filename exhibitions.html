@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="exhibitions.meta_title">Exhibitions — Sofia</title>
+    <meta name="description" data-i18n-meta="exhibitions.meta_desc" content="Browse solo and group exhibitions, installation views, and curatorial notes." />
+    <link rel="canonical" href="exhibitions.html" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph & Social Card Previews -->
+    <meta property="og:title" data-i18n-meta="exhibitions.og_title" content="Exhibitions — Sofia" />
+    <meta property="og:description" data-i18n-meta="exhibitions.og_desc" content="Browse solo and group exhibitions, installation views, and curatorial notes." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="exhibitions.html" />
+    <meta property="og:image" content="/assets/artwork/exhibitions-placeholder.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="Exhibitions — Sofia" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" data-i18n-meta="exhibitions.og_title" content="Exhibitions — Sofia" />
+    <meta name="twitter:description" data-i18n-meta="exhibitions.og_desc" content="Browse solo and group exhibitions, installation views, and curatorial notes." />
+    <meta name="twitter:image" content="/assets/artwork/exhibitions-placeholder.jpg" />
+    <meta name="theme-color" content="#080d12" />
+
+    <!-- Google Fonts: Lora for reading text (serif), Plus Jakarta Sans for titles (non-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Anti-Flash Early Language Setter -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('sofia_portfolio_lang');
+          var lang = (saved === 'pt' || saved === 'en') ? saved : ((navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('pt') ? 'pt' : 'en');
+          document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en';
+          document.documentElement.setAttribute('data-lang', lang);
+        } catch(e) {}
+      })();
+    </script>
+
+    <!-- Shared Tailwind CSS Stylesheet -->
+    <link rel="stylesheet" href="/shared/style.css" />
+  </head>
+  <body class="bg-[#080d12] text-slate-200 antialiased selection:bg-teal-500/30 selection:text-teal-200 min-h-screen flex flex-col justify-between relative">
+
+    <!-- Unified Header Mount -->
+    <header id="site-header" class="sticky top-0 z-30 w-full bg-[#080d12]/90 backdrop-blur-md border-b border-teal-950/70 transition-colors"></header>
+
+    <!-- Unified Slide-out Drawer Mount -->
+    <div id="site-drawer"></div>
+
+    <!-- Main Content Container: Exhibitions -->
+    <main class="flex-1 w-full max-w-6xl mx-auto py-14 md:py-20 px-4 sm:px-6 lg:px-8">
+      <!-- Page Header -->
+      <header class="mb-10 max-w-2xl">
+        <p class="text-xs font-sans text-teal-400 tracking-wide mb-2.5" data-i18n="exhibitions.section_tag">
+          Artwork / Exhibitions
+        </p>
+        <h1 class="font-title text-4xl sm:text-5xl font-bold tracking-tight text-white mb-3 [text-wrap:balance]" data-i18n="exhibitions.title">
+          Exhibitions
+        </h1>
+        <p class="font-serif text-slate-300 text-base sm:text-lg leading-relaxed" data-i18n="exhibitions.subtitle">
+          Solo and collective exhibitions, gallery documentation, and installation views. Select any exhibition below to open its full page.
+        </p>
+      </header>
+
+      <!-- Works Menu Grid -->
+      <section aria-labelledby="works-menu-heading">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 mb-7 border-b border-teal-950/70">
+          <div class="flex items-baseline gap-3">
+            <h2 id="works-menu-heading" class="font-title text-xl font-semibold tracking-tight text-white" data-i18n="exhibitions.menu_heading">
+              Exhibitions
+            </h2>
+            <span id="works-menu-count" class="text-xs font-sans text-slate-400 tabular-nums">
+              3 exhibitions
+            </span>
+          </div>
+          <p class="text-xs font-sans text-slate-400" data-i18n="exhibitions.menu_hint">
+            Click any exhibition to open its full page
+          </p>
+        </div>
+
+        <!-- Empty State -->
+        <div id="works-empty-state" class="hidden rounded-2xl bg-[#0c1520] border border-teal-900/30 p-10 text-center">
+          <h3 class="font-title text-lg font-semibold text-white mb-2" data-i18n="exhibitions.empty_title">
+            No exhibitions available
+          </h3>
+          <p class="font-serif text-sm text-slate-400" data-i18n="exhibitions.empty_desc">
+            Exhibitions will appear here once added.
+          </p>
+        </div>
+
+        <!-- 3-Column Image Links Grid -->
+        <div
+          id="exhibitions-image-menu"
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <!-- Populated dynamically from /images.json -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Unified Footer Mount -->
+    <footer id="site-footer" class="w-full bg-[#05080c] border-t border-teal-950/80 py-12 md:py-16 px-4 sm:px-6 lg:px-8 text-slate-400 mt-auto"></footer>
+
+    <!-- Unified i18n, Images & Layout Scripts -->
+    <script type="module" src="/shared/i18n.js"></script>
+    <script type="module" src="/shared/images.js"></script>
+    <script type="module" src="/shared/layout.js"></script>
+
+    <!-- Exhibitions Directory Controller -->
+    <script type="module">
+      (function () {
+        const SECTION = 'exhibitions';
+        const DATA_KEY = 'exhibitions-projects';
+        const menuGrid = document.getElementById('exhibitions-image-menu');
+        const emptyState = document.getElementById('works-empty-state');
+        const menuCount = document.getElementById('works-menu-count');
+
+        let works = [];
+
+        function getLang() {
+          if (window.i18n && typeof window.i18n.getLanguage === 'function') {
+            return window.i18n.getLanguage();
+          }
+          try {
+            const saved = localStorage.getItem('sofia_portfolio_lang');
+            if (saved === 'pt' || saved === 'en') return saved;
+          } catch (_) {}
+          return (document.documentElement.lang || '').toLowerCase().startsWith('pt') ? 'pt' : 'en';
+        }
+
+        function t(key, fallback) {
+          if (window.i18n && typeof window.i18n.t === 'function') {
+            const val = window.i18n.t(key);
+            if (val && val !== key) return val;
+          }
+          return fallback;
+        }
+
+        function localized(field) {
+          if (!field) return '';
+          if (typeof field === 'object') {
+            const lang = getLang();
+            return field[lang] || field.en || '';
+          }
+          return String(field);
+        }
+
+        function renderWorks() {
+          if (!menuGrid) return;
+          menuGrid.innerHTML = '';
+
+          if (menuCount) {
+            menuCount.textContent = `${works.length} ${t('exhibitions.menu_count', 'exhibitions')}`;
+          }
+
+          if (!works.length) {
+            if (emptyState) emptyState.classList.remove('hidden');
+            menuGrid.classList.add('hidden');
+            return;
+          }
+
+          if (emptyState) emptyState.classList.add('hidden');
+          menuGrid.classList.remove('hidden');
+
+          const placeholderWord = t('exhibitions.placeholder_label', 'Placeholder');
+          const readyWord = t('exhibitions.ready_label', 'Ready');
+          const openWord = t('exhibitions.view_work', 'Open exhibition');
+
+          works.forEach((item, idx) => {
+            const id = item.id || `${SECTION}-${String(idx + 1).padStart(2, '0')}`;
+            const idxLabel = item.index || String(idx + 1).padStart(2, '0');
+            const title = localized(item.title);
+            const category = localized(item.category);
+            const description = localized(item.description);
+            const alt = localized(item.alt) || title;
+            const statusLabel = item.isPlaceholder === false ? readyWord : placeholderWord;
+
+            const link = document.createElement('a');
+            link.href = `artwork-detail.html?section=${encodeURIComponent(SECTION)}&id=${encodeURIComponent(id)}`;
+            link.className = 'group flex flex-col rounded-2xl overflow-hidden bg-[#0c1520] border border-teal-900/35 hover:border-teal-600/70 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400';
+
+            const media = document.createElement('div');
+            media.className = 'relative aspect-[4/3] w-full overflow-hidden bg-[#070c12]';
+
+            const img = document.createElement('img');
+            img.src = item.thumb || item.url;
+            img.alt = alt;
+            img.loading = idx < 3 ? 'eager' : 'lazy';
+            img.setAttribute('referrerpolicy', 'no-referrer');
+            img.className = 'w-full h-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.03] filter brightness-95 group-hover:brightness-105';
+
+            const fallback = document.createElement('div');
+            fallback.className = 'hidden absolute inset-0 bg-gradient-to-br from-[#0f1c2a] to-[#081018] flex items-center justify-center text-teal-400/60';
+            fallback.innerHTML = `
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6" />
+              </svg>
+            `;
+            img.onerror = () => {
+              img.classList.add('hidden');
+              fallback.classList.remove('hidden');
+            };
+
+            const scrim = document.createElement('div');
+            scrim.className = 'absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#05090e]/70 to-transparent pointer-events-none';
+
+            media.appendChild(img);
+            media.appendChild(fallback);
+            media.appendChild(scrim);
+
+            const body = document.createElement('div');
+            body.className = 'flex-1 flex flex-col justify-between p-5 gap-4';
+
+            const textWrap = document.createElement('div');
+            textWrap.className = 'space-y-2';
+
+            const meta = document.createElement('p');
+            meta.className = 'text-xs font-sans text-slate-400 tabular-nums';
+            meta.textContent = `${idxLabel} · ${category} · ${statusLabel}`;
+
+            const heading = document.createElement('h3');
+            heading.className = 'font-title text-lg font-semibold text-white tracking-tight group-hover:text-teal-300 transition-colors';
+            heading.textContent = title;
+
+            const desc = document.createElement('p');
+            desc.className = 'font-serif text-sm text-slate-300/90 leading-relaxed line-clamp-2';
+            desc.textContent = description;
+
+            textWrap.appendChild(meta);
+            textWrap.appendChild(heading);
+            textWrap.appendChild(desc);
+
+            const action = document.createElement('span');
+            action.className = 'inline-flex items-center gap-1.5 text-xs font-title font-medium text-teal-400 group-hover:text-teal-300 transition-colors whitespace-nowrap';
+            action.innerHTML = `
+              <span>${openWord}</span>
+              <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            `;
+
+            body.appendChild(textWrap);
+            body.appendChild(action);
+
+            link.appendChild(media);
+            link.appendChild(body);
+
+            menuGrid.appendChild(link);
+          });
+        }
+
+        async function init() {
+          try {
+            const res = await fetch('/images.json?t=' + Date.now(), { cache: 'no-cache' });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const data = await res.json();
+            works = Array.isArray(data[DATA_KEY]) ? data[DATA_KEY] : [];
+          } catch (err) {
+            console.warn(`[${SECTION}] Could not load ${DATA_KEY}:`, err);
+            works = [];
+          }
+          renderWorks();
+        }
+
+        window.addEventListener('languagechange', renderWorks);
+        init();
+      })();
+    </script>
+  </body>
+</html>

@@ -788,24 +788,6 @@
   },
   "photography": [
     {
-      "url": "https://iili.io/Sr6Huf6U.jpg",
-      "thumb": "https://iili.io/Sr6Huf6U.jpg",
-      "alt": {
-        "en": "Analog photography — Film frame #01",
-        "pt": "Fotografia analógica — Fotograma #01"
-      },
-      "category": "analogic"
-    },
-    {
-      "url": "https://iili.io/wrqAqL2o.jpg",
-      "thumb": "https://iili.io/wrqAqL2o.jpg",
-      "alt": {
-        "en": "Analog photography — Film frame #02",
-        "pt": "Fotografia analógica — Fotograma #02"
-      },
-      "category": "analogic"
-    },
-    {
       "url": "https://iili.io/81BvvKTq.png",
       "thumb": "https://iili.io/81BvvKTq.png",
       "alt": {
@@ -3813,58 +3795,8 @@
       "year": "2025"
     },
     {
-      "id": "high-octane",
-      "index": "04",
-      "url": "https://iili.io/oqd4VJj.png",
-      "thumb": "https://iili.io/oqd4VJj.png",
-      "external_url": "https://high-octane-murex.vercel.app/",
-      "alt": {
-        "en": "High Octane online racing game thumbnail",
-        "pt": "Miniatura do High Octane"
-      },
-      "title": {
-        "en": "High Octane",
-        "pt": "High Octane"
-      },
-      "category": {
-        "en": "Gaming & Interactive",
-        "pt": "Jogos e Interatividade"
-      },
-      "badge": {
-        "en": "Online Racing Game",
-        "pt": "Jogo de Corridas Online"
-      },
-      "role": {
-        "en": "Game Design & Development",
-        "pt": "Design e Desenvolvimento de Jogo"
-      },
-      "description": {
-        "en": "An action-packed online racing video game featuring high-speed competition, challenging tracks, and responsive vehicle handling built for thrilling arcade racing directly in the browser.",
-        "pt": "Um jogo de corridas online repleto de ação, com competição em alta velocidade, pistas desafiantes e condução ágil, concebido para uma experiência arcade vibrante diretamente no navegador."
-      },
-      "overview": {
-        "en": "High Octane brings instant arcade racing directly to the web without downloads or installs. Built around tight controls, brisk track pacing, and immediate replayability for quick sessions or competitive runs.",
-        "pt": "O High Octane traz corridas arcade instantâneas diretamente para a web sem transferências nem instalações. Construído com controlos precisos, ritmo dinâmico e elevada rejogabilidade."
-      },
-      "highlights": {
-        "en": [
-          "Instant browser-based arcade racing with zero downloads",
-          "Responsive vehicle handling tuned for brisk cornering",
-          "Challenging circuits with high-speed pacing",
-          "Designed for quick replays and score chasing"
-        ],
-        "pt": [
-          "Corridas arcade instantâneas no navegador sem transferências",
-          "Condução ágil afinada para curvas rápidas",
-          "Pistas desafiantes com ritmo acelerado",
-          "Pensado para sessões rápidas e superação de recordes"
-        ]
-      },
-      "year": "2025"
-    },
-    {
       "id": "folio",
-      "index": "05",
+      "index": "04",
       "url": "https://iili.io/oqd4W5x.png",
       "thumb": "https://iili.io/oqd4W5x.png",
       "external_url": "https://wyao-writing-guide.vercel.app",
@@ -3914,7 +3846,7 @@
     },
     {
       "id": "microprint-qr",
-      "index": "06",
+      "index": "05",
       "url": "https://iili.io/KqXcjUtJ.png",
       "thumb": "https://iili.io/KqXcjUtJ.png",
       "external_url": "https://qrmaker-wine.vercel.app",
@@ -3958,6 +3890,56 @@
           "Compensação de espalhamento de tinta para módulos mais nítidos",
           "Controlos de dimensão exatos ao milímetro para paginação",
           "Exportações vetoriais nítidas prontas para impressão profissional"
+        ]
+      },
+      "year": "2026"
+    },
+    {
+      "id": "high-octane-0g",
+      "index": "06",
+      "url": "https://iili.io/XkLUc3fx.png",
+      "thumb": "https://iili.io/XkLUc3fx.png",
+      "external_url": "https://high-octane-0g.vercel.app",
+      "alt": {
+        "en": "High Octane 0G — 3D anti-gravity hover-ship game thumbnail",
+        "pt": "Miniatura do jogo 3D anti-gravidade High Octane 0G"
+      },
+      "title": {
+        "en": "High Octane 0G",
+        "pt": "High Octane 0G"
+      },
+      "category": {
+        "en": "Gaming & Interactive",
+        "pt": "Jogos e Interativo"
+      },
+      "badge": {
+        "en": "3D Anti-Gravity Game",
+        "pt": "Jogo 3D Anti-Gravidade"
+      },
+      "role": {
+        "en": "Design & 3D Web Development",
+        "pt": "Design e Desenvolvimento Web 3D"
+      },
+      "description": {
+        "en": "A 3D futuristic anti-gravity hover-ship physics and skate-park halfpipe game playable directly in the browser.",
+        "pt": "Um jogo 3D futurista de física com nave anti-gravidade e halfpipe estilo skate-park jogável diretamente no navegador."
+      },
+      "overview": {
+        "en": "High Octane 0G combines anti-gravity hover-ship physics with skate-park halfpipe momentum inside a real-time 3D browser experience — no downloads or installs required.",
+        "pt": "O High Octane 0G combina física de nave anti-gravidade com o ritmo de um halfpipe estilo skate-park numa experiência 3D em tempo real diretamente no navegador — sem transferências nem instalações."
+      },
+      "highlights": {
+        "en": [
+          "Real-time 3D anti-gravity hover-ship physics",
+          "Futuristic skate-park halfpipe environment",
+          "Instant browser play with no downloads or setup",
+          "Responsive arcade feel built for quick high-speed sessions"
+        ],
+        "pt": [
+          "Física 3D em tempo real para nave anti-gravidade",
+          "Ambiente futurista com halfpipe estilo skate-park",
+          "Acesso instantâneo no navegador sem transferências",
+          "Controlo arcade ágil pensado para sessões rápidas a alta velocidade"
         ]
       },
       "year": "2026"
@@ -4506,8 +4488,8 @@
         "pt": "Papel Editorial Não Revestido"
       },
       "description": {
-        "en": "An editorial design project presenting six curated spreads, layouts, and publication visuals together in one dedicated page.",
-        "pt": "Um projeto de design editorial que reúne seis páginas, paginações e visuais de publicação numa só página dedicada."
+        "en": "An editorial design project presenting eleven curated spreads, layouts, and publication visuals together in one dedicated page.",
+        "pt": "Um projeto de design editorial que reúne onze páginas, paginações e visuais de publicação numa só página dedicada."
       },
       "overview": {
         "en": "This editorial design project brings together typography, grid rhythm, imagery pacing, and layout compositions in one clean showcase. Click any visual below to inspect it in full size with zoom and pan.",
@@ -4517,17 +4499,17 @@
         "en": [
           "Establish a clear typographic hierarchy and comfortable reading cadence across spreads.",
           "Balance generous negative space with expressive photography and print compositions.",
-          "Present all six final publication visuals cleanly for full-size inspection."
+          "Present all eleven final publication visuals cleanly for full-size inspection."
         ],
         "pt": [
           "Estabelecer uma hierarquia tipográfica clara e um ritmo de leitura confortável.",
           "Equilibrar espaço negativo generoso com fotografia expressiva e composição gráfica.",
-          "Apresentar os seis visuais finais de forma limpa para inspeção em ecrã inteiro."
+          "Apresentar os onze visuais finais de forma limpa para inspeção em ecrã inteiro."
         ]
       },
       "process": {
-        "en": "Developed through grid exploration, typographic pairing, pacing tests, and visual refinement. All six project visuals are included in the gallery above.",
-        "pt": "Desenvolvido através de exploração de grelhas, combinação tipográfica, testes de ritmo e refinamento visual. Os seis visuais do projeto estão incluídos na galeria acima."
+        "en": "Developed through grid exploration, typographic pairing, pacing tests, and visual refinement. All eleven project visuals are included in the gallery above.",
+        "pt": "Desenvolvido através de exploração de grelhas, combinação tipográfica, testes de ritmo e refinamento visual. Os onze visuais do projeto estão incluídos na galeria acima."
       },
       "alt": {
         "en": "Editorial design project 02 cover visual",
@@ -4581,200 +4563,160 @@
             "en": "Editorial design 02 visual 06",
             "pt": "Visual de design editorial 02 — 06"
           }
+        },
+        {
+          "url": "https://iili.io/CrJHJu3k.png",
+          "thumb": "https://iili.io/CrJHJu3k.png",
+          "alt": {
+            "en": "Editorial design 02 visual 07",
+            "pt": "Visual de design editorial 02 — 07"
+          }
+        },
+        {
+          "url": "https://iili.io/pPdboNeq.png",
+          "thumb": "https://iili.io/pPdboNeq.png",
+          "alt": {
+            "en": "Editorial design 02 visual 08",
+            "pt": "Visual de design editorial 02 — 08"
+          }
+        },
+        {
+          "url": "https://iili.io/ZDy9bYc7.png",
+          "thumb": "https://iili.io/ZDy9bYc7.png",
+          "alt": {
+            "en": "Editorial design 02 visual 09",
+            "pt": "Visual de design editorial 02 — 09"
+          }
+        },
+        {
+          "url": "https://iili.io/1pSQkP1r.png",
+          "thumb": "https://iili.io/1pSQkP1r.png",
+          "alt": {
+            "en": "Editorial design 02 visual 10",
+            "pt": "Visual de design editorial 02 — 10"
+          }
+        },
+        {
+          "url": "https://iili.io/MLBuqnZH.png",
+          "thumb": "https://iili.io/MLBuqnZH.png",
+          "alt": {
+            "en": "Editorial design 02 visual 11",
+            "pt": "Visual de design editorial 02 — 11"
+          }
         }
       ]
     },
     {
       "id": "editorial-03",
       "index": "03",
-      "isPlaceholder": false,
-      "url": "https://iili.io/HF3jqGRV.jpg",
-      "thumb": "https://iili.io/HF3jqGRV.jpg",
+      "isPlaceholder": true,
+      "url": "/assets/editorial-design/placeholder-02.jpg",
+      "thumb": "/assets/editorial-design/placeholder-02.jpg",
       "title": {
-        "en": "Editorial Design Project 03",
-        "pt": "Projeto de Design Editorial 03"
+        "en": "Editorial Project 03",
+        "pt": "Projeto Editorial 03"
       },
       "category": {
-        "en": "Editorial & Print",
-        "pt": "Editorial e Impressão"
-      },
-      "year": "2026",
-      "role": {
         "en": "Editorial Design",
         "pt": "Design Editorial"
       },
+      "year": "2026",
+      "role": {
+        "en": "Editorial & Layout",
+        "pt": "Design Editorial e Paginação"
+      },
       "format": {
-        "en": "Print & Digital Publication",
-        "pt": "Publicação Impressa e Digital"
+        "en": "TBD",
+        "pt": "A definir"
       },
       "dimensions": "—",
       "pages": "—",
       "paper": {
-        "en": "Uncoated Editorial Stock",
-        "pt": "Papel Editorial Não Revestido"
+        "en": "TBD",
+        "pt": "A definir"
       },
       "description": {
-        "en": "An editorial design project presenting five curated spreads, layouts, and publication visuals together in one dedicated page.",
-        "pt": "Um projeto de design editorial que reúne cinco páginas, paginações e visuais de publicação numa só página dedicada."
+        "en": "Empty placeholder slot ready for future editorial spreads and project details.",
+        "pt": "Espaço reservado vazio pronto para futuras páginas e detalhes de projeto editorial."
       },
       "overview": {
-        "en": "This editorial design project brings together typography, grid rhythm, imagery pacing, and layout compositions in one clean showcase. Click any visual below to inspect it in full size with zoom and pan.",
-        "pt": "Este projeto de design editorial reúne tipografia, ritmo de grelha, equilíbrio das imagens e composições de paginação numa só apresentação. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro com zoom e deslocamento."
+        "en": "Placeholder content — send final scans, spreads, and publication notes to populate this project.",
+        "pt": "Conteúdo provisório — envia as digitalizações finais, páginas e notas da publicação para preencher este projeto."
       },
       "goals": {
         "en": [
-          "Establish a clear typographic hierarchy and comfortable reading cadence across spreads.",
-          "Balance generous negative space with expressive photography and print compositions.",
-          "Present all five final publication visuals cleanly for full-size inspection."
+          "Placeholder goal — define layout rhythm and typographic hierarchy."
         ],
         "pt": [
-          "Estabelecer uma hierarquia tipográfica clara e um ritmo de leitura confortável.",
-          "Equilibrar espaço negativo generoso com fotografia expressiva e composição gráfica.",
-          "Apresentar os cinco visuais finais de forma limpa para inspeção em ecrã inteiro."
+          "Objetivo provisório — definir ritmo de paginação e hierarquia tipográfica."
         ]
       },
       "process": {
-        "en": "Developed through grid exploration, typographic pairing, pacing tests, and visual refinement. All five project visuals are included in the gallery above.",
-        "pt": "Desenvolvido através de exploração de grelhas, combinação tipográfica, testes de ritmo e refinamento visual. Os cinco visuais do projeto estão incluídos na galeria acima."
+        "en": "Placeholder notes ready to be updated once the project is added.",
+        "pt": "Notas provisórias prontas a atualizar assim que o projeto for adicionado."
       },
       "alt": {
-        "en": "Editorial design project 03 cover visual",
-        "pt": "Imagem principal do projeto de design editorial 03"
+        "en": "Editorial Project 03 placeholder cover",
+        "pt": "Capa provisória do Projeto Editorial 03"
       },
-      "gallery": [
-        {
-          "url": "https://iili.io/HF3jqGRV.jpg",
-          "thumb": "https://iili.io/HF3jqGRV.jpg",
-          "alt": {
-            "en": "Editorial design 03 visual 01",
-            "pt": "Visual de design editorial 03 — 01"
-          }
-        },
-        {
-          "url": "https://iili.io/QbsXfS48.jpg",
-          "thumb": "https://iili.io/QbsXfS48.jpg",
-          "alt": {
-            "en": "Editorial design 03 visual 02",
-            "pt": "Visual de design editorial 03 — 02"
-          }
-        },
-        {
-          "url": "https://iili.io/RWy7gdy3.jpg",
-          "thumb": "https://iili.io/RWy7gdy3.jpg",
-          "alt": {
-            "en": "Editorial design 03 visual 03",
-            "pt": "Visual de design editorial 03 — 03"
-          }
-        },
-        {
-          "url": "https://iili.io/c8BtYCJG.png",
-          "thumb": "https://iili.io/c8BtYCJG.png",
-          "alt": {
-            "en": "Editorial design 03 visual 04",
-            "pt": "Visual de design editorial 03 — 04"
-          }
-        },
-        {
-          "url": "https://iili.io/Pzpw5zzU.png",
-          "thumb": "https://iili.io/Pzpw5zzU.png",
-          "alt": {
-            "en": "Editorial design 03 visual 05",
-            "pt": "Visual de design editorial 03 — 05"
-          }
-        }
-      ]
+      "width": 1200,
+      "height": 900
     },
     {
       "id": "editorial-04",
       "index": "04",
-      "isPlaceholder": false,
-      "url": "https://iili.io/iEuW1aBk.jpg",
-      "thumb": "https://iili.io/iEuW1aBk.jpg",
+      "isPlaceholder": true,
+      "url": "/assets/editorial-design/placeholder-03.jpg",
+      "thumb": "/assets/editorial-design/placeholder-03.jpg",
       "title": {
-        "en": "Editorial Design Project 04",
-        "pt": "Projeto de Design Editorial 04"
+        "en": "Editorial Project 04",
+        "pt": "Projeto Editorial 04"
       },
       "category": {
-        "en": "Editorial & Print",
-        "pt": "Editorial e Impressão"
-      },
-      "year": "2026",
-      "role": {
         "en": "Editorial Design",
         "pt": "Design Editorial"
       },
+      "year": "2026",
+      "role": {
+        "en": "Editorial & Layout",
+        "pt": "Design Editorial e Paginação"
+      },
       "format": {
-        "en": "Print & Digital Publication",
-        "pt": "Publicação Impressa e Digital"
+        "en": "TBD",
+        "pt": "A definir"
       },
       "dimensions": "—",
       "pages": "—",
       "paper": {
-        "en": "Uncoated Editorial Stock",
-        "pt": "Papel Editorial Não Revestido"
+        "en": "TBD",
+        "pt": "A definir"
       },
       "description": {
-        "en": "An editorial design project presenting four curated spreads, layouts, and publication visuals together in one dedicated page.",
-        "pt": "Um projeto de design editorial que reúne quatro páginas, paginações e visuais de publicação numa só página dedicada."
+        "en": "Empty placeholder slot ready for future editorial spreads and project details.",
+        "pt": "Espaço reservado vazio pronto para futuras páginas e detalhes de projeto editorial."
       },
       "overview": {
-        "en": "This editorial design project brings together typography, grid rhythm, imagery pacing, and layout compositions in one clean showcase. Click any visual below to inspect it in full size with zoom and pan.",
-        "pt": "Este projeto de design editorial reúne tipografia, ritmo de grelha, equilíbrio das imagens e composições de paginação numa só apresentação. Clique em qualquer visual abaixo para inspecionar em ecrã inteiro com zoom e deslocamento."
+        "en": "Placeholder content — send final scans, spreads, and publication notes to populate this project.",
+        "pt": "Conteúdo provisório — envia as digitalizações finais, páginas e notas da publicação para preencher este projeto."
       },
       "goals": {
         "en": [
-          "Establish a clear typographic hierarchy and comfortable reading cadence across spreads.",
-          "Balance generous negative space with expressive photography and print compositions.",
-          "Present all four final publication visuals cleanly for full-size inspection."
+          "Placeholder goal — define layout rhythm and typographic hierarchy."
         ],
         "pt": [
-          "Estabelecer uma hierarquia tipográfica clara e um ritmo de leitura confortável.",
-          "Equilibrar espaço negativo generoso com fotografia expressiva e composição gráfica.",
-          "Apresentar os quatro visuais finais de forma limpa para inspeção em ecrã inteiro."
+          "Objetivo provisório — definir ritmo de paginação e hierarquia tipográfica."
         ]
       },
       "process": {
-        "en": "Developed through grid exploration, typographic pairing, pacing tests, and visual refinement. All four project visuals are included in the gallery above.",
-        "pt": "Desenvolvido através de exploração de grelhas, combinação tipográfica, testes de ritmo e refinamento visual. Os quatro visuais do projeto estão incluídos na galeria acima."
+        "en": "Placeholder notes ready to be updated once the project is added.",
+        "pt": "Notas provisórias prontas a atualizar assim que o projeto for adicionado."
       },
       "alt": {
-        "en": "Editorial design project 04 cover visual",
-        "pt": "Imagem principal do projeto de design editorial 04"
+        "en": "Editorial Project 04 placeholder cover",
+        "pt": "Capa provisória do Projeto Editorial 04"
       },
-      "gallery": [
-        {
-          "url": "https://iili.io/iEuW1aBk.jpg",
-          "thumb": "https://iili.io/iEuW1aBk.jpg",
-          "alt": {
-            "en": "Editorial design 04 visual 01",
-            "pt": "Visual de design editorial 04 — 01"
-          }
-        },
-        {
-          "url": "https://iili.io/jt99bGKi.png",
-          "thumb": "https://iili.io/jt99bGKi.png",
-          "alt": {
-            "en": "Editorial design 04 visual 02",
-            "pt": "Visual de design editorial 04 — 02"
-          }
-        },
-        {
-          "url": "https://iili.io/B6ok38Yz.png",
-          "thumb": "https://iili.io/B6ok38Yz.png",
-          "alt": {
-            "en": "Editorial design 04 visual 03",
-            "pt": "Visual de design editorial 04 — 03"
-          }
-        },
-        {
-          "url": "https://iili.io/DPvQ9XaQ.png",
-          "thumb": "https://iili.io/DPvQ9XaQ.png",
-          "alt": {
-            "en": "Editorial design 04 visual 04",
-            "pt": "Visual de design editorial 04 — 04"
-          }
-        }
-      ]
+      "width": 1200,
+      "height": 900
     },
     {
       "id": "editorial-05",
@@ -4895,6 +4837,1139 @@
       },
       "width": 1200,
       "height": 900
+    }
+  ],
+  "drawings-projects": [
+    {
+      "id": "drawings-01",
+      "index": "01",
+      "isPlaceholder": false,
+      "year": "2026",
+      "url": "https://iili.io/WWE6JxUX.png",
+      "thumb": "https://iili.io/WWE6JxUX.png",
+      "category": {
+        "en": "Charcoal",
+        "pt": "Carvão"
+      },
+      "title": {
+        "en": "Drawing 01",
+        "pt": "Desenho 01"
+      },
+      "alt": {
+        "en": "Drawing 01 — Image 01",
+        "pt": "Desenho 01 — Imagem 01"
+      },
+      "description": {
+        "en": "Selected drawing series featuring 5 high-resolution images.",
+        "pt": "Série de desenho selecionada com 5 imagens em alta resolução."
+      },
+      "overview": {
+        "en": "Click any drawing below to open it full screen and inspect surface and line details with high-resolution zoom and pan.",
+        "pt": "Clique em qualquer desenho abaixo para o abrir em ecrã inteiro e explorar os detalhes de traço e textura com zoom em alta resolução."
+      },
+      "process": {
+        "en": "Replace with studio notes covering paper choice, drawing tools, and observational process.",
+        "pt": "Substituir por notas de estúdio sobre a escolha do papel, materiais de risco e processo de observação."
+      },
+      "medium": {
+        "en": "Charcoal on paper",
+        "pt": "Carvão sobre papel"
+      },
+      "support": {
+        "en": "Cotton rag paper",
+        "pt": "Papel de algodão"
+      },
+      "dimensions": "42 × 29.7 cm",
+      "location": {
+        "en": "Studio archive",
+        "pt": "Arquivo de estúdio"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/WWE6JxUX.png",
+          "thumb": "https://iili.io/WWE6JxUX.png",
+          "width": 4827,
+          "height": 3405,
+          "alt": {
+            "en": "Drawing 01 — 01",
+            "pt": "Desenho 01 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/8ecsqixz.png",
+          "thumb": "https://iili.io/8ecsqixz.png",
+          "width": 4875,
+          "height": 3364,
+          "alt": {
+            "en": "Drawing 01 — 02",
+            "pt": "Desenho 01 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/1FnuJvjY.png",
+          "thumb": "https://iili.io/1FnuJvjY.png",
+          "width": 4843,
+          "height": 3373,
+          "alt": {
+            "en": "Drawing 01 — 03",
+            "pt": "Desenho 01 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/h137s4xS.png",
+          "thumb": "https://iili.io/h137s4xS.png",
+          "width": 4875,
+          "height": 3340,
+          "alt": {
+            "en": "Drawing 01 — 04",
+            "pt": "Desenho 01 — 04"
+          }
+        },
+        {
+          "url": "https://iili.io/TAJ7S6HR.png",
+          "thumb": "https://iili.io/TAJ7S6HR.png",
+          "width": 3309,
+          "height": 4956,
+          "alt": {
+            "en": "Drawing 01 — 05",
+            "pt": "Desenho 01 — 05"
+          }
+        }
+      ]
+    },
+    {
+      "id": "drawings-02",
+      "index": "02",
+      "isPlaceholder": true,
+      "year": "2026",
+      "url": "/assets/artwork/drawings-placeholder.jpg",
+      "thumb": "/assets/artwork/drawings-placeholder.jpg",
+      "category": {
+        "en": "Graphite",
+        "pt": "Grafite"
+      },
+      "title": {
+        "en": "Drawing 02",
+        "pt": "Desenho 02"
+      },
+      "alt": {
+        "en": "Placeholder cover for Drawing 02 — graphite study on paper",
+        "pt": "Capa provisória do Desenho 02 — estudo em grafite sobre papel"
+      },
+      "description": {
+        "en": "Placeholder entry ready for a tonal study or line drawing series.",
+        "pt": "Entrada provisória pronta para um estudo tonal ou série de desenho de linha."
+      },
+      "overview": {
+        "en": "Upload one or more high-resolution images to enable full-resolution viewport zoom inspection.",
+        "pt": "Adiciona uma ou mais imagens em alta resolução para ativar a inspeção com zoom à resolução nativa."
+      },
+      "process": {
+        "en": "Placeholder notes ready to be updated with final process context.",
+        "pt": "Notas provisórias prontas a ser atualizadas com o contexto final do processo."
+      },
+      "medium": {
+        "en": "Graphite on paper",
+        "pt": "Grafite sobre papel"
+      },
+      "support": {
+        "en": "Acid-free drawing paper",
+        "pt": "Papel de desenho livre de ácido"
+      },
+      "dimensions": "50 × 35 cm",
+      "location": {
+        "en": "Studio archive",
+        "pt": "Arquivo de estúdio"
+      }
+    },
+    {
+      "id": "drawings-03",
+      "index": "03",
+      "isPlaceholder": true,
+      "year": "2026",
+      "url": "/assets/artwork/drawings-placeholder.jpg",
+      "thumb": "/assets/artwork/drawings-placeholder.jpg",
+      "category": {
+        "en": "Mixed study",
+        "pt": "Estudo misto"
+      },
+      "title": {
+        "en": "Drawing 03",
+        "pt": "Desenho 03"
+      },
+      "alt": {
+        "en": "Placeholder cover for Drawing 03 — studio drawing study",
+        "pt": "Capa provisória do Desenho 03 — estudo de desenho em estúdio"
+      },
+      "description": {
+        "en": "Placeholder entry ready for sketchbook pages or preparatory drawings.",
+        "pt": "Entrada provisória pronta para páginas de caderno ou desenhos preparatórios."
+      },
+      "overview": {
+        "en": "Send the artwork images and details whenever you are ready to replace this placeholder.",
+        "pt": "Envia as imagens e detalhes da obra quando quiseres substituir este espaço provisório."
+      },
+      "process": {
+        "en": "Placeholder notes ready for your final commentary.",
+        "pt": "Notas provisórias prontas para o teu comentário final."
+      },
+      "medium": {
+        "en": "Charcoal & graphite",
+        "pt": "Carvão e grafite"
+      },
+      "support": {
+        "en": "Sketchbook paper",
+        "pt": "Papel de caderno"
+      },
+      "dimensions": "29.7 × 21 cm",
+      "location": {
+        "en": "Studio archive",
+        "pt": "Arquivo de estúdio"
+      }
+    }
+  ],
+  "exhibitions-projects": [
+    {
+      "id": "exhibitions-01",
+      "index": "01",
+      "isPlaceholder": false,
+      "year": "2026",
+      "url": "https://iili.io/wektfMqC.jpg",
+      "thumb": "https://iili.io/wektfMqC.jpg",
+      "category": {
+        "en": "Group show",
+        "pt": "Exposição coletiva"
+      },
+      "title": {
+        "en": "Exhibition 01",
+        "pt": "Exposição 01"
+      },
+      "alt": {
+        "en": "Exhibition 01 — Image 01",
+        "pt": "Exposição 01 — Imagem 01"
+      },
+      "description": {
+        "en": "Exhibition documentation featuring 7 photographs.",
+        "pt": "Documentação expositiva com 7 fotografias."
+      },
+      "overview": {
+        "en": "Click any photograph below to open it full screen with high-resolution zoom and pan.",
+        "pt": "Clique em qualquer fotografia abaixo para a abrir em ecrã inteiro com zoom em alta resolução."
+      },
+      "process": {
+        "en": "Add curatorial statement, collaborators, and exhibition dates here.",
+        "pt": "Adiciona aqui o texto curatorial, colaboradores e datas da exposição."
+      },
+      "medium": {
+        "en": "Installation / mixed media",
+        "pt": "Instalação / técnica mista"
+      },
+      "support": {
+        "en": "Gallery presentation",
+        "pt": "Apresentação em galeria"
+      },
+      "dimensions": "Variable",
+      "location": {
+        "en": "Venue TBD",
+        "pt": "Local a definir"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/wektfMqC.jpg",
+          "thumb": "https://iili.io/wektfMqC.jpg",
+          "width": 1920,
+          "height": 1442,
+          "alt": {
+            "en": "Exhibition 01 — 01",
+            "pt": "Exposição 01 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/SEjSe1aP.png",
+          "thumb": "https://iili.io/SEjSe1aP.png",
+          "width": 4096,
+          "height": 3072,
+          "alt": {
+            "en": "Exhibition 01 — 02",
+            "pt": "Exposição 01 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/iVKBSN3o.jpg",
+          "thumb": "https://iili.io/iVKBSN3o.jpg",
+          "width": 4096,
+          "height": 3072,
+          "alt": {
+            "en": "Exhibition 01 — 03",
+            "pt": "Exposição 01 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/Z2X7DNDL.jpg",
+          "thumb": "https://iili.io/Z2X7DNDL.jpg",
+          "width": 720,
+          "height": 720,
+          "alt": {
+            "en": "Exhibition 01 — 04",
+            "pt": "Exposição 01 — 04"
+          }
+        },
+        {
+          "url": "https://iili.io/dX7igTbp.png",
+          "thumb": "https://iili.io/dX7igTbp.png",
+          "width": 4160,
+          "height": 3120,
+          "alt": {
+            "en": "Exhibition 01 — 05",
+            "pt": "Exposição 01 — 05"
+          }
+        },
+        {
+          "url": "https://iili.io/iGdPcQ53.jpg",
+          "thumb": "https://iili.io/iGdPcQ53.jpg",
+          "width": 4160,
+          "height": 3120,
+          "alt": {
+            "en": "Exhibition 01 — 06",
+            "pt": "Exposição 01 — 06"
+          }
+        },
+        {
+          "url": "https://iili.io/aYGChy4H.jpg",
+          "thumb": "https://iili.io/aYGChy4H.jpg",
+          "width": 4160,
+          "height": 3120,
+          "alt": {
+            "en": "Exhibition 01 — 07",
+            "pt": "Exposição 01 — 07"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exhibitions-02",
+      "index": "02",
+      "isPlaceholder": false,
+      "year": "2026",
+      "url": "https://iili.io/gptUc7X4.jpg",
+      "thumb": "https://iili.io/gptUc7X4.jpg",
+      "category": {
+        "en": "Solo show",
+        "pt": "Exposição individual"
+      },
+      "title": {
+        "en": "Exhibition 02",
+        "pt": "Exposição 02"
+      },
+      "alt": {
+        "en": "Exhibition 02 — Image 01",
+        "pt": "Exposição 02 — Imagem 01"
+      },
+      "description": {
+        "en": "Exhibition documentation featuring 6 photographs.",
+        "pt": "Documentação expositiva com 6 fotografias."
+      },
+      "overview": {
+        "en": "Click any photograph below to open it full screen with high-resolution zoom and pan.",
+        "pt": "Clique em qualquer fotografia abaixo para a abrir em ecrã inteiro com zoom em alta resolução."
+      },
+      "process": {
+        "en": "Replace with framing, sequencing, and hanging notes.",
+        "pt": "Substituir por notas de emolduramento, sequência e montagem."
+      },
+      "medium": {
+        "en": "Exhibition documentation",
+        "pt": "Documentação expositiva"
+      },
+      "support": {
+        "en": "Gallery space",
+        "pt": "Espaço expositivo"
+      },
+      "dimensions": "Variable",
+      "location": {
+        "en": "Venue TBD",
+        "pt": "Local a definir"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/gptUc7X4.jpg",
+          "thumb": "https://iili.io/gptUc7X4.jpg",
+          "width": 1400,
+          "height": 1051,
+          "alt": {
+            "en": "Exhibition 02 — 01",
+            "pt": "Exposição 02 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/71jZDK3h.jpg",
+          "thumb": "https://iili.io/71jZDK3h.jpg",
+          "width": 1400,
+          "height": 1051,
+          "alt": {
+            "en": "Exhibition 02 — 02",
+            "pt": "Exposição 02 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/dnviKyvS.jpg",
+          "thumb": "https://iili.io/dnviKyvS.jpg",
+          "width": 2787,
+          "height": 1398,
+          "alt": {
+            "en": "Exhibition 02 — 03",
+            "pt": "Exposição 02 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/Sn7agyWq.jpg",
+          "thumb": "https://iili.io/Sn7agyWq.jpg",
+          "width": 1920,
+          "height": 1442,
+          "alt": {
+            "en": "Exhibition 02 — 04",
+            "pt": "Exposição 02 — 04"
+          }
+        },
+        {
+          "url": "https://iili.io/VvzhNcUn.jpg",
+          "thumb": "https://iili.io/VvzhNcUn.jpg",
+          "width": 1400,
+          "height": 1051,
+          "alt": {
+            "en": "Exhibition 02 — 05",
+            "pt": "Exposição 02 — 05"
+          }
+        },
+        {
+          "url": "https://iili.io/smu1xJsP.jpg",
+          "thumb": "https://iili.io/smu1xJsP.jpg",
+          "width": 5628,
+          "height": 5628,
+          "alt": {
+            "en": "Exhibition 02 — 06",
+            "pt": "Exposição 02 — 06"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exhibitions-03",
+      "index": "03",
+      "isPlaceholder": true,
+      "year": "2026",
+      "url": "/assets/artwork/exhibitions-placeholder.jpg",
+      "thumb": "/assets/artwork/exhibitions-placeholder.jpg",
+      "category": {
+        "en": "Pop-up / open studio",
+        "pt": "Open studio"
+      },
+      "title": {
+        "en": "Exhibition 03",
+        "pt": "Exposição 03"
+      },
+      "alt": {
+        "en": "Placeholder cover for Exhibition 03 — gallery evening view",
+        "pt": "Capa provisória da Exposição 03 — vista noturna de galeria"
+      },
+      "description": {
+        "en": "Placeholder entry ready for an open studio, fair, or temporary installation.",
+        "pt": "Entrada provisória pronta para um open studio, feira ou instalação temporária."
+      },
+      "overview": {
+        "en": "Send installation photos and venue details to populate this exhibition page.",
+        "pt": "Envia as fotografias de instalação e os detalhes do espaço para preencher esta página."
+      },
+      "process": {
+        "en": "Placeholder notes ready to be customized.",
+        "pt": "Notas provisórias prontas a personalizar."
+      },
+      "medium": {
+        "en": "Installation / curation",
+        "pt": "Instalação / curadoria"
+      },
+      "support": {
+        "en": "Exhibition space",
+        "pt": "Espaço de exposição"
+      },
+      "dimensions": "Variable",
+      "location": {
+        "en": "Venue TBD",
+        "pt": "Local a definir"
+      }
+    }
+  ],
+  "paintings-projects": [
+    {
+      "id": "paintings-01",
+      "index": "01",
+      "isPlaceholder": true,
+      "year": "2026",
+      "url": "/assets/artwork/paintings-placeholder.jpg",
+      "thumb": "/assets/artwork/paintings-placeholder.jpg",
+      "category": {
+        "en": "Oil on canvas",
+        "pt": "Óleo sobre tela"
+      },
+      "title": {
+        "en": "Painting 01",
+        "pt": "Pintura 01"
+      },
+      "alt": {
+        "en": "Placeholder cover for Painting 01 — textured oil canvas detail",
+        "pt": "Capa provisória da Pintura 01 — detalhe de tela a óleo texturada"
+      },
+      "description": {
+        "en": "Placeholder entry ready for an oil, acrylic, or mixed-media painting.",
+        "pt": "Entrada provisória pronta para uma pintura a óleo, acrílico ou técnica mista."
+      },
+      "overview": {
+        "en": "High-resolution inspection preserves brushwork, canvas weave, and layered impasto when zoomed in.",
+        "pt": "A inspeção em alta resolução preserva a pincelada, a textura da tela e as camadas de empaste ao ampliar."
+      },
+      "process": {
+        "en": "Replace with notes about color palette, layering, drying time, and surface treatment.",
+        "pt": "Substituir por notas sobre paleta cromática, camadas, tempo de secagem e tratamento de superfície."
+      },
+      "medium": {
+        "en": "Oil on canvas",
+        "pt": "Óleo sobre tela"
+      },
+      "support": {
+        "en": "Stretched linen canvas",
+        "pt": "Tela de linho esticada"
+      },
+      "dimensions": "80 × 60 cm",
+      "location": {
+        "en": "Studio archive",
+        "pt": "Arquivo de estúdio"
+      }
+    },
+    {
+      "id": "paintings-02",
+      "index": "02",
+      "isPlaceholder": true,
+      "year": "2026",
+      "url": "/assets/artwork/paintings-placeholder.jpg",
+      "thumb": "/assets/artwork/paintings-placeholder.jpg",
+      "category": {
+        "en": "Acrylic",
+        "pt": "Acrílico"
+      },
+      "title": {
+        "en": "Painting 02",
+        "pt": "Pintura 02"
+      },
+      "alt": {
+        "en": "Placeholder cover for Painting 02 — palette knives and impasto edge",
+        "pt": "Capa provisória da Pintura 02 — espátulas e bordo com empaste"
+      },
+      "description": {
+        "en": "Placeholder entry ready for canvas works, diptychs, or detail shots.",
+        "pt": "Entrada provisória pronta para obras em tela, dípticos ou fotografias de detalhe."
+      },
+      "overview": {
+        "en": "Add full-front views alongside macro surface crops to highlight texture and pigment.",
+        "pt": "Adiciona vistas frontais completas junto com planos macro para destacar textura e pigmento."
+      },
+      "process": {
+        "en": "Placeholder notes ready to be updated with final painting details.",
+        "pt": "Notas provisórias prontas a atualizar com os detalhes finais da pintura."
+      },
+      "medium": {
+        "en": "Acrylic on canvas",
+        "pt": "Acrílico sobre tela"
+      },
+      "support": {
+        "en": "Cotton canvas",
+        "pt": "Tela de algodão"
+      },
+      "dimensions": "100 × 80 cm",
+      "location": {
+        "en": "Studio archive",
+        "pt": "Arquivo de estúdio"
+      }
+    },
+    {
+      "id": "paintings-03",
+      "index": "03",
+      "isPlaceholder": true,
+      "year": "2026",
+      "url": "/assets/artwork/paintings-placeholder.jpg",
+      "thumb": "/assets/artwork/paintings-placeholder.jpg",
+      "category": {
+        "en": "Mixed media",
+        "pt": "Técnica mista"
+      },
+      "title": {
+        "en": "Painting 03",
+        "pt": "Pintura 03"
+      },
+      "alt": {
+        "en": "Placeholder cover for Painting 03 — layered painted surface",
+        "pt": "Capa provisória da Pintura 03 — superfície pintada em camadas"
+      },
+      "description": {
+        "en": "Placeholder entry ready for panel paintings or experimental pigment studies.",
+        "pt": "Entrada provisória pronta para pinturas sobre painel ou estudos experimentais de pigmento."
+      },
+      "overview": {
+        "en": "Send the painting photos and specifications whenever you are ready to replace this slot.",
+        "pt": "Envia as fotografias e especificações da pintura quando quiseres substituir este espaço."
+      },
+      "process": {
+        "en": "Placeholder notes ready for your final commentary.",
+        "pt": "Notas provisórias prontas para o teu comentário final."
+      },
+      "medium": {
+        "en": "Mixed media on panel",
+        "pt": "Técnica mista sobre painel"
+      },
+      "support": {
+        "en": "Wood panel",
+        "pt": "Painel de madeira"
+      },
+      "dimensions": "60 × 50 cm",
+      "location": {
+        "en": "Studio archive",
+        "pt": "Arquivo de estúdio"
+      }
+    }
+  ],
+  "communication-design-projects": [
+    {
+      "id": "comm-01",
+      "index": "01",
+      "isPlaceholder": false,
+      "year": "2026",
+      "url": "https://iili.io/iEuW1aBk.jpg",
+      "thumb": "https://iili.io/iEuW1aBk.jpg",
+      "category": {
+        "en": "Campaign",
+        "pt": "Campanha"
+      },
+      "title": {
+        "en": "Communication Project 01",
+        "pt": "Projeto de Comunicação 01"
+      },
+      "alt": {
+        "en": "Communication Project 01 — Image 01",
+        "pt": "Projeto de Comunicação 01 — Imagem 01"
+      },
+      "description": {
+        "en": "Communication design project featuring 4 visual pieces.",
+        "pt": "Projeto de design de comunicação com 4 peças visuais."
+      },
+      "overview": {
+        "en": "Click any visual below to open it full screen and inspect layout and typography details with high-resolution zoom and pan.",
+        "pt": "Clique em qualquer peça abaixo para a abrir em ecrã inteiro e explorar os detalhes de layout e tipografia com zoom em alta resolução."
+      },
+      "goals": {
+        "en": [
+          "Establish a clear visual hierarchy across print and digital touchpoints.",
+          "Communicate the core message quickly and consistently.",
+          "Support high-resolution detail inspection for typography and grid structure."
+        ],
+        "pt": [
+          "Estabelecer uma hierarquia visual clara em suportes impressos e digitais.",
+          "Comunicar a mensagem central de forma rápida e consistente.",
+          "Permitir a inspeção em alta resolução da tipografia e estrutura de grelha."
+        ]
+      },
+      "process": {
+        "en": "Replace with studio notes covering research, typographic decisions, color strategy, and rollout.",
+        "pt": "Substituir por notas de estúdio sobre investigação, escolhas tipográficas, estratégia cromática e implementação."
+      },
+      "role": {
+        "en": "Communication Design",
+        "pt": "Design de Comunicação"
+      },
+      "format": {
+        "en": "Posters, digital assets & print collateral",
+        "pt": "Cartazes, ativos digitais e material impresso"
+      },
+      "scope": "Print & Digital",
+      "tools": {
+        "en": "Adobe InDesign, Illustrator, Photoshop",
+        "pt": "Adobe InDesign, Illustrator, Photoshop"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/iEuW1aBk.jpg",
+          "thumb": "https://iili.io/iEuW1aBk.jpg",
+          "width": 720,
+          "height": 720,
+          "alt": {
+            "en": "Communication Project 01 — 01",
+            "pt": "Projeto de Comunicação 01 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/jt99bGKi.png",
+          "thumb": "https://iili.io/jt99bGKi.png",
+          "width": 2000,
+          "height": 2000,
+          "alt": {
+            "en": "Communication Project 01 — 02",
+            "pt": "Projeto de Comunicação 01 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/B6ok38Yz.png",
+          "thumb": "https://iili.io/B6ok38Yz.png",
+          "width": 2000,
+          "height": 2000,
+          "alt": {
+            "en": "Communication Project 01 — 03",
+            "pt": "Projeto de Comunicação 01 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/DPvQ9XaQ.png",
+          "thumb": "https://iili.io/DPvQ9XaQ.png",
+          "width": 2000,
+          "height": 2000,
+          "alt": {
+            "en": "Communication Project 01 — 04",
+            "pt": "Projeto de Comunicação 01 — 04"
+          }
+        }
+      ]
+    },
+    {
+      "id": "comm-02",
+      "index": "02",
+      "isPlaceholder": false,
+      "year": "2026",
+      "url": "https://iili.io/CyaRvY71.jpg",
+      "thumb": "https://iili.io/CyaRvY71.jpg",
+      "category": {
+        "en": "Visual system",
+        "pt": "Sistema visual"
+      },
+      "title": {
+        "en": "Communication Project 02",
+        "pt": "Projeto de Comunicação 02"
+      },
+      "alt": {
+        "en": "Communication Project 02 — Image 01",
+        "pt": "Projeto de Comunicação 02 — Imagem 01"
+      },
+      "description": {
+        "en": "Communication design project featuring 3 visual pieces.",
+        "pt": "Projeto de design de comunicação com 3 peças visuais."
+      },
+      "overview": {
+        "en": "Click any visual below to open it full screen and inspect layout and typography details with high-resolution zoom and pan.",
+        "pt": "Clique em qualquer peça abaixo para a abrir em ecrã inteiro e explorar os detalhes de layout e tipografia com zoom em alta resolução."
+      },
+      "goals": {
+        "en": [
+          "Build a modular layout system adaptable to diverse formats.",
+          "Maintain strong readability from distance and up close.",
+          "Keep art direction cohesive across physical and screen media."
+        ],
+        "pt": [
+          "Criar um sistema modular adaptável a diferentes formatos.",
+          "Manter elevada legibilidade ao longe e ao perto.",
+          "Garantir coerência visual entre suportes físicos e digitais."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes ready to be replaced with final project process.",
+        "pt": "Notas provisórias prontas a substituir pelo processo final do projeto."
+      },
+      "role": {
+        "en": "Communication Design",
+        "pt": "Design de Comunicação"
+      },
+      "format": {
+        "en": "Signage, flyers & social templates",
+        "pt": "Sinalética, folhetos e templates sociais"
+      },
+      "scope": "Identity & Print",
+      "tools": {
+        "en": "Figma, Illustrator, InDesign",
+        "pt": "Figma, Illustrator, InDesign"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/CyaRvY71.jpg",
+          "thumb": "https://iili.io/CyaRvY71.jpg",
+          "width": 720,
+          "height": 720,
+          "alt": {
+            "en": "Communication Project 02 — 01",
+            "pt": "Projeto de Comunicação 02 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/QS9LUBMS.png",
+          "thumb": "https://iili.io/QS9LUBMS.png",
+          "width": 4288,
+          "height": 2848,
+          "alt": {
+            "en": "Communication Project 02 — 02",
+            "pt": "Projeto de Comunicação 02 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/Jki5Gjrj.png",
+          "thumb": "https://iili.io/Jki5Gjrj.png",
+          "width": 668,
+          "height": 1002,
+          "alt": {
+            "en": "Communication Project 02 — 03",
+            "pt": "Projeto de Comunicação 02 — 03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "comm-03",
+      "index": "03",
+      "isPlaceholder": false,
+      "year": "2026",
+      "url": "https://iili.io/8yjGSeBN.jpg",
+      "thumb": "https://iili.io/8yjGSeBN.jpg",
+      "category": {
+        "en": "Poster & print",
+        "pt": "Cartaz e impressão"
+      },
+      "title": {
+        "en": "Communication Project 03",
+        "pt": "Projeto de Comunicação 03"
+      },
+      "alt": {
+        "en": "Communication Project 03 — Image 01",
+        "pt": "Projeto de Comunicação 03 — Imagem 01"
+      },
+      "description": {
+        "en": "Communication design project featuring 4 visual pieces.",
+        "pt": "Projeto de design de comunicação com 4 peças visuais."
+      },
+      "overview": {
+        "en": "Click any visual below to open it full screen and inspect layout and typography details with high-resolution zoom and pan.",
+        "pt": "Clique em qualquer peça abaixo para a abrir em ecrã inteiro e explorar os detalhes de layout e tipografia com zoom em alta resolução."
+      },
+      "goals": {
+        "en": [
+          "Pair expressive typography with disciplined grid alignment.",
+          "Prepare clean print-ready production files and digital adaptations."
+        ],
+        "pt": [
+          "Combinar tipografia expressiva com rigor de grelha.",
+          "Preparar ficheiros prontos a imprimir e adaptações digitais."
+        ]
+      },
+      "process": {
+        "en": "Placeholder notes ready for your final commentary.",
+        "pt": "Notas provisórias prontas para o teu comentário final."
+      },
+      "role": {
+        "en": "Communication Design",
+        "pt": "Design de Comunicação"
+      },
+      "format": {
+        "en": "Posters, programs & digital banners",
+        "pt": "Cartazes, programas e banners digitais"
+      },
+      "scope": "Print & Digital",
+      "tools": {
+        "en": "InDesign, Photoshop, Illustrator",
+        "pt": "InDesign, Photoshop, Illustrator"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/8yjGSeBN.jpg",
+          "thumb": "https://iili.io/8yjGSeBN.jpg",
+          "width": 720,
+          "height": 720,
+          "alt": {
+            "en": "Communication Project 03 — 01",
+            "pt": "Projeto de Comunicação 03 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/r1sKbWnH.png",
+          "thumb": "https://iili.io/r1sKbWnH.png",
+          "width": 2300,
+          "height": 2400,
+          "alt": {
+            "en": "Communication Project 03 — 02",
+            "pt": "Projeto de Comunicação 03 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/om7nfJi3.png",
+          "thumb": "https://iili.io/om7nfJi3.png",
+          "width": 2300,
+          "height": 2400,
+          "alt": {
+            "en": "Communication Project 03 — 03",
+            "pt": "Projeto de Comunicação 03 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/pL7wkewj.png",
+          "thumb": "https://iili.io/pL7wkewj.png",
+          "width": 2300,
+          "height": 2400,
+          "alt": {
+            "en": "Communication Project 03 — 04",
+            "pt": "Projeto de Comunicação 03 — 04"
+          }
+        }
+      ]
+    },
+    {
+      "id": "comm-04",
+      "index": "04",
+      "isPlaceholder": false,
+      "year": "2026",
+      "url": "https://iili.io/HF3jqGRV.jpg",
+      "thumb": "https://iili.io/HF3jqGRV.jpg",
+      "category": {
+        "en": "Communication design",
+        "pt": "Design de comunicação"
+      },
+      "title": {
+        "en": "Communication Project 04",
+        "pt": "Projeto de Comunicação 04"
+      },
+      "alt": {
+        "en": "Communication Project 04 — Image 01",
+        "pt": "Projeto de Comunicação 04 — Imagem 01"
+      },
+      "description": {
+        "en": "Communication design project featuring 4 visual pieces.",
+        "pt": "Projeto de design de comunicação com 4 peças visuais."
+      },
+      "overview": {
+        "en": "Click any visual below to open it full screen and inspect layout and typography details with high-resolution zoom and pan.",
+        "pt": "Clique em qualquer peça abaixo para a abrir em ecrã inteiro e explorar os detalhes de layout e tipografia com zoom em alta resolução."
+      },
+      "goals": {
+        "en": [
+          "Establish clear visual hierarchy across deliverables.",
+          "Keep typography, layout, and tone cohesive throughout the system."
+        ],
+        "pt": [
+          "Estabelecer uma hierarquia visual clara em todos os entregáveis.",
+          "Manter coerência de tipografia, layout e tom em todo o sistema."
+        ]
+      },
+      "process": {
+        "en": "Project process notes ready to be expanded with final commentary.",
+        "pt": "Notas de processo prontas a ser expandidas com o comentário final."
+      },
+      "role": {
+        "en": "Communication Design",
+        "pt": "Design de Comunicação"
+      },
+      "format": {
+        "en": "Posters, digital assets & print collateral",
+        "pt": "Cartazes, ativos digitais e material impresso"
+      },
+      "scope": "Print & Digital",
+      "tools": {
+        "en": "Adobe InDesign, Illustrator, Photoshop",
+        "pt": "Adobe InDesign, Illustrator, Photoshop"
+      },
+      "gallery": [
+        {
+          "url": "https://iili.io/HF3jqGRV.jpg",
+          "thumb": "https://iili.io/HF3jqGRV.jpg",
+          "width": 720,
+          "height": 720,
+          "alt": {
+            "en": "Communication Project 04 — 01",
+            "pt": "Projeto de Comunicação 04 — 01"
+          }
+        },
+        {
+          "url": "https://iili.io/QbsXfS48.jpg",
+          "thumb": "https://iili.io/QbsXfS48.jpg",
+          "width": 1920,
+          "height": 1344,
+          "alt": {
+            "en": "Communication Project 04 — 02",
+            "pt": "Projeto de Comunicação 04 — 02"
+          }
+        },
+        {
+          "url": "https://iili.io/RWy7gdy3.jpg",
+          "thumb": "https://iili.io/RWy7gdy3.jpg",
+          "width": 1920,
+          "height": 1280,
+          "alt": {
+            "en": "Communication Project 04 — 03",
+            "pt": "Projeto de Comunicação 04 — 03"
+          }
+        },
+        {
+          "url": "https://iili.io/c8BtYCJG.png",
+          "thumb": "https://iili.io/c8BtYCJG.png",
+          "width": 797,
+          "height": 1127,
+          "alt": {
+            "en": "Communication Project 04 — 04",
+            "pt": "Projeto de Comunicação 04 — 04"
+          }
+        }
+      ]
+    }
+  ],
+  "printmaking": [
+    {
+      "url": "https://iili.io/n6gebYm1.png",
+      "thumb": "https://iili.io/n6gebYm1.png",
+      "width": 3572,
+      "height": 2356,
+      "alt": {
+        "en": "Printmaking — #01",
+        "pt": "Gravura — #01"
+      }
+    },
+    {
+      "url": "https://iili.io/h2J6VKUp.png",
+      "thumb": "https://iili.io/h2J6VKUp.png",
+      "width": 2550,
+      "height": 3506,
+      "alt": {
+        "en": "Printmaking — #02",
+        "pt": "Gravura — #02"
+      }
+    },
+    {
+      "url": "https://iili.io/H4RxGDtW.png",
+      "thumb": "https://iili.io/H4RxGDtW.png",
+      "width": 4431,
+      "height": 3518,
+      "alt": {
+        "en": "Printmaking — #03",
+        "pt": "Gravura — #03"
+      }
+    },
+    {
+      "url": "https://iili.io/8ptFkt7T.png",
+      "thumb": "https://iili.io/8ptFkt7T.png",
+      "width": 5100,
+      "height": 3709,
+      "alt": {
+        "en": "Printmaking — #04",
+        "pt": "Gravura — #04"
+      }
+    },
+    {
+      "url": "https://iili.io/GsEBfvr9.png",
+      "thumb": "https://iili.io/GsEBfvr9.png",
+      "width": 2338,
+      "height": 1496,
+      "alt": {
+        "en": "Printmaking — #05",
+        "pt": "Gravura — #05"
+      }
+    },
+    {
+      "url": "https://iili.io/ocN6onJw.png",
+      "thumb": "https://iili.io/ocN6onJw.png",
+      "width": 5092,
+      "height": 1194,
+      "alt": {
+        "en": "Printmaking — #06",
+        "pt": "Gravura — #06"
+      }
+    },
+    {
+      "url": "https://iili.io/bJxiByFH.png",
+      "thumb": "https://iili.io/bJxiByFH.png",
+      "width": 3484,
+      "height": 2388,
+      "alt": {
+        "en": "Printmaking — #07",
+        "pt": "Gravura — #07"
+      }
+    },
+    {
+      "url": "https://iili.io/9TjXdWTd.png",
+      "thumb": "https://iili.io/9TjXdWTd.png",
+      "width": 1878,
+      "height": 4840,
+      "alt": {
+        "en": "Printmaking — #08",
+        "pt": "Gravura — #08"
+      }
+    },
+    {
+      "url": "https://iili.io/P5keREz6.png",
+      "thumb": "https://iili.io/P5keREz6.png",
+      "width": 4583,
+      "height": 4570,
+      "alt": {
+        "en": "Printmaking — #09",
+        "pt": "Gravura — #09"
+      }
+    },
+    {
+      "url": "https://iili.io/hfgYZ8b6.png",
+      "thumb": "https://iili.io/hfgYZ8b6.png",
+      "width": 3516,
+      "height": 4976,
+      "alt": {
+        "en": "Printmaking — #10",
+        "pt": "Gravura — #10"
+      }
+    },
+    {
+      "url": "https://iili.io/bDSKMyXN.png",
+      "thumb": "https://iili.io/bDSKMyXN.png",
+      "width": 4925,
+      "height": 4912,
+      "alt": {
+        "en": "Printmaking — #11",
+        "pt": "Gravura — #11"
+      }
+    },
+    {
+      "url": "https://iili.io/EqdJWtJS.png",
+      "thumb": "https://iili.io/EqdJWtJS.png",
+      "width": 5100,
+      "height": 7013,
+      "alt": {
+        "en": "Printmaking — #12",
+        "pt": "Gravura — #12"
+      }
+    },
+    {
+      "url": "https://iili.io/CCLbwxPn.png",
+      "thumb": "https://iili.io/CCLbwxPn.png",
+      "width": 5100,
+      "height": 7013,
+      "alt": {
+        "en": "Printmaking — #13",
+        "pt": "Gravura — #13"
+      }
+    },
+    {
+      "url": "https://iili.io/RPSc1Eo2.png",
+      "thumb": "https://iili.io/RPSc1Eo2.png",
+      "width": 5100,
+      "height": 7013,
+      "alt": {
+        "en": "Printmaking — #14",
+        "pt": "Gravura — #14"
+      }
+    },
+    {
+      "url": "https://iili.io/wXnMGLWm.png",
+      "thumb": "https://iili.io/wXnMGLWm.png",
+      "width": 5100,
+      "height": 7013,
+      "alt": {
+        "en": "Printmaking — #15",
+        "pt": "Gravura — #15"
+      }
     }
   ]
 }

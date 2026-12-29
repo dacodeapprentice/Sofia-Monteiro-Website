@@ -15,10 +15,15 @@ class LightboxViewer {
     this.isOpen = false;
     this.zoom = 1;
     this.minZoom = 1;
-    this.maxZoom = 3.5;
-    this.zoomStep = 0.35;
+    this.maxZoom = 8;
+    this.zoomStep = 0.5;
     this.panX = 0;
     this.panY = 0;
+    this.baseW = 0;
+    this.baseH = 0;
+    this.isGif = false;
+    this.rafId = null;
+    this.tweenId = null;
     this.isDragging = false;
     this.hasDragged = false;
     this.suppressNextClick = false;
@@ -32,6 +37,7 @@ class LightboxViewer {
     this.lastTriggerElement = null;
 
     this.dom = null;
+    this.detailCtx = null;
     this.initDOM();
     this.bindGlobalEvents();
   }
@@ -80,10 +86,14 @@ class LightboxViewer {
 
   initDOM() {
     if (document.getElementById('sofia-lightbox-overlay')) {
+      const overlay = document.getElementById('sofia-lightbox-overlay');
+      const detailCanvas = document.getElementById('lightbox-detail-canvas');
       this.dom = {
-        overlay: document.getElementById('sofia-lightbox-overlay'),
+        overlay,
         stage: document.getElementById('lightbox-stage'),
         image: document.getElementById('lightbox-image'),
+        detailCanvas,
+        zoomReadout: document.getElementById('lightbox-zoom-readout'),
         counter: document.getElementById('lightbox-counter'),
         caption: document.getElementById('lightbox-caption'),
         prevBtn: document.getElementById('lightbox-prev-btn'),
@@ -93,6 +103,7 @@ class LightboxViewer {
         resetZoomBtn: document.getElementById('lightbox-reset-btn'),
         closeBtn: document.getElementById('lightbox-close-btn')
       };
+      this.detailCtx = detailCanvas ? detailCanvas.getContext('2d') : null;
       return;
     }
 
@@ -115,6 +126,13 @@ class LightboxViewer {
         </div>
 
         <div class="flex items-center gap-1.5 sm:gap-2">
+          <!-- Live Zoom Percentage Readout -->
+          <span
+            id="lightbox-zoom-readout"
+            class="hidden font-mono text-[11px] sm:text-xs font-medium text-teal-300 tabular-nums px-1.5 select-none"
+            aria-live="polite"
+          >100%</span>
+
           <!-- Zoom In Button -->
           <button
             type="button"
@@ -189,17 +207,23 @@ class LightboxViewer {
           </svg>
         </button>
 
-        <!-- Current Active Image Container -->
-        <div id="lightbox-img-wrapper" class="relative max-w-full max-h-full flex items-center justify-center cursor-default">
-          <img
-            id="lightbox-image"
-            src=""
-            alt=""
-            referrerpolicy="no-referrer"
-            class="max-w-[88vw] max-h-[76vh] object-contain rounded-xl shadow-2xl transition-transform duration-150 ease-out will-change-transform"
-            draggable="false"
-          />
-        </div>
+        <!-- Current Active Image (sized directly, no CSS transform: scale blur) -->
+        <img
+          id="lightbox-image"
+          src=""
+          alt=""
+          decoding="async"
+          referrerpolicy="no-referrer"
+          class="absolute object-contain rounded-xl shadow-2xl select-none max-w-none max-h-none"
+          draggable="false"
+        />
+
+        <!-- Full-Resolution Viewport Region Canvas (only renders visible zoomed area at native DPR) -->
+        <canvas
+          id="lightbox-detail-canvas"
+          class="absolute pointer-events-none hidden"
+          aria-hidden="true"
+        ></canvas>
 
         <!-- Next Arrow Button -->
         <button
@@ -225,11 +249,13 @@ class LightboxViewer {
 
     document.body.appendChild(overlay);
 
+    const detailCanvas = overlay.querySelector('#lightbox-detail-canvas');
     this.dom = {
       overlay,
       stage: overlay.querySelector('#lightbox-stage'),
-      imgWrapper: overlay.querySelector('#lightbox-img-wrapper'),
       image: overlay.querySelector('#lightbox-image'),
+      detailCanvas,
+      zoomReadout: overlay.querySelector('#lightbox-zoom-readout'),
       counter: overlay.querySelector('#lightbox-counter'),
       caption: overlay.querySelector('#lightbox-caption'),
       prevBtn: overlay.querySelector('#lightbox-prev-btn'),
@@ -239,6 +265,7 @@ class LightboxViewer {
       resetZoomBtn: overlay.querySelector('#lightbox-reset-btn'),
       closeBtn: overlay.querySelector('#lightbox-close-btn')
     };
+    this.detailCtx = detailCanvas ? detailCanvas.getContext('2d') : null;
 
     this.bindDOMEvents();
   }
@@ -289,13 +316,9 @@ class LightboxViewer {
         }
         return;
       }
-      const isBackdropTarget = e.target === stage || e.target.id === 'lightbox-img-wrapper';
+      const isBackdropTarget = e.target === stage;
       if (!isBackdropTarget) return;
-      if (
-        this.pointerDownTarget &&
-        this.pointerDownTarget !== stage &&
-        this.pointerDownTarget.id !== 'lightbox-img-wrapper'
-      ) {
+      if (this.pointerDownTarget && this.pointerDownTarget !== stage) {
         this.pointerDownTarget = null;
         return;
       }
@@ -306,10 +329,11 @@ class LightboxViewer {
     // Double-click on photo toggles zoom toward cursor
     image.addEventListener('dblclick', (e) => {
       e.stopPropagation();
-      if (this.zoom > 1) {
-        this.resetZoom();
+      if (this.zoom > 1.02) {
+        this.resetZoom(true);
       } else {
-        this.zoomTo(2, e.clientX, e.clientY, true);
+        const target = Math.min(this.maxZoom, Math.max(2, this.getNativeFitRatio()));
+        this.zoomTo(Math.min(target, 3), e.clientX, e.clientY, true);
       }
     });
 
@@ -324,11 +348,11 @@ class LightboxViewer {
         // Scale step gently for smooth mouse wheel & trackpad zooming
         const rawDelta = e.deltaMode === 1 ? e.deltaY * 32 : e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY;
         const clamped = Math.max(-120, Math.min(120, rawDelta));
-        const factor = Math.pow(0.9965, clamped);
-        const targetZoom = Math.min(this.maxZoom, Math.max(this.minZoom, Number((this.zoom * factor).toFixed(3))));
+        const factor = Math.pow(0.996, clamped);
+        const targetZoom = Math.min(this.maxZoom, Math.max(this.minZoom, this.zoom * factor));
         const finalZoom = targetZoom <= 1.02 ? 1 : targetZoom;
 
-        if (finalZoom !== this.zoom) {
+        if (Math.abs(finalZoom - this.zoom) > 0.0005) {
           this.zoomTo(finalZoom, e.clientX, e.clientY, false);
         }
       },
@@ -342,6 +366,7 @@ class LightboxViewer {
       if (e.pointerType === 'mouse' && e.button !== 0) return;
       if (this.zoom <= 1) return;
 
+      this.cancelTween();
       e.preventDefault();
       this.isDragging = true;
       this.hasDragged = false;
@@ -360,7 +385,6 @@ class LightboxViewer {
 
       if (!this.hasDragged && Math.hypot(dx, dy) > 4) {
         this.hasDragged = true;
-        image.classList.remove('transition-transform', 'duration-150');
         image.style.cursor = 'grabbing';
         try {
           stage.setPointerCapture?.(e.pointerId);
@@ -370,7 +394,8 @@ class LightboxViewer {
       if (this.hasDragged) {
         this.panX = this.initialPanX + dx;
         this.panY = this.initialPanY + dy;
-        this.applyTransform();
+        this.clampPan();
+        this.scheduleRender();
       }
     };
 
@@ -393,8 +418,7 @@ class LightboxViewer {
         } catch (_) {}
       }
 
-      image.classList.add('transition-transform', 'duration-150');
-      image.style.cursor = this.zoom > 1 ? 'grab' : 'default';
+      this.scheduleRender();
     };
 
     stage.addEventListener('pointerdown', onPointerDown);
@@ -445,6 +469,14 @@ class LightboxViewer {
     window.addEventListener('languagechange', () => {
       this.updateLabels();
       this.updateCaption();
+    });
+
+    // Keep fitted dimensions & crisp detail canvas aligned on window resize
+    window.addEventListener('resize', () => {
+      if (!this.isOpen) return;
+      this.computeBaseLayout();
+      this.clampPan();
+      this.scheduleRender();
     });
   }
 
@@ -524,65 +556,288 @@ class LightboxViewer {
     }
   }
 
-  applyTransform() {
-    if (!this.dom || !this.dom.image) return;
-    this.dom.image.style.transform = `translate(${this.panX}px, ${this.panY}px) scale(${this.zoom})`;
-    this.dom.image.style.cursor = this.zoom > 1 ? (this.isDragging && this.hasDragged ? 'grabbing' : 'grab') : 'default';
-    if (this.dom.stage) {
-      this.dom.stage.style.cursor = this.zoom > 1 ? (this.isDragging && this.hasDragged ? 'grabbing' : 'grab') : 'zoom-out';
+  getNativeFitRatio() {
+    const img = this.dom && this.dom.image;
+    if (!img || !img.naturalWidth || !this.baseW) return 2;
+    return img.naturalWidth / this.baseW;
+  }
+
+  computeBaseLayout() {
+    if (!this.dom || !this.dom.stage || !this.dom.image) return;
+    const { stage, image } = this.dom;
+    const stageW = stage.clientWidth;
+    const stageH = stage.clientHeight;
+    if (!stageW || !stageH) return;
+
+    const maxW = stageW * 0.88;
+    const maxH = stageH * 0.88;
+    const natW = image.naturalWidth;
+    const natH = image.naturalHeight;
+
+    if (natW > 0 && natH > 0) {
+      const ratio = Math.min(maxW / natW, maxH / natH);
+      this.baseW = natW * ratio;
+      this.baseH = natH * ratio;
+      // Allow zooming past 1:1 native pixel resolution for ultra high-res assets (capped at 12x)
+      const nativeScale = Math.max(natW / Math.max(1, this.baseW), natH / Math.max(1, this.baseH));
+      this.maxZoom = Math.max(4, Math.min(12, Math.ceil(nativeScale * 1.5)));
+    } else {
+      this.baseW = maxW;
+      this.baseH = maxH;
+      this.maxZoom = 8;
     }
   }
 
-  resetZoom() {
-    this.zoom = 1;
-    this.panX = 0;
-    this.panY = 0;
-    if (this.dom && this.dom.image) {
-      this.dom.image.classList.add('transition-transform', 'duration-150');
-      this.applyTransform();
-    }
-  }
-
-  zoomIn() {
-    this.zoomTo(Math.min(this.maxZoom, Number((this.zoom + this.zoomStep).toFixed(2))), null, null, true);
-  }
-
-  zoomOut() {
-    this.zoomTo(Math.max(this.minZoom, Number((this.zoom - this.zoomStep).toFixed(2))), null, null, true);
-  }
-
-  zoomTo(newZoom, focusX = null, focusY = null, smooth = true) {
-    const oldZoom = this.zoom;
-    const clampedZoom = Math.min(this.maxZoom, Math.max(this.minZoom, newZoom));
-    this.zoom = clampedZoom;
-
-    if (this.zoom <= 1) {
+  clampPan() {
+    if (!this.dom || !this.dom.stage || this.zoom <= 1) {
       this.panX = 0;
       this.panY = 0;
-    } else if (focusX !== null && focusY !== null && this.dom && this.dom.imgWrapper && oldZoom !== clampedZoom) {
-      const rect = this.dom.imgWrapper.getBoundingClientRect();
-      const cx = rect.left + rect.width / 2;
-      const cy = rect.top + rect.height / 2;
-      const offsetX = focusX - cx;
-      const offsetY = focusY - cy;
-      const ratio = clampedZoom / oldZoom;
-      this.panX = offsetX - (offsetX - this.panX) * ratio;
-      this.panY = offsetY - (offsetY - this.panY) * ratio;
-    } else if (oldZoom > 0 && oldZoom !== clampedZoom) {
-      const ratio = clampedZoom / oldZoom;
-      this.panX *= ratio;
-      this.panY *= ratio;
+      return;
+    }
+    const stageW = this.dom.stage.clientWidth;
+    const stageH = this.dom.stage.clientHeight;
+    const dispW = this.baseW * this.zoom;
+    const dispH = this.baseH * this.zoom;
+    const maxPanX = Math.max(0, (dispW - stageW * 0.86) / 2);
+    const maxPanY = Math.max(0, (dispH - stageH * 0.86) / 2);
+    this.panX = Math.max(-maxPanX, Math.min(maxPanX, this.panX));
+    this.panY = Math.max(-maxPanY, Math.min(maxPanY, this.panY));
+  }
+
+  cancelTween() {
+    if (this.tweenId !== null) {
+      cancelAnimationFrame(this.tweenId);
+      this.tweenId = null;
+    }
+  }
+
+  hideDetailCanvas() {
+    if (this.dom && this.dom.detailCanvas) {
+      this.dom.detailCanvas.classList.add('hidden');
+      if (this.detailCtx) {
+        this.detailCtx.clearRect(0, 0, this.dom.detailCanvas.width, this.dom.detailCanvas.height);
+      }
+    }
+  }
+
+  scheduleRender() {
+    if (this.rafId !== null) return;
+    this.rafId = requestAnimationFrame(() => {
+      this.rafId = null;
+      this.renderFrame();
+    });
+  }
+
+  renderFrame() {
+    if (!this.dom || !this.dom.stage || !this.dom.image) return;
+    const { stage, image, detailCanvas, zoomReadout } = this.dom;
+    const stageW = stage.clientWidth;
+    const stageH = stage.clientHeight;
+    if (!stageW || !stageH) return;
+
+    if (!this.baseW || !this.baseH) {
+      this.computeBaseLayout();
     }
 
-    if (this.dom && this.dom.image) {
-      if (smooth) {
-        this.dom.image.classList.add('transition-transform', 'duration-150');
+    const dispW = this.baseW * this.zoom;
+    const dispH = this.baseH * this.zoom;
+    const imgLeft = (stageW - dispW) / 2 + this.panX;
+    const imgTop = (stageH - dispH) / 2 + this.panY;
+
+    // Directly size the base image (no CSS transform: scale blur)
+    image.style.transform = '';
+    image.style.left = `${imgLeft}px`;
+    image.style.top = `${imgTop}px`;
+    image.style.width = `${dispW}px`;
+    image.style.height = `${dispH}px`;
+    image.style.borderRadius = this.zoom > 1.02 ? '0px' : '12px';
+    image.style.cursor = this.zoom > 1 ? (this.isDragging && this.hasDragged ? 'grabbing' : 'grab') : 'default';
+    stage.style.cursor = this.zoom > 1 ? (this.isDragging && this.hasDragged ? 'grabbing' : 'grab') : 'zoom-out';
+
+    if (zoomReadout) {
+      const pct = Math.round(this.zoom * 100);
+      zoomReadout.textContent = `${pct}%`;
+      if (this.zoom > 1.02) {
+        zoomReadout.classList.remove('hidden');
       } else {
-        this.dom.image.classList.remove('transition-transform', 'duration-150');
+        zoomReadout.classList.add('hidden');
       }
     }
 
-    this.applyTransform();
+    // Viewport-only full-resolution rendering onto high-DPI canvas when zoomed into static images
+    const natW = image.naturalWidth;
+    const natH = image.naturalHeight;
+    const shouldRenderDetail =
+      detailCanvas &&
+      this.detailCtx &&
+      !this.isGif &&
+      this.zoom > 1.02 &&
+      image.complete &&
+      natW > 0 &&
+      natH > 0;
+
+    if (!shouldRenderDetail) {
+      this.hideDetailCanvas();
+      return;
+    }
+
+    // Exact visible intersection of zoomed image with the stage viewport
+    const visLeft = Math.max(0, imgLeft);
+    const visTop = Math.max(0, imgTop);
+    const visRight = Math.min(stageW, imgLeft + dispW);
+    const visBottom = Math.min(stageH, imgTop + dispH);
+    const visW = visRight - visLeft;
+    const visH = visBottom - visTop;
+
+    if (visW <= 1 || visH <= 1) {
+      this.hideDetailCanvas();
+      return;
+    }
+
+    // Map ONLY the visible rectangle into full native image pixels
+    const scaleX = natW / dispW;
+    const scaleY = natH / dispH;
+    let sx = (visLeft - imgLeft) * scaleX;
+    let sy = (visTop - imgTop) * scaleY;
+    let sw = visW * scaleX;
+    let sh = visH * scaleY;
+
+    // Clamp cleanly inside [0, natW] x [0, natH]
+    if (sx < 0) {
+      sw += sx;
+      sx = 0;
+    }
+    if (sy < 0) {
+      sh += sy;
+      sy = 0;
+    }
+    if (sx + sw > natW) sw = natW - sx;
+    if (sy + sh > natH) sh = natH - sy;
+
+    if (sw <= 0 || sh <= 0) {
+      this.hideDetailCanvas();
+      return;
+    }
+
+    const dpr = Math.min(window.devicePixelRatio || 1, 3);
+    const targetW = Math.max(1, Math.round(visW * dpr));
+    const targetH = Math.max(1, Math.round(visH * dpr));
+
+    if (detailCanvas.width !== targetW || detailCanvas.height !== targetH) {
+      detailCanvas.width = targetW;
+      detailCanvas.height = targetH;
+    }
+
+    detailCanvas.style.left = `${visLeft}px`;
+    detailCanvas.style.top = `${visTop}px`;
+    detailCanvas.style.width = `${visW}px`;
+    detailCanvas.style.height = `${visH}px`;
+
+    try {
+      const ctx = this.detailCtx;
+      ctx.clearRect(0, 0, targetW, targetH);
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(image, sx, sy, sw, sh, 0, 0, targetW, targetH);
+      detailCanvas.classList.remove('hidden');
+    } catch (_) {
+      this.hideDetailCanvas();
+    }
+  }
+
+  applyTransform() {
+    this.scheduleRender();
+  }
+
+  resetZoom(smooth = false) {
+    this.cancelTween();
+    if (smooth && this.zoom > 1.01) {
+      this.zoomTo(1, null, null, true);
+      return;
+    }
+    this.zoom = 1;
+    this.panX = 0;
+    this.panY = 0;
+    this.hideDetailCanvas();
+    this.renderFrame();
+  }
+
+  zoomIn() {
+    const step = this.zoom >= 3 ? 1 : this.zoomStep;
+    this.zoomTo(Math.min(this.maxZoom, Number((this.zoom + step).toFixed(2))), null, null, true);
+  }
+
+  zoomOut() {
+    const step = this.zoom > 3 ? 1 : this.zoomStep;
+    const next = Math.max(this.minZoom, Number((this.zoom - step).toFixed(2)));
+    this.zoomTo(next <= 1.02 ? 1 : next, null, null, true);
+  }
+
+  zoomTo(newZoom, focusX = null, focusY = null, smooth = true) {
+    this.cancelTween();
+    const startZoom = this.zoom;
+    const startPanX = this.panX;
+    const startPanY = this.panY;
+    const targetZoom = Math.min(this.maxZoom, Math.max(this.minZoom, newZoom));
+
+    let targetPanX = startPanX;
+    let targetPanY = startPanY;
+
+    if (targetZoom <= 1) {
+      targetPanX = 0;
+      targetPanY = 0;
+    } else if (focusX !== null && focusY !== null && this.dom && this.dom.stage && startZoom !== targetZoom) {
+      const rect = this.dom.stage.getBoundingClientRect();
+      const ox = focusX - (rect.left + rect.width / 2);
+      const oy = focusY - (rect.top + rect.height / 2);
+      const ratio = targetZoom / startZoom;
+      targetPanX = ox - (ox - startPanX) * ratio;
+      targetPanY = oy - (oy - startPanY) * ratio;
+    } else if (startZoom > 0 && startZoom !== targetZoom) {
+      const ratio = targetZoom / startZoom;
+      targetPanX = startPanX * ratio;
+      targetPanY = startPanY * ratio;
+    }
+
+    // Compute clamped destination pan for the target zoom level
+    const prevZoom = this.zoom;
+    const prevPanX = this.panX;
+    const prevPanY = this.panY;
+    this.zoom = targetZoom;
+    this.panX = targetPanX;
+    this.panY = targetPanY;
+    this.clampPan();
+    targetPanX = this.panX;
+    targetPanY = this.panY;
+    this.zoom = prevZoom;
+    this.panX = prevPanX;
+    this.panY = prevPanY;
+
+    if (!smooth || Math.abs(targetZoom - startZoom) < 0.001) {
+      this.zoom = targetZoom;
+      this.panX = targetPanX;
+      this.panY = targetPanY;
+      this.scheduleRender();
+      return;
+    }
+
+    const duration = 180;
+    const startTime = performance.now();
+    const tick = (now) => {
+      const elapsed = now - startTime;
+      const t = Math.min(1, elapsed / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      this.zoom = startZoom + (targetZoom - startZoom) * eased;
+      this.panX = startPanX + (targetPanX - startPanX) * eased;
+      this.panY = startPanY + (targetPanY - startPanY) * eased;
+      this.renderFrame();
+      if (t < 1) {
+        this.tweenId = requestAnimationFrame(tick);
+      } else {
+        this.tweenId = null;
+      }
+    };
+    this.tweenId = requestAnimationFrame(tick);
   }
 
   preloadNeighbours() {
@@ -594,6 +849,7 @@ class LightboxViewer {
       const item = this.items[idx];
       if (item && item.url) {
         const img = new Image();
+        img.decoding = 'async';
         img.referrerPolicy = 'no-referrer';
         img.src = item.url;
       }
@@ -604,22 +860,50 @@ class LightboxViewer {
     const item = this.items[this.currentIndex];
     if (!item) return;
 
-    this.resetZoom();
+    this.cancelTween();
+    this.isGif = /\.gif(\?|$)/i.test(String(item.url || ''));
+    this.baseW = 0;
+    this.baseH = 0;
+    this.zoom = 1;
+    this.panX = 0;
+    this.panY = 0;
+    this.hideDetailCanvas();
     this.updateCounter();
     this.updateCaption();
 
     const { image } = this.dom;
     image.referrerPolicy = 'no-referrer';
-    image.src = item.url;
+    image.decoding = 'async';
     image.alt = this.getAltText(item);
 
-    // Gracefully handle broken image URLs
+    const onReady = () => {
+      if (image.getAttribute('src') !== item.url) return;
+      this.computeBaseLayout();
+      this.renderFrame();
+      if (typeof image.decode === 'function') {
+        image.decode().then(() => {
+          if (this.isOpen && image.getAttribute('src') === item.url) {
+            this.computeBaseLayout();
+            this.renderFrame();
+          }
+        }).catch(() => {});
+      }
+    };
+
+    image.onload = onReady;
     image.onerror = () => {
       image.onerror = null;
+      this.hideDetailCanvas();
       console.warn(`[lightbox.js] Image failed to load: ${item.url}`);
-      // Show fallback neutral dark placeholder
       image.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10' width='16' height='10'%3E%3Crect width='16' height='10' fill='%230b141e'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%2364748b' font-size='1' font-family='sans-serif'%3EUnavailable%3C/text%3E%3C/svg%3E";
     };
+
+    image.src = item.url;
+    if (image.complete && image.naturalWidth > 0) {
+      onReady();
+    } else {
+      this.renderFrame();
+    }
 
     this.preloadNeighbours();
   }
@@ -639,6 +923,8 @@ class LightboxViewer {
     requestAnimationFrame(() => {
       this.dom.overlay.classList.remove('opacity-0');
       this.dom.overlay.classList.add('opacity-100');
+      this.computeBaseLayout();
+      this.renderFrame();
     });
 
     this.updateLabels();
